@@ -3451,8 +3451,8 @@
         "ar": "ستيك لحم واغيو تندرلوين MB 7-8"
        },
        "desc": {
-        "en": "A piece of meat 350 grams tender and delicious, with a balanced intermingling of fat and muscle fibers that gives it a marbled appearance and rich flavor.",
-        "ar": "350  غرام أشهى قطعة لحم طرية تحتوي على تداخل متوازن من الدهون ونسج العضلات، مما يمنحها مظهرا رخاميا ونكهة غنية."
+        "en": "A piece of meat 300 grams tender and delicious, with a balanced intermingling of fat and muscle fibers that gives it a marbled appearance and rich flavor.",
+        "ar": "300  غرام أشهى قطعة لحم طرية تحتوي على تداخل متوازن من الدهون ونسج العضلات، مما يمنحها مظهرا رخاميا ونكهة غنية."
        },
        "price": 330,
        "photo": "images/knife/f025-mx0dfs7r.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T14:39:43.273Z"
+ "updated": "2026-11-29T14:41:42.006Z"
 }
