@@ -3166,8 +3166,8 @@
         "ar": "شوربة بصل"
        },
        "desc": {
-        "en": "Served with baked French bread and Monterey Jack.",
-        "ar": "يقدم مع خبز فرنسي مخبوز مونتيري جاك"
+        "en": "Served with baked French bread and Monterey Jack.\nAllergens: 🌾 Gluten ·🥛 Milk ·",
+        "ar": "يقدم مع خبز فرنسي مخبوز مونتيري جاك.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·"
        },
        "price": 50,
        "photo": "images/knife/f006-onion-soup.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T14:34:25.663Z"
+ "updated": "2026-11-29T14:35:47.718Z"
 }
