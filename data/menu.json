@@ -3182,7 +3182,7 @@
        },
        "desc": {
         "en": "Pan-seared shrimp with hollandaise sauce and toasted brioche.\nAllergens: Allergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·🟡 Mustard · 🦐 Crustaceans",
-        "ar": "روبيان مع صلصة هولنديز وبريوش محمص"
+        "ar": "روبيان مع صلصة هولنديز وبريوش محمص.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب  ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات"
        },
        "price": 90,
        "photo": "images/knife/f007-shrimp-benedict.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T14:37:17.483Z"
+ "updated": "2026-11-29T14:37:48.911Z"
 }
