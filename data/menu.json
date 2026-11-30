@@ -3346,8 +3346,8 @@
         "ar": "لازانيا نباتية"
        },
        "desc": {
-        "en": "Layers of tender lasagna sheets with rich tomato sauce, creamy béchamel and a delicious selection of fresh vegetables, topped with melted cheese and baked to golden perfection.",
-        "ar": "طبقات من رقائق اللازانيا الطرية مع صلصة الطماطم الغنية، وصلصة البشاميل الكريمية، وتشكيلة لذيذة من الخضروات الطازجة، تعلوها طبقة من الجبن الذائب وتخبز حتى تكتسب لونا ذهبيا مثاليا"
+        "en": "Layers of tender lasagna sheets with rich tomato sauce, creamy béchamel and a delicious selection of fresh vegetables, topped with melted cheese and baked to golden perfection.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·",
+        "ar": "طبقات من رقائق اللازانيا الطرية مع صلصة الطماطم الغنية، وصلصة البشاميل الكريمية، وتشكيلة لذيذة من الخضروات الطازجة، تعلوها طبقة من الجبن الذائب وتخبز حتى تكتسب لونا ذهبيا مثاليا.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏"
        },
        "price": 80,
        "photo": "images/knife/f018-vegetarian-lasagna.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:02:41.088Z"
+ "updated": "2026-11-30T13:03:25.247Z"
 }
