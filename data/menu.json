@@ -3436,8 +3436,8 @@
         "ar": "بلاك أنجوس ريب آي ستيك"
        },
        "desc": {
-        "en": "A piece of meat 300 grams with a marbling score of 5+. Black Angus rib eye steak. (natural grains).",
-        "ar": "بلاك أنجوس ريب آي، 300 جرام مع درجة تداخل دهنية +5 (حبوب طبيعية)"
+        "en": "A piece of meat 300 grams with a marbling score of 5+. Black Angus rib eye steak. (natural grains).\nAllergens:  N.A",
+        "ar": "بلاك أنجوس ريب آي، 300 جرام مع درجة تداخل دهنية +5 (حبوب طبيعية).\nمسببات الحساسية:‏ لايوجد"
        },
        "price": 175,
        "photo": "images/knife/f024-mx0dam27.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T12:25:24.491Z"
+ "updated": "2026-11-30T12:27:11.025Z"
 }
