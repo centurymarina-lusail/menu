@@ -3361,8 +3361,8 @@
         "ar": "راغاتوني زعفران"
        },
        "desc": {
-        "en": "Rigatoni pasta cooked in a rich creamy sauce infused with pure saffron, adding a luxurious aromatic flavor and a distinctive golden color. Served with a touch of parmesan cheese and carefully selected seasonal vegetables.",
-        "ar": "مكرونة ريجاتوني مطهوة في صلصة كريمية غنية مشبعة بالزعفران النقي، مما يضيف نكهة عطرية فاخرة ولونا ذهبيا مميزا. يقدم الطبق مع لمسة من جبن بارميزان وخضروات موسمية مختارة بعناية"
+        "en": "Rigatoni pasta cooked in a rich creamy sauce infused with pure saffron, adding a luxurious aromatic flavor and a distinctive golden color. Served with a touch of parmesan cheese and carefully selected seasonal vegetables.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·",
+        "ar": "مكرونة ريجاتوني مطهوة في صلصة كريمية غنية مشبعة بالزعفران النقي، مما يضيف نكهة عطرية فاخرة ولونا ذهبيا مميزا. يقدم الطبق مع لمسة من جبن بارميزان وخضروات موسمية مختارة بعناية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏"
        },
        "price": 80,
        "photo": "images/knife/f019-rigatoni-saffron.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:03:25.247Z"
+ "updated": "2026-11-30T13:03:57.167Z"
 }
