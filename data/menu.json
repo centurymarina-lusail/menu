@@ -3286,8 +3286,8 @@
         "ar": "ساندوتش ستيك"
        },
        "desc": {
-        "en": "Brioche bun, BBQ hoisin sauce, dill pickle, coleslaw, onion, cheddar cheese, lettuce. Served with smoked mashed potato.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·⚪ Sesame ·",
-        "ar": "خبز البريوش، صوص الباربيكيو هويسن، مخلل شبت، كول سلو، بصل، جبنة شيدر، خس. يقدم مع بطاطا مهروسة مدخنة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏‏⚪‏ السمسم ‏·"
+        "en": "Brioche bun, BBQ hoisin sauce, dill pickle, coleslaw, onion, cheddar cheese, lettuce. Served with smoked mashed potato.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Diary ·🟡 Mustard.",
+        "ar": "خبز البريوش، صوص الباربيكيو هويسن، مخلل شبت، كول سلو، بصل، جبنة شيدر، خس. يقدم مع بطاطا مهروسة مدخنة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏‏🟡‏ الخردل."
        },
        "price": 135,
        "photo": "images/knife/f014-steak-sandwich.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:16:25.416Z"
+ "updated": "2026-11-30T13:17:13.162Z"
 }
