@@ -3091,8 +3091,8 @@
         "ar": "سلطة سيزر"
        },
        "desc": {
-        "en": "Romaine lettuce, Caesar dressing, parmesan cheese, croutons.\nAllergens: 🌾 Gluten · 🥚 Eggs ·🦐 Crustaceans · 🥛 Milk · 🟡 Mustard",
-        "ar": "خس روماني، صلصة سيزر، جبن بارميزان وخبز محمص.\nمسببات الحساسية:  ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات·‏ ‏🥛‏ الحليب"
+        "en": "Romaine lettuce, Caesar dressing, parmesan cheese, croutons.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Dairy · 🟡 Mustard.",
+        "ar": "خس روماني، صلصة سيزر، جبن بارميزان وخبز محمص.\nمسببات الحساسية:  ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🥛‏ الحليب·🐟‏ الأسماك ."
        },
        "price": 65,
        "photo": "images/knife/f001-caesar-salad.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:03:57.167Z"
+ "updated": "2026-11-30T13:07:06.981Z"
 }
