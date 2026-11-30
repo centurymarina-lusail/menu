@@ -3106,8 +3106,8 @@
         "ar": "سلطة جرجير"
        },
        "desc": {
-        "en": "Baby rocca, apple, grilled apricot, pears, pomegranate, blackberry, balsamic dressing, caramelized walnuts, feta cheese.\nAllergens: 🌰 Tree nuts · 🥛 Milk ·",
-        "ar": "أوراق الجرجير الصغيرة، شرائح التفاح، مشمش مشوي، شرائح الإجاص، رمان، كرز أسود، صلصة البلسمك الخاصة، الجوز المكرمل، جبنة فيتا.\nمسببات الحساسية:‏ ‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب ‏·‏"
+        "en": "Baby rocca, apple, grilled apricot, pears, pomegranate, blackberry, balsamic dressing, caramelized walnuts, feta cheese.\nAllergens: 🌰 Tree nuts · 🥛 diary · ⚪ Sesame.",
+        "ar": "أوراق الجرجير الصغيرة، شرائح التفاح، مشمش مشوي، شرائح الإجاص، رمان، كرز أسود، صلصة البلسمك الخاصة، الجوز المكرمل، جبنة فيتا.\nمسببات الحساسية:‏ ‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب ‏·‏⚪‏ السمسم ‏."
        },
        "price": 70,
        "photo": "images/knife/f002-rocca.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:07:06.981Z"
+ "updated": "2026-11-30T13:08:38.709Z"
 }
