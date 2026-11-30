@@ -3271,8 +3271,8 @@
         "ar": "برغر ضلوع الشواء"
        },
        "desc": {
-        "en": "Angus beef burger, slow-cooked beef ribs with barbecue sauce, golden fried onion, brioche bun, lollo rosso, tomato. Served with Knife sauce and skinny fries.",
-        "ar": "برغر لحم البقر، أضلاع لحم البقر المطبوخة ببطء مع صلصة الباربكيو، بصل مقلي ذهبي، خبز بريوش، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة"
+        "en": "Angus beef burger, slow-cooked beef ribs with barbecue sauce, golden fried onion, brioche bun, lollo rosso, tomato. Served with Knife sauce and skinny fries.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard ⚪ Sesame ·",
+        "ar": "برغر لحم البقر، أضلاع لحم البقر المطبوخة ببطء مع صلصة الباربكيو، بصل مقلي ذهبي، خبز بريوش، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏‏⚪‏ السمسم ‏·🟡‏ الخردل"
        },
        "price": 110,
        "photo": "images/knife/f013-bbq-ribs-burger.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T10:09:30.061Z"
+ "updated": "2026-11-30T10:10:43.738Z"
 }
