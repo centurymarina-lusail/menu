@@ -3331,8 +3331,8 @@
         "ar": "ريزوتو الترافل"
        },
        "desc": {
-        "en": "Creamy risotto with wild mushroom, black truffle and parmesan, finished with fresh herbs.",
-        "ar": "ريزوتو كريمي بالفطر البري والكمأة السوداء وجبن البارميزان، مزين بالفطر الطازج"
+        "en": "Creamy risotto with wild mushroom, black truffle and parmesan, finished with fresh herbs.\nAllergens:  🥛 Milk",
+        "ar": "ريزوتو كريمي بالفطر البري والكمأة السوداء وجبن البارميزان، مزين بالفطر الطازج.\nمسببات الحساسية:‏ ‏ ‏🥛‏ الحليب"
        },
        "price": 80,
        "photo": "images/knife/f017-truffle-mushroom-risotto.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T12:45:27.764Z"
+ "updated": "2026-11-30T13:02:41.088Z"
 }
