@@ -3121,8 +3121,8 @@
         "ar": "سلطة شمندر مع جبن الماعز"
        },
        "desc": {
-        "en": "Beetroot carpaccio, walnut crumble, balsamic glaze, goat cheese, baby spinach.\nAllergens: 🌰 Tree nuts · 🥛 Milk ·",
-        "ar": "شمندر كارباتشيو، جوز مفتت، بلسميك جليز، جبن الماعز، سبانخ صغيرة.\n\nمسببات الحساسية:‏ ‏‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏"
+        "en": "Beetroot carpaccio, walnut crumble, balsamic glaze, goat cheese, baby spinach.\nAllergens: 🌰 Tree nuts · 🥛 Diary ·⚪ Sesame.",
+        "ar": "شمندر كارباتشيو، جوز مفتت، بلسميك جليز، جبن الماعز، سبانخ صغيرة.\n\nمسببات الحساسية:‏ ‏‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏⚪‏ السمسم."
        },
        "price": 75,
        "photo": "images/knife/f003-carpaccio-beetroot-with-goat-cheese.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:08:38.709Z"
+ "updated": "2026-11-30T13:09:28.034Z"
 }
