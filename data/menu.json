@@ -3256,8 +3256,8 @@
         "ar": "برجر دجاج لويزيانا"
        },
        "desc": {
-        "en": "Fried chicken breast, red sauerkraut, chili mayonnaise, lollo rosso, tomato. Served with Knife sauce and skinny fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·⚪ Sesame ·",
-        "ar": "صدر دجاج مقلي، مخلل ملفوف أحمر، مايونيز مع الفلفل الحار، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏‏⚪‏ السمسم ‏·"
+        "en": "Fried chicken breast, red sauerkraut, chili mayonnaise, lollo rosso, tomato. Served with Knife sauce and skinny fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard.",
+        "ar": "صدر دجاج مقلي، مخلل ملفوف أحمر، مايونيز مع الفلفل الحار، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏‏🟡‏ الخردل."
        },
        "price": 110,
        "photo": "images/knife/f012-louisiana-chicken-burger.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:15:16.928Z"
+ "updated": "2026-11-30T13:15:54.371Z"
 }
