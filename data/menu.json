@@ -3166,7 +3166,7 @@
         "ar": "شوربة بصل"
        },
        "desc": {
-        "en": "Served with baked French bread and Monterey Jack.\nAllergens: 🌾 Gluten ·🥛 Milk ·",
+        "en": "Served with baked French bread and Monterey Jack.\nAllergens: 🌾 Gluten ·🥛 Diary ·",
         "ar": "يقدم مع خبز فرنسي مخبوز مونتيري جاك.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·"
        },
        "price": 50,
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:10:33.731Z"
+ "updated": "2026-11-30T13:10:51.716Z"
 }
