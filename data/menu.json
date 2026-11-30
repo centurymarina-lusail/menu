@@ -3136,7 +3136,7 @@
         "ar": "سلطة الكينوا والأفوكادو والسلمون"
        },
        "desc": {
-        "en": "Steamed quinoa, guacamole dip, avocado slices, feta cheese. Served with lemon dressing.\n\nAllergens: 🥛 Milk · 🐟 Fish ·",
+        "en": "Steamed quinoa, guacamole dip, avocado slices, feta cheese. Served with lemon dressing.\n\nAllergens: 🥛 Diary · 🐟 Fish ·",
         "ar": "كينوا مطهو على البخار، غواكامولي، شريحة أفوكادو، جبنة فيتا. تقدم مع صلصة الليمون.\n\nمسببات الحساسية:‏  ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏"
        },
        "price": 80,
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:09:28.034Z"
+ "updated": "2026-11-30T13:09:58.389Z"
 }
