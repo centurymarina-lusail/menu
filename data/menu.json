@@ -3226,8 +3226,8 @@
         "ar": "نايف أنجوس بيف برجر 185 جرام"
        },
        "desc": {
-        "en": "Angus beef burger, brioche bun, caramelized shallots, dill pickle, eggs, cheddar cheese, lollo rosso, tomato. Served with Knife sauce and choice of fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · ⚪ Sesame ·",
-        "ar": "برجر لحم أنجوس، خبز البريوش، كراث كراميل، مخلل شبت، بيض، جبنة شيدر، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية.\n\nمسببات الحساسية:‏ ‏⚪‏ السمسم ‏·‏ ‏🌾‏ الغلوتين ‏ ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·"
+        "en": "Angus beef burger, brioche bun, caramelized shallots, dill pickle, eggs, cheddar cheese, lollo rosso, tomato. Served with Knife sauce and choice of fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Diary ·",
+        "ar": "برجر لحم أنجوس، خبز البريوش، كراث كراميل، مخلل شبت، بيض، جبنة شيدر، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏ ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب."
        },
        "price": 110,
        "photo": "images/knife/f010-mx0csdf4.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:12:37.675Z"
+ "updated": "2026-11-30T13:13:35.649Z"
 }
