@@ -3181,8 +3181,8 @@
         "ar": "جمبري بنديك"
        },
        "desc": {
-        "en": "Pan-seared shrimp with hollandaise sauce and toasted brioche.\nAllergens: Allergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·🟡 Mustard · 🦐 Crustaceans",
-        "ar": "روبيان مع صلصة هولنديز وبريوش محمص.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب  ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات"
+        "en": "Pan-seared shrimp with hollandaise sauce and toasted brioche.\nAllergens: Allergens: 🌾 Gluten · 🥚 Eggs · 🥛 Diary ·🟡 Mustard · 🦐 Crustaceans",
+        "ar": "روبيان مع صلصة هولنديز وبريوش محمص.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب  ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات."
        },
        "price": 90,
        "photo": "images/knife/f007-shrimp-benedict.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:10:51.716Z"
+ "updated": "2026-11-30T13:11:26.746Z"
 }
