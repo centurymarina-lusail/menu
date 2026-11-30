@@ -3376,8 +3376,8 @@
         "ar": "فيليه السلمون المشوي"
        },
        "desc": {
-        "en": "Grilled marinated salmon fillet with sautéed vegetables and creamy pesto sauce. Served with mashed potato.",
-        "ar": "فيليه السلمون المتبل والمشوي، مع خضار سوتيه وصلصة البيستو الكريمية، ويقدم مع البطاطس المهروسة"
+        "en": "Grilled marinated salmon fillet with sautéed vegetables and creamy pesto sauce. Served with mashed potato.\n\nAllergens: 🐟 Fish · 🌰 Tree nuts",
+        "ar": "فيليه السلمون المتبل والمشوي، مع خضار سوتيه وصلصة البيستو الكريمية، ويقدم مع البطاطس المهروسة.\nمسببات الحساسية:‏ ‏ ‏🌰‏ المكسرات ‏·‏ ‏🐟‏ الأسماك"
        },
        "price": 120,
        "photo": "images/knife/f020-mx0d0jgp.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T12:07:22.559Z"
+ "updated": "2026-11-30T12:09:09.349Z"
 }
