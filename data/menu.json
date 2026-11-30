@@ -3316,8 +3316,8 @@
         "ar": "واغيو لازانيا"
        },
        "desc": {
-        "en": "Layers of fresh pasta stuffed with slow-cooked premium Wagyu beef in a rich Italian tomato sauce, combined with melted cheese and aromatic spices. A classic dish with a luxurious twist that melts in the mouth.\nAllergens: 🌾 Gluten · 🥛 Milk ·",
-        "ar": "طبقات من الباستا الطازجة محشوة بلحم واغيو الفاخر المطهو ببطء مع صلصة طماطم إيطالية غنية، ومزيج من الجبن الذائب والبهارات العطرية. طبق كلاسيكي بلمسة فاخرة يذوب في الفم.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏‏ ‏🥛‏ الحليب ‏·‏ ‏‏"
+        "en": "Layers of fresh pasta stuffed with slow-cooked premium Wagyu beef in a rich Italian tomato sauce, combined with melted cheese and aromatic spices. A classic dish with a luxurious twist that melts in the mouth.\nAllergens: 🌾 Gluten · 🥛 Diary ·🥚 Eggs.",
+        "ar": "طبقات من الباستا الطازجة محشوة بلحم واغيو الفاخر المطهو ببطء مع صلصة طماطم إيطالية غنية، ومزيج من الجبن الذائب والبهارات العطرية. طبق كلاسيكي بلمسة فاخرة يذوب في الفم.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏‏ ‏🥛‏ الحليب ‏·‏ ‏‏🥚‏ البيض."
        },
        "price": 110,
        "photo": "images/knife/f016-wagyu-lasagna.jpg",
@@ -7476,5 +7476,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:17:52.792Z"
+ "updated": "2026-11-30T13:18:31.777Z"
 }
