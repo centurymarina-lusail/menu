@@ -4005,21 +4005,6 @@
        "available": true
       },
       {
-       "id": "b068",
-       "group": "non-alcoholic-drinks",
-       "title": {
-        "en": "Rose Wine",
-        "ar": "خمر وردي"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 45,
-       "photo": "",
-       "available": true
-      },
-      {
        "id": "b069",
        "group": "non-alcoholic-drinks",
        "title": {
@@ -7483,5 +7468,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:08:52.258Z"
+ "updated": "2026-12-05T14:09:04.745Z"
 }
