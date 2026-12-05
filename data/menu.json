@@ -3709,6 +3709,13 @@
         "en": "Tea",
         "ar": "شاي"
        }
+      },
+      {
+       "id": "mocktails",
+       "name": {
+        "en": "Mocktails",
+        "ar": "موكتيلات"
+       }
       }
      ],
      "items": [
@@ -4385,6 +4392,21 @@
        },
        "price": 35,
        "photo": "",
+       "available": true
+      },
+      {
+       "id": "p2ea1f4f28f",
+       "photo": "",
+       "group": "mocktails",
+       "title": {
+        "en": "Virgin Mojito",
+        "ar": "مخيتو فيرجين"
+       },
+       "desc": {
+        "en": "Refreshing virgin mojito, fresh mint combined with fresh lime wedges, topped up with fizzy water.\nCan add fresh fruits.",
+        "ar": ""
+       },
+       "price": 35,
        "available": true
       }
      ]
@@ -7476,5 +7498,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T14:05:14.573Z"
+ "updated": "2026-12-05T13:58:39.912Z"
 }
