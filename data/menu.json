@@ -3918,11 +3918,11 @@
        "id": "b061",
        "group": "non-alcoholic-drinks",
        "title": {
-        "en": "Glass",
-        "ar": "كوب"
+        "en": "Glass of virgin spirit",
+        "ar": "كأس شراب دون كحول"
        },
        "desc": {
-        "en": "",
+        "en": "Gin or Whisky",
         "ar": ""
        },
        "price": 40,
@@ -7498,5 +7498,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:06:40.488Z"
+ "updated": "2026-12-05T14:07:37.753Z"
 }
