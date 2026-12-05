@@ -3945,21 +3945,6 @@
        "available": true
       },
       {
-       "id": "b064",
-       "group": "non-alcoholic-drinks",
-       "title": {
-        "en": "Whisky Amarito",
-        "ar": "اميرتو ويسكي"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 40,
-       "photo": "",
-       "available": true
-      },
-      {
        "id": "b066",
        "group": "non-alcoholic-drinks",
        "title": {
@@ -7423,5 +7408,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:09:54.437Z"
+ "updated": "2026-12-05T14:10:03.266Z"
 }
