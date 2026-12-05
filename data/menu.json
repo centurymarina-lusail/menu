@@ -4005,21 +4005,6 @@
        "available": true
       },
       {
-       "id": "b070",
-       "group": "non-alcoholic-drinks",
-       "title": {
-        "en": "Red Wine",
-        "ar": "خمر احمر"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 45,
-       "photo": "",
-       "available": true
-      },
-      {
        "id": "b071",
        "group": "non-alcoholic-drinks",
        "title": {
@@ -7453,5 +7438,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:09:18.697Z"
+ "updated": "2026-12-05T14:09:31.306Z"
 }
