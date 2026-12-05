@@ -4156,7 +4156,7 @@
       },
       {
        "id": "b077",
-       "group": "non-alcoholic-drinks",
+       "group": "mocktails",
        "title": {
         "en": "Strawberry Tonic",
         "ar": "تونيك الفراولة"
@@ -7498,5 +7498,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T13:59:06.717Z"
+ "updated": "2026-12-05T13:59:15.709Z"
 }
