@@ -3637,6 +3637,21 @@
        "price": 25,
        "photo": "",
        "available": true
+      },
+      {
+       "id": "p45c5920991",
+       "photo": "",
+       "group": "other-selections",
+       "title": {
+        "en": "Potato Wedges",
+        "ar": "بطاطا ويدجيز"
+       },
+       "desc": {
+        "en": "",
+        "ar": ""
+       },
+       "price": 25,
+       "available": true
       }
      ]
     },
@@ -7408,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:10:24.554Z"
+ "updated": "2026-12-05T14:12:02.861Z"
 }
