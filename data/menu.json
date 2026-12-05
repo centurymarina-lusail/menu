@@ -4008,7 +4008,7 @@
        "id": "b067",
        "group": "non-alcoholic-drinks",
        "title": {
-        "en": "Wine Bottle",
+        "en": "Bottle of Wine",
         "ar": "زجاجة نبيذ دون كحول"
        },
        "desc": {
@@ -7498,5 +7498,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:02:43.993Z"
+ "updated": "2026-12-05T14:04:09.430Z"
 }
