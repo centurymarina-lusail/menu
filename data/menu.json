@@ -3960,21 +3960,6 @@
        "available": true
       },
       {
-       "id": "b065",
-       "group": "non-alcoholic-drinks",
-       "title": {
-        "en": "Whisky Black Reserve",
-        "ar": "بلاك ريسيرف وسكي"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 40,
-       "photo": "",
-       "available": true
-      },
-      {
        "id": "b066",
        "group": "non-alcoholic-drinks",
        "title": {
@@ -7438,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:09:31.306Z"
+ "updated": "2026-12-05T14:09:54.437Z"
 }
