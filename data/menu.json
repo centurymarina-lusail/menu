@@ -4092,7 +4092,7 @@
        },
        "price": 120,
        "photo": "",
-       "available": true
+       "available": false
       },
       {
        "id": "b073",
@@ -7498,5 +7498,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:00:11.572Z"
+ "updated": "2026-12-05T14:00:15.233Z"
 }
