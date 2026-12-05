@@ -3993,8 +3993,8 @@
        "id": "b066",
        "group": "non-alcoholic-drinks",
        "title": {
-        "en": "Glass",
-        "ar": "كوب"
+        "en": "Glass of wine",
+        "ar": "كأس نبيذ بدون كحول"
        },
        "desc": {
         "en": "",
@@ -7498,5 +7498,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:04:09.430Z"
+ "updated": "2026-12-05T14:04:47.067Z"
 }
