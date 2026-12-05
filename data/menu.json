@@ -4126,7 +4126,7 @@
       },
       {
        "id": "b075",
-       "group": "non-alcoholic-drinks",
+       "group": "mocktails",
        "title": {
         "en": "Margarita",
         "ar": "مارغريتا"
@@ -7498,5 +7498,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T13:59:23.505Z"
+ "updated": "2026-12-05T13:59:29.960Z"
 }
