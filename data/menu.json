@@ -4141,7 +4141,7 @@
       },
       {
        "id": "b076",
-       "group": "non-alcoholic-drinks",
+       "group": "mocktails",
        "title": {
         "en": "Sangria",
         "ar": "سانغريا"
@@ -7498,5 +7498,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T13:59:15.709Z"
+ "updated": "2026-12-05T13:59:23.505Z"
 }
