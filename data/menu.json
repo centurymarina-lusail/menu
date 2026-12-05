@@ -3945,21 +3945,6 @@
        "available": true
       },
       {
-       "id": "b063",
-       "group": "non-alcoholic-drinks",
-       "title": {
-        "en": "Gin",
-        "ar": "جن"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 40,
-       "photo": "",
-       "available": true
-      },
-      {
        "id": "b064",
        "group": "non-alcoholic-drinks",
        "title": {
@@ -7498,5 +7483,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:07:37.753Z"
+ "updated": "2026-12-05T14:07:53.662Z"
 }
