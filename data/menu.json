@@ -4005,21 +4005,6 @@
        "available": true
       },
       {
-       "id": "b069",
-       "group": "non-alcoholic-drinks",
-       "title": {
-        "en": "White Wine",
-        "ar": "خمر ابيض"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 45,
-       "photo": "",
-       "available": true
-      },
-      {
        "id": "b070",
        "group": "non-alcoholic-drinks",
        "title": {
@@ -7468,5 +7453,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:09:04.745Z"
+ "updated": "2026-12-05T14:09:18.697Z"
 }
