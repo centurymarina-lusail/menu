@@ -3933,11 +3933,11 @@
        "id": "b062",
        "group": "non-alcoholic-drinks",
        "title": {
-        "en": "Bottle",
+        "en": "Bottle of virgin spirits",
         "ar": "زجاجة"
        },
        "desc": {
-        "en": "",
+        "en": "Gin or Whisky",
         "ar": ""
        },
        "price": 250,
@@ -7498,5 +7498,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T14:04:47.067Z"
+ "updated": "2026-12-05T14:06:40.488Z"
 }
