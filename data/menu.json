@@ -4111,7 +4111,7 @@
       },
       {
        "id": "b074",
-       "group": "non-alcoholic-drinks",
+       "group": "mocktails",
        "title": {
         "en": "Pina Colada",
         "ar": "بينا كولادا"
@@ -7498,5 +7498,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T13:58:39.912Z"
+ "updated": "2026-12-05T13:59:06.717Z"
 }
