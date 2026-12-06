@@ -3301,7 +3301,7 @@
         "ar": "صدر دجاج ذهبي"
        },
        "desc": {
-        "en": "Carefully roasted chicken breast to preserve its tenderness, seasoned with a blend of herbs and spices, served with a creamy mushroom sauce. A balanced and light dish that suits all tastes.\nAllergens:🥛 Diary ·🟡 Mustard.",
+        "en": "Carefully roasted chicken breast to preserve its tenderness, seasoned with a blend of herbs and spices, served with a creamy mushroom sauce. A balanced and light dish that suits all tastes.\nAllergens:🥛 Dairy ·🟡 Mustard.",
         "ar": "صدر دجاج مشوي بعناية ليحافظ على طراوته، يتبل بتوليفة من الأعشاب والبهارات، ويقدم مع صوص كريمي ماشروم. طبق متوازن وخفيف يناسب جميع الأذواق.\nمسببات الحساسية:‏ ‏ ‏🥛‏ الحليب ‏· 🟡‏ الخردل."
        },
        "price": 90,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:18:05.134Z"
+ "updated": "2026-12-06T15:18:23.271Z"
 }
