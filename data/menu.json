@@ -3376,7 +3376,7 @@
         "ar": "فيليه السلمون المشوي"
        },
        "desc": {
-        "en": "Grilled marinated salmon fillet with sautéed vegetables and creamy pesto sauce. \nServed with mashed potato.\n\nAllergens: 🐟 Fish · 🌰 Tree nuts ·🥛 Diary.",
+        "en": "Grilled marinated salmon fillet with sautéed vegetables and creamy pesto sauce. \nServed with mashed potato.\n\nAllergens: 🐟 Fish · 🌰 Tree nuts ·🥛 Dairy.",
         "ar": "فيليه السلمون المتبل والمشوي، مع خضار سوتيه وصلصة البيستو الكريمية، ويقدم مع البطاطس المهروسة.\nمسببات الحساسية:‏ ‏ ‏🌰‏ المكسرات ‏·‏ ‏🐟‏ الأسماك·‏ ‏🥛‏ الحليب."
        },
        "price": 120,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:18:38.031Z"
+ "updated": "2026-12-06T15:18:54.934Z"
 }
