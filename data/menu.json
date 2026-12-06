@@ -3286,7 +3286,7 @@
         "ar": "ساندوتش ستيك"
        },
        "desc": {
-        "en": "Brioche bun, BBQ hoisin sauce, dill pickle, coleslaw, onion, cheddar cheese, lettuce. Served with smoked mashed potato.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Diary ·🟡 Mustard.",
+        "en": "Brioche bun, BBQ hoisin sauce, dill pickle, coleslaw, onion, cheddar cheese, lettuce. Served with smoked mashed potato.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Dairy ·🟡 Mustard.",
         "ar": "خبز البريوش، صوص الباربيكيو هويسن، مخلل شبت، كول سلو، بصل، جبنة شيدر، خس. يقدم مع بطاطا مهروسة مدخنة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏‏🟡‏ الخردل."
        },
        "price": 135,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:17:51.646Z"
+ "updated": "2026-12-06T15:18:05.134Z"
 }
