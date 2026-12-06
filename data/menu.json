@@ -3211,7 +3211,7 @@
         "ar": "دجاج التندر المقرمش"
        },
        "desc": {
-        "en": "Marinated fresh chicken tenders with our chef's seasoning, crispy style, with skinny potatoes.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Diary · 🟡 Mustard.",
+        "en": "Marinated fresh chicken tenders with our chef's seasoning, crispy style, with skinny potatoes.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Dairy · 🟡 Mustard.",
         "ar": "دجاج طري متبل طازج مع توابل الشيف بأسلوب مقرمش مع بطاطس رفيعة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·🟡‏ الخردل."
        },
        "price": 75,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:16:27.240Z"
+ "updated": "2026-12-06T15:16:40.134Z"
 }
