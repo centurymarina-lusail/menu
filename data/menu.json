@@ -3990,21 +3990,6 @@
        "available": true
       },
       {
-       "id": "b071",
-       "group": "non-alcoholic-drinks",
-       "title": {
-        "en": "Rose Champagne",
-        "ar": "شمبانية وردية"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 120,
-       "photo": "",
-       "available": false
-      },
-      {
        "id": "b072",
        "group": "non-alcoholic-drinks",
        "title": {
@@ -7423,5 +7408,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T16:37:27.788Z"
+ "updated": "2026-12-06T16:46:38.890Z"
 }
