@@ -3178,10 +3178,10 @@
        "group": "hot-appetizers",
        "title": {
         "en": "Shrimp Benedict",
-        "ar": "جمبري بنديك"
+        "ar": "جمبري بنديكت"
        },
        "desc": {
-        "en": "Pan-seared shrimp with hollandaise sauce and toasted brioche.\nAllergens: Allergens: 🌾 Gluten · 🥚 Eggs · 🥛 Diary ·🟡 Mustard · 🦐 Crustaceans",
+        "en": "Pan-seared shrimp with hollandaise sauce and toasted brioche.\nAllergens:🌾 Gluten · 🥚 Eggs · 🥛 Diary ·🟡 Mustard · 🦐 Crustaceans.",
         "ar": "روبيان مع صلصة هولنديز وبريوش محمص.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب  ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات."
        },
        "price": 90,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:12:05.108Z"
+ "updated": "2026-12-06T15:13:05.831Z"
 }
