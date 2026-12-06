@@ -3422,7 +3422,7 @@
        },
        "desc": {
         "en": "A piece of meat 250 grams with a marbling score of 5+ (natural grains). The most delicious and tender piece of meat available.\nAllergens: N.A",
-        "ar": "250 جرام بدرجة تداخل +5 أكثر قطعة لحم لذيذة وطرية متاحة، (حبوب طبيعية).\nمسببات الحساسية:‏ لايوجد"
+        "ar": "250 جرام بدرجة تداخل +5 أكثر قطعة لحم لذيذة وطرية متاحة، (حبوب طبيعية).\nمسببات الحساسية:‏ لايوجد."
        },
        "price": 190,
        "photo": "images/knife/f023-mx0d5h96.jpg",
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:38:05.975Z"
+ "updated": "2026-12-06T15:39:29.925Z"
 }
