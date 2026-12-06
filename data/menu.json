@@ -3106,7 +3106,7 @@
         "ar": "سلطة جرجير"
        },
        "desc": {
-        "en": "Baby rocca, apple, grilled apricot, pears, pomegranate, blackberry, balsamic dressing, caramelized walnuts, feta cheese.\nAllergens: 🌰 Tree nuts · 🥛 diary · ⚪ Sesame.",
+        "en": "Baby rocca, apple, grilled apricot, pears, pomegranate, blackberry, balsamic dressing, caramelized walnuts, feta cheese.\nAllergens: 🌰 Tree nuts · 🥛 Dairy · ⚪ Sesame.",
         "ar": "أوراق الجرجير الصغيرة، شرائح التفاح، مشمش مشوي، شرائح الإجاص، رمان، كرز أسود، صلصة البلسمك الخاصة، الجوز المكرمل، جبنة فيتا.\nمسببات الحساسية:‏ ‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب ‏·‏⚪‏ السمسم ‏."
        },
        "price": 70,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:14:09.432Z"
+ "updated": "2026-12-06T15:15:04.264Z"
 }
