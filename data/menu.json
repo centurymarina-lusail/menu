@@ -3421,7 +3421,7 @@
         "ar": "بلاك أنجوس بيف تندرلوين ستيك"
        },
        "desc": {
-        "en": "A piece of meat 250 grams with a marbling score of 5+ (natural grains). The most delicious and tender piece of meat available.\nAllergens: N.A",
+        "en": "250g cut with a marbling score of 5+ (natural grains). The most delicious and tender piece of meat available.\nAllergens: N.A",
         "ar": "250 جرام بدرجة تداخل +5 أكثر قطعة لحم لذيذة وطرية متاحة، (حبوب طبيعية).\nمسببات الحساسية:‏ لايوجد."
        },
        "price": 190,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T16:33:26.535Z"
+ "updated": "2026-12-06T16:34:05.480Z"
 }
