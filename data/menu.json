@@ -3436,7 +3436,7 @@
         "ar": "بلاك أنجوس ريب آي ستيك"
        },
        "desc": {
-        "en": "A piece of meat 300 grams with a marbling score of 5+. Black Angus ribeye steak. (natural grains).\nAllergens:  N.A",
+        "en": "300g cut with a marbling score of 5+. Black Angus ribeye steak. (Grain-fed).\nAllergens:  N.A",
         "ar": "بلاك أنجوس ريب آي، 300 جرام مع درجة تداخل دهنية +5 (حبوب طبيعية).\nمسببات الحساسية:‏ لايوجد"
        },
        "price": 175,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T16:34:12.881Z"
+ "updated": "2026-12-06T16:35:10.290Z"
 }
