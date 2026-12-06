@@ -3387,11 +3387,11 @@
        "id": "f021",
        "group": "main-courses",
        "title": {
-        "en": "Seabass Delight",
+        "en": "Sea bass Delight",
         "ar": "متعة السيباس"
        },
        "desc": {
-        "en": "Fresh sea bass fillet, cooked to perfection to maintain its tender texture and marine flavor, served with French ratatouille vegetables. A light, elegant and rich dish.\nAllergens:  🐟 Fish ·",
+        "en": "Fresh sea bass fillet, cooked to perfection to maintain its tender texture and marine flavor, served with French ratatouille vegetables. A light, elegant, and rich dish.\nAllergens:  🐟 Fish ·",
         "ar": "فيليه سمك سيباس طازج، يطهى بطريقة مثالية ليحافظ على قوامه الطري ونكهته البحرية، ويقدم مع خضار الراتاتوي الفرنسية. طبق خفيف، راق، وغني.\nمسببات الحساسية:‏  ‏🐟‏ الأسماك ‏·"
        },
        "price": 120,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:36:01.930Z"
+ "updated": "2026-12-06T15:36:52.369Z"
 }
