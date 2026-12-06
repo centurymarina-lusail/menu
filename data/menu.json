@@ -3467,7 +3467,7 @@
        },
        "desc": {
         "en": "A piece of meat 300 grams rich in juiciness and perfectly distributed fat, grilled over flames to enhance the flavor and served at the cooking level of your choice. Known for its tenderness and strong taste.\nAllergens:  N.A",
-        "ar": "قطعة لحم 300 غرام غنية بالعصارة والدهون المتوزعة بشكل مثالي، تشوى على اللهب لتعزيز النكهة وتقدم بدرجة الطهي التي تختارها. تتميز بطراوتها وطعمها القوي.\nمسببات الحساسية: لا يوجد"
+        "ar": "قطعة لحم 300 غرام غنية بالعصارة والدهون المتوزعة بشكل مثالي، تشوى على اللهب لتعزيز النكهة وتقدم بدرجة الطهي التي تختارها. تتميز بطراوتها وطعمها القوي.\nمسببات الحساسية: لايوجد"
        },
        "price": 320,
        "photo": "images/knife/f026-wagyu-beef-ribeye-steak-mb-7-8.jpg",
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:39:40.446Z"
+ "updated": "2026-12-06T15:39:56.869Z"
 }
