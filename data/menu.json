@@ -3990,21 +3990,6 @@
        "available": true
       },
       {
-       "id": "b073",
-       "group": "non-alcoholic-drinks",
-       "title": {
-        "en": "Beer",
-        "ar": "بيرة"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 50,
-       "photo": "",
-       "available": false
-      },
-      {
        "id": "b074",
        "group": "mocktails",
        "title": {
@@ -7393,5 +7378,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T16:46:45.289Z"
+ "updated": "2026-12-06T16:47:05.583Z"
 }
