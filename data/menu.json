@@ -3481,8 +3481,8 @@
         "ar": "تشيزكيك"
        },
        "desc": {
-        "en": "Raspberry cheesecake served with raspberry sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·",
-        "ar": "تشيزكيك التوت البري يقدم مع صلصة التوت البري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏"
+        "en": "Cheesecake served with raspberry sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·",
+        "ar": "تشيزكيك مع توت العليق (راسبيري). يقدم مع صلصة التوت البري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏"
        },
        "price": 60,
        "photo": "images/knife/f027-cheesecake.jpg",
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:53:37.510Z"
+ "updated": "2026-12-06T15:54:35.820Z"
 }
