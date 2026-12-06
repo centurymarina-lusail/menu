@@ -3181,7 +3181,7 @@
         "ar": "جمبري بنديكت"
        },
        "desc": {
-        "en": "Pan-seared shrimp with hollandaise sauce and toasted brioche.\nAllergens:🌾 Gluten · 🥚 Eggs · 🥛 Diary ·🟡 Mustard · 🦐 Crustaceans.",
+        "en": "Pan-seared shrimp with hollandaise sauce and toasted brioche.\nAllergens:🌾 Gluten · 🥚 Eggs · 🥛 Dairy ·🟡 Mustard · 🦐 Crustaceans.",
         "ar": "روبيان مع صلصة هولنديز وبريوش محمص.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب  ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات."
        },
        "price": 90,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:15:54.431Z"
+ "updated": "2026-12-06T15:16:07.173Z"
 }
