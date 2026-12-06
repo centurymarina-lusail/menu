@@ -3283,7 +3283,7 @@
        "group": "burgers",
        "title": {
         "en": "Steak Sandwich",
-        "ar": "ساندوتش ستيك"
+        "ar": "ستيك ساندويتش"
        },
        "desc": {
         "en": "Brioche bun, BBQ hoisin sauce, dill pickle, coleslaw, onion, cheddar cheese, lettuce. Served with smoked mashed potato.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Dairy ·🟡 Mustard.",
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:51:59.151Z"
+ "updated": "2026-12-06T15:52:23.526Z"
 }
