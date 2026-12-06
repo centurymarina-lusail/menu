@@ -3196,7 +3196,7 @@
         "ar": "بروشيتا"
        },
        "desc": {
-        "en": "Roasted brisket melted in BBQ sauce, topped onto baguette, served with parmesan.\n\nAllergens: 🌾 Gluten · 🥛 Diary ·",
+        "en": "Roasted brisket melted in BBQ sauce, topped onto baguette, served with parmesan.\n\nAllergens: 🌾 Gluten · 🥛 Dairy ·",
         "ar": "بريسكيت محمص مذاب في صلصة باربيكيو، مغطى بخبز فرنسي، يقدم مع جبن بارميزان.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏"
        },
        "price": 90,
@@ -7423,5 +7423,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T15:16:07.173Z"
+ "updated": "2026-12-06T15:16:27.240Z"
 }
