@@ -3990,21 +3990,6 @@
        "available": true
       },
       {
-       "id": "b072",
-       "group": "non-alcoholic-drinks",
-       "title": {
-        "en": "Classic Champagne",
-        "ar": "شمبانية كلاسيكية"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 120,
-       "photo": "",
-       "available": false
-      },
-      {
        "id": "b073",
        "group": "non-alcoholic-drinks",
        "title": {
@@ -7408,5 +7393,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T16:46:38.890Z"
+ "updated": "2026-12-06T16:46:45.289Z"
 }
