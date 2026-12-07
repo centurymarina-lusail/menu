@@ -4432,8 +4432,8 @@
        "id": "rsf001",
        "group": "breakfast",
        "title": {
-        "en": "Arabic Breakfast from 6:30 to 11:00",
-        "ar": "إفطار عربي من الساعة :6:30 الى 11:00 صباحا"
+        "en": "Arabic Breakfast from 6:30 to 11:30",
+        "ar": "إفطار عربي من الساعة :6:30 الى 11:30 صباحا"
        },
        "desc": {
         "en": "Selection of cold mezze: labneh or hummus, mixed pickles, tomato, cucumber, foul medammes, Arabic bread. Two fresh eggs cooked to your style, served with turkey, stuffed tomatoes, mushrooms and hash brown. Fresh juice: your choice of orange, carrot or mango. Hot beverage: your choice of tea, coffee or hot chocolate.",
@@ -7378,5 +7378,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T16:47:05.583Z"
+ "updated": "2026-12-07T10:11:57.168Z"
 }
