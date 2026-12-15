@@ -5336,8 +5336,8 @@
         "ar": "تراميسو"
        },
        "desc": {
-        "en": "Elegant oval-shaped tiramisu with rich espresso and mascarpone, finished with chocolate and cocoa.",
-        "ar": "تراميسو فاخر بنكهة الإسبريسو والماسكاربوني، مغطى بالشوكولاتة والكاكاو، بتقديم أنيق"
+        "en": "Elegant oval-shaped tiramisu with rich espresso and mascarpone, finished with chocolate and cocoa.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Dairy ·",
+        "ar": "تراميسو فاخر بنكهة الإسبريسو والماسكاربوني، مغطى بالشوكولاتة والكاكاو، بتقديم أنيق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏"
        },
        "price": 60,
        "photo": "images/room-service/rsf061-tiramisu.jpg",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:36:21.990Z"
+ "updated": "2026-12-15T10:37:02.197Z"
 }
