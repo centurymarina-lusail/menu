@@ -5021,8 +5021,8 @@
         "ar": "سلطة الفتوش"
        },
        "desc": {
-        "en": "Tomato, cucumber, fried bread, sumac, capsicum, lettuce, mint, lemon dressing with pomegranate and mint, lemon wedges on top.",
-        "ar": "طماطم، خيار، خبز مقلي، فليفلة، سماق، خس، نعناع، تتبيلة الليمون مع الرمان والنعناع، وشرائح الليمون على الوجه."
+        "en": "Tomato, cucumber, fried bread, sumac, capsicum, lettuce, mint, lemon dressing with pomegranate and mint, lemon wedges on top.\nAllergens: 🌾 Gluten 🫘 Soy 🥚 Eggs ·",
+        "ar": "طماطم، خيار، خبز مقلي، فليفلة، سماق، خس، نعناع، تتبيلة الليمون مع الرمان والنعناع، وشرائح الليمون على الوجه.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ 🫘‏الصويا ‏🥚‏ البيض"
        },
        "price": 40,
        "photo": "images/room-service/rsf040-fattoush-salad.jpg",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:27:16.535Z"
+ "updated": "2026-12-15T10:29:57.496Z"
 }
