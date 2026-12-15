@@ -4976,8 +4976,8 @@
         "ar": "شوربة الحريرة"
        },
        "desc": {
-        "en": "Diced meat, chickpeas, vermicelli, ginger, black lentil, tomato, coriander, served with dates and lemon wedges.",
-        "ar": "لحم مقطع، حمص، شعيرية، زنجبيل، عدس أسود، طماطم، كزبرة، تقدم مع التمر وشرائح الليمون."
+        "en": "Diced meat, chickpeas, vermicelli, ginger, black lentil, tomato, coriander, served with dates and lemon wedges.\nAllergens: 🌾 Gluten.",
+        "ar": "لحم مقطع، حمص، شعيرية، زنجبيل، عدس أسود، طماطم، كزبرة، تقدم مع التمر وشرائح الليمون.\nمسببات الحساسية:‏ ‏‏🌾‏ الغلوتين"
        },
        "price": 35,
        "photo": "images/room-service/rsf037-harira-soup.jpg",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:09:26.931Z"
+ "updated": "2026-12-15T10:10:17.424Z"
 }
