@@ -5051,8 +5051,8 @@
         "ar": "سلطة السلمون المدخن"
        },
        "desc": {
-        "en": "Smoked salmon, fresh mushroom, mixed leaves, fennel, balsamic vinegar dressing.",
-        "ar": "سلمون مدخن، فطر طازج، تشكيلة أوراق خضراء، شمر، صلصة خل البلسميك."
+        "en": "Smoked salmon, fresh mushroom, mixed leaves, fennel, balsamic vinegar dressing.\nAllergens: 🌾 Gluten · 🐟 Fish · 🟡 Mustard · 🦐 Crustaceans.",
+        "ar": "سلمون مدخن، فطر طازج، تشكيلة أوراق خضراء، شمر، صلصة خل البلسميك.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات."
        },
        "price": 60,
        "photo": "images/room-service/rsf042-smoked-salmon-salad.jpg",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:30:43.448Z"
+ "updated": "2026-12-15T10:33:06.837Z"
 }
