@@ -5066,8 +5066,8 @@
         "ar": "سلطة الجرجير"
        },
        "desc": {
-        "en": "Fresh rocca, fresh mushroom, cherry tomatoes, parmesan cheese, sun-dried tomato, served with Italian balsamic dressing.",
-        "ar": "جرجير طازج، فطر طازج، طماطم كرزية، جبن بارميزان، طماطم مجففة بالشمس، تقدم مع صلصة البلسميك الإيطالية."
+        "en": "Fresh rocca, fresh mushroom, cherry tomatoes, parmesan cheese, sun-dried tomato, served with Italian balsamic dressing.\nAllergens: 🌾 Gluten ·· 🥛 Dairy · 🟡 Mustard ·",
+        "ar": "جرجير طازج، فطر طازج، طماطم كرزية، جبن بارميزان، طماطم مجففة بالشمس، تقدم مع صلصة البلسميك الإيطالية.\nمسببات الحساسية:‏ ‏‏ ‏🌾‏ الغلوتين·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏"
        },
        "price": 45,
        "photo": "images/room-service/rsf043-rocca-salad.jpg",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:33:06.837Z"
+ "updated": "2026-12-15T10:35:17.389Z"
 }
