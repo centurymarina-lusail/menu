@@ -5352,7 +5352,7 @@
        },
        "desc": {
         "en": "Indulgent cake layered with rich chocolate, caramel and nuts, creating a perfect harmony of smoothness.",
-        "ar": "كيك فاخر بطبقات غنية من الشوكولاتة والكراميل والمكسرات، بتوازن متناغم بين النعومة"
+        "ar": "كيك فاخر بطبقات غنية من الشوكولاتة والكراميل والمكسرات، بتوازن متناغم بين النعومة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏ ‏🌰‏ المكسرات"
        },
        "price": 60,
        "photo": "images/room-service/rsf062-london-cake.jpg",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:37:02.197Z"
+ "updated": "2026-12-15T10:37:39.460Z"
 }
