@@ -5321,8 +5321,8 @@
         "ar": "تشيزكيك"
        },
        "desc": {
-        "en": "Raspberry cheesecake served with raspberry sauce.",
-        "ar": "تشيزكيك التوت البري يقدم مع صلصة التوت البري"
+        "en": "Raspberry cheesecake served with raspberry sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Dairy ·",
+        "ar": "تشيزكيك التوت البري يقدم مع صلصة التوت البري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·"
        },
        "price": 60,
        "photo": "images/room-service/rsf060-cheesecake.jpg",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:35:17.389Z"
+ "updated": "2026-12-15T10:36:21.990Z"
 }
