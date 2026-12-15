@@ -5381,8 +5381,8 @@
         "ar": "فوندان الشوكولاتة"
        },
        "desc": {
-        "en": "Baked fondant served with vanilla ice cream.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Dairy.",
-        "ar": "فوندان الشوكولاتة المخبوز يقدم مع آيس كريم الفانيليا\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب."
+        "en": "Baked fondant served with vanilla ice cream.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Dairy. 🌰 Tree nuts.",
+        "ar": "فوندان الشوكولاتة المخبوز يقدم مع آيس كريم الفانيليا\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب.  ‏🌰‏ المكسرات."
        },
        "price": 60,
        "photo": "",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:45:36.347Z"
+ "updated": "2026-12-15T10:46:04.610Z"
 }
