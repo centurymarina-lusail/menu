@@ -5036,8 +5036,8 @@
         "ar": "سلطة تبولة الكينوا القطرية"
        },
        "desc": {
-        "en": "Chopped parsley, tomato, steamed quinoa, onion, mint, spices, pomegranate, olive oil and lemon dressing.",
-        "ar": "مزيج من البقدونس المفروم، الطماطم، الكينوا المطهوة على البخار، البصل، النعناع، التوابل، الرمان، زيت الزيتون وتتبيلة الليمون."
+        "en": "Chopped parsley, tomato, steamed quinoa, onion, mint, spices, pomegranate, olive oil and lemon dressing.\nAllergens: 🌾 Gluten .",
+        "ar": "مزيج من البقدونس المفروم، الطماطم، الكينوا المطهوة على البخار، البصل، النعناع، التوابل، الرمان، زيت الزيتون وتتبيلة الليمون.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·"
        },
        "price": 40,
        "photo": "images/room-service/rsf041-qatari-quinoa-tabbouleh-salad.jpg",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:29:57.496Z"
+ "updated": "2026-12-15T10:30:43.448Z"
 }
