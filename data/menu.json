@@ -4992,7 +4992,7 @@
        },
        "desc": {
         "en": "Fresh mushroom, butter, garlic, fresh milk, fresh cream, with a pesto dressing on top.\nAllergens: 🌾 Gluten · 🥛 dairy ·",
-        "ar": "فطر طازج، زبدة، ثوم، حليب طازج، كريمة طازجة، وصلصة بيستو على الوجه.\nمسببات الحساسية:‏‏🥛‏ الحليب ‏·‏ ‏🌾‏ الغلوتين"
+        "ar": "فطر طازج، زبدة، ثوم، حليب طازج، كريمة طازجة، وصلصة بيستو على الوجه.\nمسببات الحساسية:‏‏🌾‏ الغلوتين🥛‏ الحليب ‏·‏"
        },
        "price": 35,
        "photo": "images/room-service/rsf038-mushroom-soup.jpg",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:20:07.011Z"
+ "updated": "2026-12-15T10:23:38.562Z"
 }
