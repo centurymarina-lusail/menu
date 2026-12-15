@@ -5006,7 +5006,7 @@
         "ar": "سلطة سيزر مقرمشة"
        },
        "desc": {
-        "en": "Tossed with Caesar sauce: Dijon mustard, vinaigrette, mayo, garlic, anchovies, capers.",
+        "en": "Tossed with Caesar sauce: Dijon mustard, vinaigrette, mayo, garlic, anchovies, capers.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Dairy · 🟡 Mustard.",
         "ar": "تخلط المكونات مع صلصة السيزر المكونة من خردل ديجون، صلصة الخل (فينغريت)، المايونيز، الثوم، الأنشوجة والكبر."
        },
        "price": 45,
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:23:38.562Z"
+ "updated": "2026-12-15T10:26:43.162Z"
 }
