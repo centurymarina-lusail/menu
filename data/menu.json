@@ -5366,8 +5366,8 @@
         "ar": "أم علي"
        },
        "desc": {
-        "en": "Puff pastry, milk, fresh cream, sugar, almonds, pistachios, raisins.",
-        "ar": "عجينة الرقائق (باف باستري)، حليب، كريمة طازجة، سكر، لوز، فستق، زبيب."
+        "en": "Puff pastry, milk, fresh cream, sugar, almonds, pistachios, raisins.\nAllergens:  · 🌾 Gluten. 🥚 Eggs ·🌰 Tree nuts · 🥛 Dairy · 🥜Peanuts.",
+        "ar": "عجينة الرقائق (باف باستري)، حليب، كريمة طازجة، سكر، لوز، فستق، زبيب.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات 🥜   الفول السوداني ‏"
        },
        "price": 50,
        "photo": "",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:39:12.681Z"
+ "updated": "2026-12-15T10:44:16.899Z"
 }
