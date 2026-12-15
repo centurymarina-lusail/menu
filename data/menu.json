@@ -5007,7 +5007,7 @@
        },
        "desc": {
         "en": "Tossed with Caesar sauce: Dijon mustard, vinaigrette, mayo, garlic, anchovies, capers.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Dairy · 🟡 Mustard.",
-        "ar": "تخلط المكونات مع صلصة السيزر المكونة من خردل ديجون، صلصة الخل (فينغريت)، المايونيز، الثوم، الأنشوجة والكبر."
+        "ar": "تخلط المكونات مع صلصة السيزر المكونة من خردل ديجون، صلصة الخل (فينغريت)، المايونيز، الثوم، الأنشوجة والكبر.\nمسببات الحساسية:  ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🥛‏ الحليب·🐟‏ الأسماك ."
        },
        "price": 45,
        "photo": "images/room-service/rsf039-crispy-caesar-salad.jpg",
@@ -7308,5 +7308,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T10:26:58.762Z"
+ "updated": "2026-12-15T10:27:16.535Z"
 }
