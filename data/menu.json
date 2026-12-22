@@ -7252,6 +7252,201 @@
        "available": true
       },
       {
+       "id": "pshadamssin",
+       "photo": "images/coming-soon/shisha-adams-sin.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Adam's Sin",
+        "ar": "آدمز سين"
+       },
+       "desc": {
+        "en": "A forbidden mix of apple, cinnamon and gum.",
+        "ar": "مزيج مميز من التفاح والقرفة والعلكة."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshblueberry",
+       "photo": "images/coming-soon/shisha-blueberry-tangerine.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Blueberry Tangerine",
+        "ar": "توت أزرق ويوسفي"
+       },
+       "desc": {
+        "en": "Refreshing blueberry with citrusy tangerine.",
+        "ar": "توت أزرق منعش مع اليوسفي الحمضي."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshbluemist",
+       "photo": "images/coming-soon/shisha-blue-mist.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Blue Mist",
+        "ar": "بلو ميست"
+       },
+       "desc": {
+        "en": "A mist of blueberry and vanilla ice cream.",
+        "ar": "نكهة التوت الأزرق مع آيس كريم الفانيليا."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshcitrusbre",
+       "photo": "images/coming-soon/shisha-citrus-breeze.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Citrus Breeze",
+        "ar": "سيتروس بريز"
+       },
+       "desc": {
+        "en": "A breeze of melon, peach and lemon mint.",
+        "ar": "نسمة منعشة من الشمام والخوخ والليمون بالنعناع."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshcolalemon",
+       "photo": "images/coming-soon/shisha-cola-lemon-ice.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Cola Lemon Ice",
+        "ar": "كولا ليمون آيس"
+       },
+       "desc": {
+        "en": "Cola with lemon and ice.",
+        "ar": "كولا مع الليمون والثلج."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshindianess",
+       "photo": "images/coming-soon/shisha-indian-essence.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Indian Essence",
+        "ar": "إنديان إيسنس"
+       },
+       "desc": {
+        "en": "Spicy paan rasna with a twist of orange and mint.",
+        "ar": "نكهة البان الهندي الحارة مع لمسة من البرتقال والنعناع."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshlifesapea",
+       "photo": "images/coming-soon/shisha-lifes-a-peach.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Life's a Peach",
+        "ar": "لايفز أ بيتش"
+       },
+       "desc": {
+        "en": "A dessert flavor of peaches toasted over a charcoal grill.",
+        "ar": "نكهة حلوى الخوخ المحمّص على الفحم."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshmarbella",
+       "photo": "images/coming-soon/shisha-marbella.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Marbella",
+        "ar": "ماربيا"
+       },
+       "desc": {
+        "en": "A refreshing blend of peach, watermelon and melon with a cool mint breeze.",
+        "ar": "مزيج منعش من الخوخ والبطيخ والشمام مع نسمة نعناع باردة."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshmanberry",
+       "photo": "images/coming-soon/shisha-manberry.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Manberry",
+        "ar": "مانبيري"
+       },
+       "desc": {
+        "en": "Juicy mango blended with fresh berries, topped with crushed ice.",
+        "ar": "مانجو غنية ممزوجة بالتوت الطازج مع الثلج المجروش."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshpaloma",
+       "photo": "images/coming-soon/shisha-paloma.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Paloma",
+        "ar": "بالوما"
+       },
+       "desc": {
+        "en": "A tropical fusion of passion fruit, lemon and grapefruit.",
+        "ar": "مزيج استوائي من الباشن فروت والليمون والجريب فروت."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshredmist",
+       "photo": "images/coming-soon/shisha-red-mist.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Red Mist",
+        "ar": "ريد ميست"
+       },
+       "desc": {
+        "en": "A mist of raspberry and ice.",
+        "ar": "نكهة توت العليق مع الثلج."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshrasputin",
+       "photo": "images/coming-soon/shisha-rasputin.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Rasputin",
+        "ar": "راسبوتين"
+       },
+       "desc": {
+        "en": "A mix of fresh raspberry and sweet pineapple.",
+        "ar": "مزيج من توت العليق الطازج والأناناس الحلو."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
+       "id": "pshsensei",
+       "photo": "images/coming-soon/shisha-sensei.jpg",
+       "group": "shisha",
+       "title": {
+        "en": "Sensei",
+        "ar": "سينسي"
+       },
+       "desc": {
+        "en": "Watermelon, melon, strawberry and mint.",
+        "ar": "بطيخ وشمام وفراولة ونعناع."
+       },
+       "price": 109,
+       "available": true
+      },
+      {
        "id": "p47f95e6bf7",
        "photo": "",
        "group": "shisha",
