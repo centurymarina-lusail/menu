@@ -6085,8 +6085,8 @@
         "ar": "سلطة سيزر"
        },
        "desc": {
-        "en": "Romaine, parmesan, croutons. Plain / grilled chicken / shrimps.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🐟 Fish · 🟡 Mustard · 🦐 Crustaceans (with shrimps)\nMay also contain: Sesame · Soya · Sulphites",
-        "ar": "خس روماني، جبن بارميزان، خبز محمّص. سادة / مع دجاج مشوي / مع روبيان.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات (مع الروبيان)\nقد يحتوي أيضًا على: السمسم ‏·‏ الصويا ‏·‏ الكبريتيت"
+        "en": "Romaine, parmesan, croutons. Plain / grilled chicken / shrimps.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites · 🦐 Crustaceans (with shrimps)",
+        "ar": "خس روماني، جبن بارميزان، خبز محمّص. سادة / مع دجاج مشوي / مع روبيان.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🦐‏ القشريات (مع الروبيان)"
        },
        "price": "52 / 60 / 68",
        "available": true
@@ -6100,8 +6100,8 @@
         "ar": "سمك وبطاطس"
        },
        "desc": {
-        "en": "Crispy battered fish, fries, tartar sauce, mushy peas, lemon.\nAllergens: 🌾 Gluten · 🐟 Fish · 🥚 Eggs\nMay also contain: Milk · Mustard · Sulphites",
-        "ar": "سمك مقرمش مغلف بالعجينة، بطاطس مقلية، صلصة التارتار، بازلاء مهروسة، ليمون.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥚‏ البيض\nقد يحتوي أيضًا على: الحليب ‏·‏ الخردل ‏·‏ الكبريتيت"
+        "en": "Crispy battered fish, fries, tartar sauce, mushy peas, lemon.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "سمك مقرمش مغلف بالعجينة، بطاطس مقلية، صلصة التارتار، بازلاء مهروسة، ليمون.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 75,
        "available": true
@@ -6115,8 +6115,8 @@
         "ar": "بطاطس محمّلة بالجبن"
        },
        "desc": {
-        "en": "Cheese sauce, jalapeño.\nAllergens: 🥛 Milk\nMay also contain: Gluten · Sulphites",
-        "ar": "بطاطس مقلية مع صلصة الجبن والهالبينو.\nمسببات الحساسية:‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الغلوتين ‏·‏ الكبريتيت"
+        "en": "Cheese sauce, jalapeño.\nAllergens: 🌾 Gluten · 🥛 Milk · 🧪 Sulphites",
+        "ar": "بطاطس مقلية مع صلصة الجبن والهالبينو.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 45,
        "available": true
@@ -6130,8 +6130,8 @@
         "ar": "أصابع الحلوم المقلية"
        },
        "desc": {
-        "en": "Halloumi sticks, sumac, pomegranate molasses.\nAllergens: 🥛 Milk\nMay also contain: Gluten · Eggs",
-        "ar": "أصابع جبن الحلوم، سماق، دبس الرمان.\nمسببات الحساسية:‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الغلوتين ‏·‏ البيض"
+        "en": "Halloumi sticks, sumac, pomegranate molasses.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "أصابع جبن الحلوم، سماق، دبس الرمان.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 45,
        "available": true
@@ -6145,8 +6145,8 @@
         "ar": "أجنحة الدجاج بصلصة الباربكيو"
        },
        "desc": {
-        "en": "Smoky barbecue glaze, chilli sauce, ranch dip.\nAllergens: 🥚 Eggs · 🥛 Milk\nMay also contain: Gluten · Fish · Mustard · Soya · Sulphites · Celery",
-        "ar": "صلصة باربكيو مدخّنة، صلصة حارة، غموس الرانش.\nمسببات الحساسية:‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الغلوتين ‏·‏ الأسماك ‏·‏ الخردل ‏·‏ الصويا ‏·‏ الكبريتيت ‏·‏ الكرفس"
+        "en": "Smoky barbecue glaze, chilli sauce, ranch dip.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
+        "ar": "صلصة باربكيو مدخّنة، صلصة حارة، غموس الرانش.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 60,
        "available": true
@@ -6160,8 +6160,8 @@
         "ar": "ناتشوز بالجبن"
        },
        "desc": {
-        "en": "Cheddar, jalapeño, guacamole, sour cream.\nAllergens: 🥛 Milk\nMay also contain: Gluten · Sulphites",
-        "ar": "جبن شيدر، هالبينو، غواكامولي، قشطة حامضة.\nمسببات الحساسية:‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الغلوتين ‏·‏ الكبريتيت"
+        "en": "Cheddar, jalapeño, guacamole, sour cream.\nAllergens: 🌾 Gluten · 🥛 Milk · 🧪 Sulphites",
+        "ar": "جبن شيدر، هالبينو، غواكامولي، قشطة حامضة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 55,
        "available": true
@@ -6175,8 +6175,8 @@
         "ar": "أصابع الدجاج المقرمشة"
        },
        "desc": {
-        "en": "Golden breaded strips, honey mustard.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🟡 Mustard\nMay also contain: Milk · Sulphites",
-        "ar": "أصابع دجاج ذهبية بالبقسماط، صلصة الخردل بالعسل.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🟡‏ الخردل\nقد يحتوي أيضًا على: الحليب ‏·‏ الكبريتيت"
+        "en": "Golden breaded strips, honey mustard.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "أصابع دجاج ذهبية بالبقسماط، صلصة الخردل بالعسل.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 55,
        "available": true
@@ -6190,8 +6190,8 @@
         "ar": "كيساديا"
        },
        "desc": {
-        "en": "Melted cheese, peppers, salsa. Chicken / beef.\nAllergens: 🌾 Gluten · 🥛 Milk\nMay also contain: Mustard · Soya",
-        "ar": "جبن ذائب، فلفل، صلصة السالسا. دجاج / لحم بقري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الخردل ‏·‏ الصويا"
+        "en": "Melted cheese, peppers, salsa. Chicken / beef.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🫘 Soya",
+        "ar": "جبن ذائب، فلفل، صلصة السالسا. دجاج / لحم بقري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا"
        },
        "price": "55 / 60",
        "available": true
@@ -6205,8 +6205,8 @@
         "ar": "طبق يوم المباراة"
        },
        "desc": {
-        "en": "Wings, strips, fries and dips. Serves 3 to 4.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard\nMay also contain: Fish · Soya · Sulphites · Celery",
-        "ar": "أجنحة دجاج، أصابع دجاج مقرمشة، بطاطس مقلية وغموس. يكفي من 3 إلى 4 أشخاص.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل\nقد يحتوي أيضًا على: الأسماك ‏·‏ الصويا ‏·‏ الكبريتيت ‏·‏ الكرفس"
+        "en": "Wings, strips, fries and dips. Serves 3 to 4.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
+        "ar": "أجنحة دجاج، أصابع دجاج مقرمشة، بطاطس مقلية وغموس. يكفي من 3 إلى 4 أشخاص.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 165,
        "available": true
@@ -6220,8 +6220,8 @@
         "ar": "ثلاثية السلايدر"
        },
        "desc": {
-        "en": "Three mini beef burgers, cheddar, pickles, fries.\nAllergens: 🌾 Gluten · 🥛 Milk\nMay also contain: Eggs · Mustard · Sesame · Soya · Sulphites",
-        "ar": "ثلاث قطع برجر لحم بقري صغيرة، جبن شيدر، مخلل، بطاطس مقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: البيض ‏·‏ الخردل ‏·‏ السمسم ‏·‏ الصويا ‏·‏ الكبريتيت"
+        "en": "Three mini beef burgers, cheddar, pickles, fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
+        "ar": "ثلاث قطع برجر لحم بقري صغيرة، جبن شيدر، مخلل، بطاطس مقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 70,
        "available": true
@@ -6235,8 +6235,8 @@
         "ar": "برجر اللحم البقري"
        },
        "desc": {
-        "en": "Beef patty, cheddar, lettuce, tomato, BBQ sauce, potato bun. Served with fries.\nAllergens: 🌾 Gluten · 🥛 Milk\nMay also contain: Eggs · Fish · Mustard · Sesame · Soya · Sulphites · Celery",
-        "ar": "قطعة لحم بقري، جبن شيدر، خس، طماطم، صلصة الباربكيو، خبز البطاطس. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: البيض ‏·‏ الأسماك ‏·‏ الخردل ‏·‏ السمسم ‏·‏ الصويا ‏·‏ الكبريتيت ‏·‏ الكرفس"
+        "en": "Beef patty, cheddar, lettuce, tomato, BBQ sauce, potato bun. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
+        "ar": "قطعة لحم بقري، جبن شيدر، خس، طماطم، صلصة الباربكيو، خبز البطاطس. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 78,
        "available": true
@@ -6250,8 +6250,8 @@
         "ar": "برجر الدجاج المقرمش"
        },
        "desc": {
-        "en": "Panko chicken, coleslaw, herb sauce, brioche bun. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk\nMay also contain: Mustard · Sesame · Soya · Sulphites · Celery",
-        "ar": "دجاج مقرمش بالبانكو، كول سلو، صلصة الأعشاب، خبز البريوش. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الخردل ‏·‏ السمسم ‏·‏ الصويا ‏·‏ الكبريتيت ‏·‏ الكرفس"
+        "en": "Panko chicken, coleslaw, herb sauce, brioche bun. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
+        "ar": "دجاج مقرمش بالبانكو، كول سلو، صلصة الأعشاب، خبز البريوش. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 68,
        "available": true
@@ -6265,8 +6265,8 @@
         "ar": "كلوب ساندويتش"
        },
        "desc": {
-        "en": "Grilled chicken, egg, tomato, lettuce, toasted bread. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs\nMay also contain: Milk · Mustard · Sesame · Soya",
-        "ar": "دجاج مشوي، بيض، طماطم، خس، خبز محمّص. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض\nقد يحتوي أيضًا على: الحليب ‏·‏ الخردل ‏·‏ السمسم ‏·‏ الصويا"
+        "en": "Grilled chicken, egg, tomato, lettuce, toasted bread. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya",
+        "ar": "دجاج مشوي، بيض، طماطم، خس، خبز محمّص. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 65,
        "available": true
@@ -6280,8 +6280,8 @@
         "ar": "راب الدجاج المشوي"
        },
        "desc": {
-        "en": "Tawook-style chicken, garlic sauce, pickles. Served with fries.\nAllergens: 🌾 Gluten · 🥛 Milk\nMay also contain: Eggs · Mustard · Sesame · Soya · Sulphites",
-        "ar": "دجاج على طريقة الطاووق، صلصة الثوم، مخلل. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: البيض ‏·‏ الخردل ‏·‏ السمسم ‏·‏ الصويا ‏·‏ الكبريتيت"
+        "en": "Tawook-style chicken, garlic sauce, pickles. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
+        "ar": "دجاج على طريقة الطاووق، صلصة الثوم، مخلل. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 58,
        "available": true
@@ -6295,8 +6295,8 @@
         "ar": "ساندويتش ستيك"
        },
        "desc": {
-        "en": "Sliced beef steak, caramelised onion, mustard mayo, baguette. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🟡 Mustard\nMay also contain: Milk · Sesame · Soya · Sulphites",
-        "ar": "شرائح ستيك لحم بقري، بصل مكرمل، مايونيز بالخردل، خبز الباغيت. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🟡‏ الخردل\nقد يحتوي أيضًا على: الحليب ‏·‏ السمسم ‏·‏ الصويا ‏·‏ الكبريتيت"
+        "en": "Sliced beef steak, caramelised onion, mustard mayo, baguette. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
+        "ar": "شرائح ستيك لحم بقري، بصل مكرمل، مايونيز بالخردل، خبز الباغيت. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 78,
        "available": true
@@ -6310,8 +6310,8 @@
         "ar": "راب الفلافل"
        },
        "desc": {
-        "en": "Falafel, tahini, tomato, pickles, parsley. Served with fries.\nAllergens: 🌾 Gluten · ⚪ Sesame\nMay also contain: Mustard · Sulphites",
-        "ar": "فلافل، طحينة، طماطم، مخلل، بقدونس. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏⚪‏ السمسم\nقد يحتوي أيضًا على: الخردل ‏·‏ الكبريتيت"
+        "en": "Falafel, tahini, tomato, pickles, parsley. Served with fries.\nAllergens: 🌾 Gluten · 🟡 Mustard · ⚪ Sesame · 🧪 Sulphites",
+        "ar": "فلافل، طحينة، طماطم، مخلل، بقدونس. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 45,
        "available": true
@@ -6325,8 +6325,8 @@
         "ar": "وافل مع آيس كريم"
        },
        "desc": {
-        "en": "Vanilla ice cream, chocolate sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk\nMay also contain: Tree nuts · Soya",
-        "ar": "آيس كريم الفانيلا، صلصة الشوكولاتة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: المكسرات ‏·‏ الصويا"
+        "en": "Vanilla ice cream, chocolate sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "آيس كريم الفانيلا، صلصة الشوكولاتة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 40,
        "available": true
@@ -6340,8 +6340,8 @@
         "ar": "فوندان الشوكولاتة"
        },
        "desc": {
-        "en": "Warm centre, vanilla ice cream.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk\nMay also contain: Tree nuts · Soya",
-        "ar": "قلب دافئ ذائب، آيس كريم الفانيلا.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: المكسرات ‏·‏ الصويا"
+        "en": "Warm centre, vanilla ice cream.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "قلب دافئ ذائب، آيس كريم الفانيلا.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 42,
        "available": true
@@ -6355,8 +6355,8 @@
         "ar": "أم علي"
        },
        "desc": {
-        "en": "Warm pastry pudding, nuts, cream.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts\nMay also contain: Eggs · Peanuts · Sulphites",
-        "ar": "حلوى العجين الدافئة، مكسرات، كريمة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات\nقد يحتوي أيضًا على: البيض ‏·‏ الفول السوداني ‏·‏ الكبريتيت"
+        "en": "Warm pastry pudding, nuts, cream.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🥜 Peanuts · 🧪 Sulphites",
+        "ar": "حلوى العجين الدافئة، مكسرات، كريمة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🥜‏ الفول السوداني ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 36,
        "available": true
@@ -6370,8 +6370,8 @@
         "ar": "حمص بالبيستو"
        },
        "desc": {
-        "en": "Creamy hummus swirled with fresh basil pesto and topped with toasted pine nuts, served with warm Arabic bread.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts · ⚪ Sesame",
-        "ar": "حمص كريمي ممزوج بصلصة البيستو والريحان الطازج ومزيّن بالصنوبر المحمّص، يُقدَّم مع الخبز العربي الساخن.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏⚪‏ السمسم"
+        "en": "Creamy hummus swirled with fresh basil pesto and topped with toasted pine nuts, served with warm Arabic bread.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts · ⚪ Sesame",
+        "ar": "حمص كريمي ممزوج بصلصة البيستو والريحان الطازج ومزيّن بالصنوبر المحمّص، يُقدَّم مع الخبز العربي الساخن.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏⚪‏ السمسم"
        },
        "price": 40,
        "available": false
@@ -6385,8 +6385,8 @@
         "ar": "متبّل الشمندر"
        },
        "desc": {
-        "en": "Smoked aubergine and roasted beetroot whipped with tahini and lemon into a vibrant, earthy dip, served with warm Arabic bread.\nAllergens: 🌾 Gluten · ⚪ Sesame   |   🌱 Vegan",
-        "ar": "باذنجان مدخّن وشمندر محمّص مخفوقان مع الطحينة والليمون في غموس غني بالنكهة، يُقدَّم مع الخبز العربي الساخن.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏⚪‏ السمسم ‏|‏ ‏🌱‏ نباتي"
+        "en": "Smoked aubergine and roasted beetroot whipped with tahini and lemon into a vibrant, earthy dip, served with warm Arabic bread.\nAllergens: 🌾 Gluten · ⚪ Sesame   |   🌱 Vegan",
+        "ar": "باذنجان مدخّن وشمندر محمّص مخفوقان مع الطحينة والليمون في غموس غني بالنكهة، يُقدَّم مع الخبز العربي الساخن.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏⚪‏ السمسم ‏|‏ ‏🌱‏ نباتي"
        },
        "price": 40,
        "available": false
@@ -6400,8 +6400,8 @@
         "ar": "تشكيلة المازة"
        },
        "desc": {
-        "en": "Three of our signature dips served together with warm Arabic bread and crisp vegetable sticks. Perfect for sharing.\nAllergens: 🌾 Gluten · ⚪ Sesame\nMay also contain: Milk · Tree nuts",
-        "ar": "ثلاثة من غموساتنا المميزة تُقدَّم معًا مع الخبز العربي الساخن وأصابع الخضار المقرمشة. مثالية للمشاركة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏⚪‏ السمسم\nقد يحتوي أيضًا على: الحليب ‏·‏ المكسرات"
+        "en": "Three of our signature dips served together with warm Arabic bread and crisp vegetable sticks. Perfect for sharing.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts · ⚪ Sesame",
+        "ar": "ثلاثة من غموساتنا المميزة تُقدَّم معًا مع الخبز العربي الساخن وأصابع الخضار المقرمشة. مثالية للمشاركة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏⚪‏ السمسم"
        },
        "price": 50,
        "available": false
@@ -6415,8 +6415,8 @@
         "ar": "سلطة سيزر بالدجاج"
        },
        "desc": {
-        "en": "Crisp romaine, shaved parmesan and garlic croutons in creamy Caesar dressing, topped with golden crispy chicken.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🐟 Fish · 🟡 Mustard\nMay also contain: Sesame · Soya",
-        "ar": "خس روماني مقرمش وجبن بارميزان مبشور وقطع خبز محمّصة بالثوم مع صلصة سيزر الكريمية، تعلوها قطع دجاج مشوية مقرمشة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🟡‏ الخردل\nقد يحتوي أيضًا على: السمسم ‏·‏ الصويا"
+        "en": "Crisp romaine, shaved parmesan and garlic croutons in creamy Caesar dressing, topped with golden crispy chicken.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya",
+        "ar": "خس روماني مقرمش وجبن بارميزان مبشور وقطع خبز محمّصة بالثوم مع صلصة سيزر الكريمية، تعلوها قطع دجاج مشوية مقرمشة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 55,
        "available": false
@@ -6430,8 +6430,8 @@
         "ar": "سلطة سيزر بالروبيان"
        },
        "desc": {
-        "en": "Crisp romaine, shaved parmesan and garlic croutons in creamy Caesar dressing, topped with golden crispy shrimps.\nAllergens: 🌾 Gluten · 🦐 Crustaceans · 🥚 Eggs · 🥛 Milk · 🐟 Fish · 🟡 Mustard\nMay also contain: Sesame · Soya · Sulphites",
-        "ar": "خس روماني مقرمش وجبن بارميزان مبشور وقطع خبز محمّصة بالثوم مع صلصة سيزر الكريمية، مع روبيان مشوية مقرمشة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🟡‏ الخردل\nقد يحتوي أيضًا على: السمسم ‏·‏ الصويا ‏·‏ الكبريتيت"
+        "en": "Crisp romaine, shaved parmesan and garlic croutons in creamy Caesar dressing, topped with golden crispy shrimps.\nAllergens: 🌾 Gluten · 🦐 Crustaceans · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
+        "ar": "خس روماني مقرمش وجبن بارميزان مبشور وقطع خبز محمّصة بالثوم مع صلصة سيزر الكريمية، مع روبيان مشوية مقرمشة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 55,
        "available": false
@@ -6445,8 +6445,8 @@
         "ar": "سلطة الحديقة بالأفوكادو والروبيان"
        },
        "desc": {
-        "en": "Succulent shrimps and creamy avocado on fresh garden leaves with cherry tomato and cucumber, tossed in a light citrus dressing.\nAllergens: 🦐 Crustaceans\nMay also contain: Mustard · Sulphites",
-        "ar": "روبيان طري وأفوكادو كريمي على أوراق خضراء طازجة مع الطماطم الكرزية والخيار، مع صلصة حمضيات خفيفة.\nمسببات الحساسية:‏ ‏🦐‏ القشريات\nقد يحتوي أيضًا على: الخردل ‏·‏ الكبريتيت"
+        "en": "Succulent shrimps and creamy avocado on fresh garden leaves with cherry tomato and cucumber, tossed in a light citrus dressing.\nAllergens: 🦐 Crustaceans · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "روبيان طري وأفوكادو كريمي على أوراق خضراء طازجة مع الطماطم الكرزية والخيار، مع صلصة حمضيات خفيفة.\nمسببات الحساسية:‏ ‏🦐‏ القشريات ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 55,
        "available": false
@@ -6460,8 +6460,8 @@
         "ar": "سلطة فتوش"
        },
        "desc": {
-        "en": "Garden-fresh vegetables and mint in a tangy sumac and pomegranate dressing, topped with crunchy toasted pita.\nAllergens: 🌾 Gluten   |   🌱 Vegan\nMay also contain: Mustard · Sulphites",
-        "ar": "خضار طازجة من الحديقة مع النعناع وصلصة السماق والرمان المنعشة، تعلوها قطع خبز بيتا محمّصة ومقرمشة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏|‏ ‏🌱‏ نباتي\nقد يحتوي أيضًا على: الخردل ‏·‏ الكبريتيت"
+        "en": "Garden-fresh vegetables and mint in a tangy sumac and pomegranate dressing, topped with crunchy toasted pita.\nAllergens: 🌾 Gluten · 🟡 Mustard · 🧪 Sulphites   |   🌱 Vegan",
+        "ar": "خضار طازجة من الحديقة مع النعناع وصلصة السماق والرمان المنعشة، تعلوها قطع خبز بيتا محمّصة ومقرمشة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت ‏|‏ ‏🌱‏ نباتي"
        },
        "price": 40,
        "available": false
@@ -6475,8 +6475,8 @@
         "ar": "ساندويتش فيلي تشيز ستيك"
        },
        "desc": {
-        "en": "Thinly sliced beef sauteed with onions and peppers, smothered in melted cheese and tucked into a warm toasted roll, served with fries.\nAllergens: 🌾 Gluten · 🥛 Milk\nMay also contain: Eggs · Mustard · Sesame · Soya",
-        "ar": "شرائح لحم بقري رقيقة مُسوّاة مع البصل والفلفل، مغطاة بالجبن الذائب في رغيف محمّص دافئ، تُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: البيض ‏·‏ الخردل ‏·‏ السمسم ‏·‏ الصويا"
+        "en": "Thinly sliced beef sauteed with onions and peppers, smothered in melted cheese and tucked into a warm toasted roll, served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya",
+        "ar": "شرائح لحم بقري رقيقة مُسوّاة مع البصل والفلفل، مغطاة بالجبن الذائب في رغيف محمّص دافئ، تُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 85,
        "available": false
@@ -6490,8 +6490,8 @@
         "ar": "فاهيتا الدجاج"
        },
        "desc": {
-        "en": "Tender marinated chicken served sizzling with caramelized peppers and onions, warm tortillas, guacamole, sour cream and salsa.\nAllergens: 🌾 Gluten · 🥛 Milk\nMay also contain: Mustard · Soya",
-        "ar": "دجاج طري متبّل يُقدَّم ساخنًا على الصحن الساخن مع الفلفل والبصل المكرمل وخبز التورتيلا الدافئ والغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الخردل ‏·‏ الصويا"
+        "en": "Tender marinated chicken served sizzling with caramelized peppers and onions, warm tortillas, guacamole, sour cream and salsa.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🫘 Soya",
+        "ar": "دجاج طري متبّل يُقدَّم ساخنًا على الصحن الساخن مع الفلفل والبصل المكرمل وخبز التورتيلا الدافئ والغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 80,
        "available": false
@@ -6505,8 +6505,8 @@
         "ar": "فاهيتا الروبيان"
        },
        "desc": {
-        "en": "Juicy spiced shrimp served sizzling with caramelized peppers and onions, warm tortillas, guacamole, sour cream and salsa.\nAllergens: 🌾 Gluten · 🦐 Crustaceans · 🥛 Milk\nMay also contain: Mustard · Soya · Sulphites",
-        "ar": "روبيان متبّل بالبهارات يُقدَّم ساخنًا على الصحن الساخن مع الفلفل والبصل المكرمل وخبز التورتيلا الدافئ والغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الخردل ‏·‏ الصويا ‏·‏ الكبريتيت"
+        "en": "Juicy spiced shrimp served sizzling with caramelized peppers and onions, warm tortillas, guacamole, sour cream and salsa.\nAllergens: 🌾 Gluten · 🦐 Crustaceans · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites",
+        "ar": "روبيان متبّل بالبهارات يُقدَّم ساخنًا على الصحن الساخن مع الفلفل والبصل المكرمل وخبز التورتيلا الدافئ والغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 85,
        "available": false
@@ -6520,8 +6520,8 @@
         "ar": "فاهيتا الستيك"
        },
        "desc": {
-        "en": "Slow-marinated strips of steak served sizzling with caramelized peppers and onions, warm tortillas, guacamole, sour cream and salsa.\nAllergens: 🌾 Gluten · 🥛 Milk\nMay also contain: Mustard · Soya",
-        "ar": "شرائح ستيك متبّلة ببطء تُقدَّم ساخنة على الصحن الساخن مع الفلفل والبصل المكرمل وخبز التورتيلا الدافئ والغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الخردل ‏·‏ الصويا"
+        "en": "Slow-marinated strips of steak served sizzling with caramelized peppers and onions, warm tortillas, guacamole, sour cream and salsa.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🫘 Soya",
+        "ar": "شرائح ستيك متبّلة ببطء تُقدَّم ساخنة على الصحن الساخن مع الفلفل والبصل المكرمل وخبز التورتيلا الدافئ والغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 85,
        "available": false
@@ -6535,8 +6535,8 @@
         "ar": "كيساديا الدجاج"
        },
        "desc": {
-        "en": "Grilled tortilla filled with seasoned chicken and melted cheese, served with guacamole, sour cream and salsa.\nAllergens: 🌾 Gluten · 🥛 Milk\nMay also contain: Mustard · Soya",
-        "ar": "تورتيلا مشوية محشوة بدجاج متبّل وجبن ذائب، تُقدَّم مع الغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الخردل ‏·‏ الصويا"
+        "en": "Grilled tortilla filled with seasoned chicken and melted cheese, served with guacamole, sour cream and salsa.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🫘 Soya",
+        "ar": "تورتيلا مشوية محشوة بدجاج متبّل وجبن ذائب، تُقدَّم مع الغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 80,
        "available": false
@@ -6550,8 +6550,8 @@
         "ar": "أجنحة الدجاج بصلصة بافلو"
        },
        "desc": {
-        "en": "Crispy wings tossed in tangy, fiery buffalo sauce, served with crunchy celery sticks and a cool ranch dip.\nAllergens: 🥚 Eggs · 🥛 Milk · 🥬 Celery   |   🌶️ Spicy\nMay also contain: Gluten · Mustard · Sulphites",
-        "ar": "أجنحة مقرمشة مغموسة بصلصة بافلو الحارة اللاذعة، تُقدَّم مع أصابع الكرفس المقرمشة وغموس الرانش البارد.\nمسببات الحساسية:‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🥬‏ الكرفس ‏|‏ ‏🌶️‏ حار\nقد يحتوي أيضًا على: الغلوتين ‏·‏ الخردل ‏·‏ الكبريتيت"
+        "en": "Crispy wings tossed in tangy, fiery buffalo sauce, served with crunchy celery sticks and a cool ranch dip.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites · 🥬 Celery   |   🌶️ Spicy",
+        "ar": "أجنحة مقرمشة مغموسة بصلصة بافلو الحارة اللاذعة، تُقدَّم مع أصابع الكرفس المقرمشة وغموس الرانش البارد.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس ‏|‏ ‏🌶️‏ حار"
        },
        "price": 65,
        "available": false
@@ -6565,8 +6565,8 @@
         "ar": "روبيان دايناميت"
        },
        "desc": {
-        "en": "Crispy shrimps tossed in a creamy, spicy dynamite sauce and finished with fresh spring onion.\nAllergens: 🌾 Gluten · 🦐 Crustaceans · 🥚 Eggs   |   🌶️ Spicy\nMay also contain: Mustard · Soya · Sulphites",
-        "ar": "روبيان مقرمش مغموس في صلصة دايناميت الكريمية الحارة ومزيّن بالبصل الأخضر الطازج.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🥚‏ البيض ‏|‏ ‏🌶️‏ حار\nقد يحتوي أيضًا على: الخردل ‏·‏ الصويا ‏·‏ الكبريتيت"
+        "en": "Crispy shrimps tossed in a creamy, spicy dynamite sauce and finished with fresh spring onion.\nAllergens: 🌾 Gluten · 🦐 Crustaceans · 🥚 Eggs · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites   |   🌶️ Spicy",
+        "ar": "روبيان مقرمش مغموس في صلصة دايناميت الكريمية الحارة ومزيّن بالبصل الأخضر الطازج.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏|‏ ‏🌶️‏ حار"
        },
        "price": 70,
        "available": false
@@ -6580,8 +6580,8 @@
         "ar": "طبق المباراة للمشاركة"
        },
        "desc": {
-        "en": "The ultimate match-day board of our crowd favorites, including wings, crispy chicken and mozzarella sticks, with dips for the table.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🥬 Celery\nMay also contain: Fish · Mustard · Soya · Sulphites",
-        "ar": "الطبق المثالي لليالي المباريات من أطباقنا المفضلة لدى الجميع، يضم الأجنحة والدجاج المقرمش وأصابع الموزاريلا مع الغموس لكامل الطاولة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🥬‏ الكرفس\nقد يحتوي أيضًا على: الأسماك ‏·‏ الخردل ‏·‏ الصويا ‏·‏ الكبريتيت"
+        "en": "The ultimate match-day board of our crowd favorites, including wings, crispy chicken and mozzarella sticks, with dips for the table.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
+        "ar": "الطبق المثالي لليالي المباريات من أطباقنا المفضلة لدى الجميع، يضم الأجنحة والدجاج المقرمش وأصابع الموزاريلا مع الغموس لكامل الطاولة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 120,
        "available": false
@@ -6595,8 +6595,8 @@
         "ar": "ناتشوز كلاسيك"
        },
        "desc": {
-        "en": "Crunchy tortilla chips topped with melted cheese, jalapeños and fresh pico de gallo, served with sour cream and salsa.\nAllergens: 🥛 Milk\nMay also contain: Gluten · Sulphites",
-        "ar": "رقائق التورتيلا المقرمشة مع الجبن الذائب والهالبينو وصلصة بيكو دي غايو الطازجة، تُقدَّم مع القشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الغلوتين ‏·‏ الكبريتيت"
+        "en": "Crunchy tortilla chips topped with melted cheese, jalapeños and fresh pico de gallo, served with sour cream and salsa.\nAllergens: 🌾 Gluten · 🥛 Milk · 🧪 Sulphites",
+        "ar": "رقائق التورتيلا المقرمشة مع الجبن الذائب والهالبينو وصلصة بيكو دي غايو الطازجة، تُقدَّم مع القشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 60,
        "available": false
@@ -6610,8 +6610,8 @@
         "ar": "ناتشوز سوبر للمشاركة"
        },
        "desc": {
-        "en": "A generous tower of crisp tortilla chips loaded with melted cheese, seasoned meat, jalapeños, guacamole, sour cream and salsa. Made for sharing.\nAllergens: 🥛 Milk\nMay also contain: Gluten · Mustard · Sulphites",
-        "ar": "برج سخي من رقائق التورتيلا المقرمشة مغطى بالجبن الذائب واللحم المتبّل والهالبينو والغواكامولي والقشطة الحامضة والصلصة. مخصص للمشاركة.\nمسببات الحساسية:‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الغلوتين ‏·‏ الخردل ‏·‏ الكبريتيت"
+        "en": "A generous tower of crisp tortilla chips loaded with melted cheese, seasoned meat, jalapeños, guacamole, sour cream and salsa. Made for sharing.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "برج سخي من رقائق التورتيلا المقرمشة مغطى بالجبن الذائب واللحم المتبّل والهالبينو والغواكامولي والقشطة الحامضة والصلصة. مخصص للمشاركة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 85,
        "available": false
@@ -6625,8 +6625,8 @@
         "ar": "لينغويني بالروبيان"
        },
        "desc": {
-        "en": "Succulent shrimps tossed with linguine in a light garlic butter sauce with cherry tomato, fresh parsley and a hint of chili.\nAllergens: 🌾 Gluten · 🦐 Crustaceans · 🥛 Milk\nMay also contain: Eggs · Sulphites",
-        "ar": "روبيان طري مع اللينغويني في صلصة زبدة وثوم خفيفة مع الطماطم الكرزية والبقدونس الطازج ولمسة من الفلفل الحار.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: البيض ‏·‏ الكبريتيت"
+        "en": "Succulent shrimps tossed with linguine in a light garlic butter sauce with cherry tomato, fresh parsley and a hint of chili.\nAllergens: 🌾 Gluten · 🦐 Crustaceans · 🥚 Eggs · 🥛 Milk · 🧪 Sulphites",
+        "ar": "روبيان طري مع اللينغويني في صلصة زبدة وثوم خفيفة مع الطماطم الكرزية والبقدونس الطازج ولمسة من الفلفل الحار.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 70,
        "available": false
@@ -6640,8 +6640,8 @@
         "ar": "بيني بالدجاج الكريمي"
        },
        "desc": {
-        "en": "Tender grilled chicken and penne in a rich, silky parmesan cream sauce with sauteed mushrooms and fresh herbs.\nAllergens: 🌾 Gluten · 🥛 Milk\nMay also contain: Eggs · Celery",
-        "ar": "دجاج مشوي طري وبيني في صلصة بارميزان كريمية غنية وناعمة مع الفطر المسوّى والأعشاب الطازجة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: البيض ‏·‏ الكرفس"
+        "en": "Tender grilled chicken and penne in a rich, silky parmesan cream sauce with sauteed mushrooms and fresh herbs.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🥬 Celery",
+        "ar": "دجاج مشوي طري وبيني في صلصة بارميزان كريمية غنية وناعمة مع الفطر المسوّى والأعشاب الطازجة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 65,
        "available": false
@@ -6655,8 +6655,8 @@
         "ar": "مشاوي شرقية مشكلة"
        },
        "desc": {
-        "en": "A generous selection of charcoal-grilled kebab, shish taouk and lamb, served with grilled tomato, onion, garlic sauce and warm bread.\nAllergens: 🌾 Gluten · 🥚 Eggs\nMay also contain: Milk · Mustard · Sesame",
-        "ar": "تشكيلة سخية من الكباب والشيش طاووق ولحم الضأن المشوية على الفحم، تُقدَّم مع الطماطم المشوية والبصل وصلصة الثوم والخبز الدافئ.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض\nقد يحتوي أيضًا على: الحليب ‏·‏ الخردل ‏·‏ السمسم"
+        "en": "A generous selection of charcoal-grilled kebab, shish taouk and lamb, served with grilled tomato, onion, garlic sauce and warm bread.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame",
+        "ar": "تشكيلة سخية من الكباب والشيش طاووق ولحم الضأن المشوية على الفحم، تُقدَّم مع الطماطم المشوية والبصل وصلصة الثوم والخبز الدافئ.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم"
        },
        "price": 130,
        "available": false
@@ -6670,8 +6670,8 @@
         "ar": "شيش طاووق كلاسيك"
        },
        "desc": {
-        "en": "Marinated chicken cubes in yogurt, lemon and garlic, grilled over charcoal and served with garlic sauce, fries and warm bread.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk\nMay also contain: Mustard · Sesame",
-        "ar": "مكعبات دجاج متبّلة بالزبادي والليمون والثوم، مشوية على الفحم وتُقدَّم مع صلصة الثوم والبطاطس المقلية والخبز الدافئ.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: الخردل ‏·‏ السمسم"
+        "en": "Marinated chicken cubes in yogurt, lemon and garlic, grilled over charcoal and served with garlic sauce, fries and warm bread.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame",
+        "ar": "مكعبات دجاج متبّلة بالزبادي والليمون والثوم، مشوية على الفحم وتُقدَّم مع صلصة الثوم والبطاطس المقلية والخبز الدافئ.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم"
        },
        "price": 85,
        "available": false
@@ -6685,8 +6685,8 @@
         "ar": "كباب لبناني"
        },
        "desc": {
-        "en": "Juicy skewers of minced beef and lamb with parsley and onion, charcoal-grilled and served with grilled tomato and warm bread.\nAllergens: 🌾 Gluten\nMay also contain: Sesame",
-        "ar": "أسياخ طرية من اللحم البقري والضأن المفروم مع البقدونس والبصل، مشوية على الفحم وتُقدَّم مع الطماطم المشوية والخبز الدافئ.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين\nقد يحتوي أيضًا على: السمسم"
+        "en": "Juicy skewers of minced beef and lamb with parsley and onion, charcoal-grilled and served with grilled tomato and warm bread.\nAllergens: 🌾 Gluten · ⚪ Sesame",
+        "ar": "أسياخ طرية من اللحم البقري والضأن المفروم مع البقدونس والبصل، مشوية على الفحم وتُقدَّم مع الطماطم المشوية والخبز الدافئ.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏⚪‏ السمسم"
        },
        "price": 85,
        "available": false
@@ -6700,8 +6700,8 @@
         "ar": "براوني مع آيس كريم الفانيلا"
        },
        "desc": {
-        "en": "Warm, fudgy chocolate brownie topped with a scoop of vanilla ice cream and a drizzle of chocolate sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk\nMay also contain: Tree nuts · Soya",
-        "ar": "براوني شوكولاتة دافئ وغني تعلوه كرة آيس كريم فانيلا ورذاذ من صلصة الشوكولاتة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: المكسرات ‏·‏ الصويا"
+        "en": "Warm, fudgy chocolate brownie topped with a scoop of vanilla ice cream and a drizzle of chocolate sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "براوني شوكولاتة دافئ وغني تعلوه كرة آيس كريم فانيلا ورذاذ من صلصة الشوكولاتة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 55,
        "available": false
@@ -6715,8 +6715,8 @@
         "ar": "فوندو الشوكولاتة"
        },
        "desc": {
-        "en": "Silky melted chocolate served warm with fresh fruit, marshmallows and biscuits for dipping. Perfect for sharing.\nAllergens: 🌾 Gluten · 🥛 Milk\nMay also contain: Eggs · Tree nuts · Soya",
-        "ar": "شوكولاتة ذائبة حريرية تُقدَّم دافئة مع الفواكه الطازجة والمارشميلو والبسكويت للغمس. مثالية للمشاركة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: البيض ‏·‏ المكسرات ‏·‏ الصويا"
+        "en": "Silky melted chocolate served warm with fresh fruit, marshmallows and biscuits for dipping. Perfect for sharing.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "شوكولاتة ذائبة حريرية تُقدَّم دافئة مع الفواكه الطازجة والمارشميلو والبسكويت للغمس. مثالية للمشاركة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 50,
        "available": false
@@ -6730,8 +6730,8 @@
         "ar": "سان سيباستيان"
        },
        "desc": {
-        "en": "Creamy Basque-style cheesecake with a caramelized top and a soft, custard-like center.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "تشيز كيك كريمي على الطريقة الباسكية بوجه مكرمل وقلب طري كالكاسترد.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+        "en": "Creamy Basque-style cheesecake with a caramelized top and a soft, custard-like center.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "تشيز كيك كريمي على الطريقة الباسكية بوجه مكرمل وقلب طري كالكاسترد.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 55,
        "available": false
@@ -6745,8 +6745,8 @@
         "ar": "طبق الأجبان"
        },
        "desc": {
-        "en": "A selection of fine cheeses served with fresh fruit, nuts and honey.\nAllergens: 🥛 Milk · 🌰 Tree nuts\nMay also contain: Gluten · Sulphites",
-        "ar": "تشكيلة من الأجبان الفاخرة تُقدَّم مع الفواكه الطازجة والمكسرات والعسل.\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات\nقد يحتوي أيضًا على: الغلوتين ‏·‏ الكبريتيت"
+        "en": "A selection of fine cheeses served with fresh fruit, nuts and honey.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts · 🧪 Sulphites",
+        "ar": "تشكيلة من الأجبان الفاخرة تُقدَّم مع الفواكه الطازجة والمكسرات والعسل.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 75,
        "available": false
@@ -6820,8 +6820,8 @@
         "ar": "تيكي كولادا"
        },
        "desc": {
-        "en": "A creamy, blended tropical drink of pineapple, mango, coconut milk, and fresh cream over crushed ice, served in a coconut tiki glass with powdered sugar and an edible flower.\nAllergens: 🥛 Milk   |   🥥 Coconut",
-        "ar": "مشروب استوائي كريمي مخفوق من الأناناس والمانجو وحليب جوز الهند والقشدة الطازجة فوق الثلج المجروش، يُقدَّم في كأس تيكي من جوز الهند مع السكر البودرة.\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏|‏ ‏🥥‏ جوز الهند"
+        "en": "A creamy, blended tropical drink of pineapple, mango, coconut milk, and fresh cream over crushed ice, served in a coconut tiki glass with powdered sugar and an edible flower.\nAllergens: 🥛 Milk   |   🥥 Coconut",
+        "ar": "مشروب استوائي كريمي مخفوق من الأناناس والمانجو وحليب جوز الهند والقشدة الطازجة فوق الثلج المجروش، يُقدَّم في كأس تيكي من جوز الهند مع السكر البودرة.\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏|‏ ‏🥥‏ جوز الهند"
        },
        "price": 40,
        "available": true
@@ -6835,8 +6835,8 @@
         "ar": "موهيتو الخيار وعشبة الليمون"
        },
        "desc": {
-        "en": "A refreshing blend of muddled cucumber, mint, lime, and lemongrass syrup topped with soda over crushed ice, garnished with mint and cucumber.\nAllergens: ✔ None declared\nMay contain: Sulphites",
-        "ar": "مزيج منعش من الخيار المهروس والنعناع والليمون الأخضر وشراب عشبة الليمون تعلوه المياه الغازية فوق الثلج المجروش، ويُزيَّن بالنعناع والخيار.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد\nقد يحتوي على: الكبريتيت"
+        "en": "A refreshing blend of muddled cucumber, mint, lime, and lemongrass syrup topped with soda over crushed ice, garnished with mint and cucumber.\nAllergens: 🧪 Sulphites",
+        "ar": "مزيج منعش من الخيار المهروس والنعناع والليمون الأخضر وشراب عشبة الليمون تعلوه المياه الغازية فوق الثلج المجروش، ويُزيَّن بالنعناع والخيار.\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 40,
        "available": true
@@ -6850,8 +6850,8 @@
         "ar": "سيلورز نيفي"
        },
        "desc": {
-        "en": "A fruity swizzle of blackberry, raspberries, passion fruit puree, pineapple juice, vanilla syrup, and mint over crushed ice, garnished with mint sprigs, dehydrated berries, and powdered sugar.\nAllergens: ✔ None declared\nMay contain: Sulphites",
-        "ar": "مشروب فواكه منعش من التوت الأسود والتوت الأحمر وهريس الباشن فروت وعصير الأناناس وشراب الفانيلا والنعناع فوق الثلج المجروش، يُزيَّن بأغصان النعناع والتوت المجفف والسكر البودرة.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد\nقد يحتوي على: الكبريتيت"
+        "en": "A fruity swizzle of blackberry, raspberries, passion fruit puree, pineapple juice, vanilla syrup, and mint over crushed ice, garnished with mint sprigs, dehydrated berries, and powdered sugar.\nAllergens: 🧪 Sulphites",
+        "ar": "مشروب فواكه منعش من التوت الأسود والتوت الأحمر وهريس الباشن فروت وعصير الأناناس وشراب الفانيلا والنعناع فوق الثلج المجروش، يُزيَّن بأغصان النعناع والتوت المجفف والسكر البودرة.\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 40,
        "available": true
@@ -6865,8 +6865,8 @@
         "ar": "نوخيتو الريحان"
        },
        "desc": {
-        "en": "A crisp swizzle of cucumber, basil leaves, lime wedges, and simple syrup topped with soda water over crushed ice, garnished with cucumber and a basil leaf.\nAllergens: ✔ None declared",
-        "ar": "مشروب منعش من الخيار وأوراق الريحان وشرائح الليمون الأخضر وشراب السكر تعلوه مياه الصودا فوق الثلج المجروش، ويُزيَّن بالخيار وورقة ريحان.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "A crisp swizzle of cucumber, basil leaves, lime wedges, and simple syrup topped with soda water over crushed ice, garnished with cucumber and a basil leaf.\nAllergens: ✔ None declared",
+        "ar": "مشروب منعش من الخيار وأوراق الريحان وشرائح الليمون الأخضر وشراب السكر تعلوه مياه الصودا فوق الثلج المجروش، ويُزيَّن بالخيار وورقة ريحان.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 40,
        "available": true
@@ -6880,8 +6880,8 @@
         "ar": "شاي مثلج بالفواكه الحمراء والباشن فروت"
        },
        "desc": {
-        "en": "Chilled tea infused with red berries and tangy passion fruit, served over ice.\nAllergens: ✔ None declared\nMay contain: Sulphites",
-        "ar": "شاي مثلج منقوع بالفواكه الحمراء والباشن فروت المنعش، يُقدَّم فوق الثلج.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد\nقد يحتوي على: الكبريتيت"
+        "en": "Chilled tea infused with red berries and tangy passion fruit, served over ice.\nAllergens: 🧪 Sulphites",
+        "ar": "شاي مثلج منقوع بالفواكه الحمراء والباشن فروت المنعش، يُقدَّم فوق الثلج.\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 30,
        "available": true
@@ -6895,8 +6895,8 @@
         "ar": "شاي مثلج بالليمون والنعناع"
        },
        "desc": {
-        "en": "Classic iced tea brightened with fresh lemon and cool mint.\nAllergens: ✔ None declared",
-        "ar": "شاي مثلج كلاسيكي بنكهة الليمون المنعشة والنعناع البارد.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Classic iced tea brightened with fresh lemon and cool mint.\nAllergens: ✔ None declared",
+        "ar": "شاي مثلج كلاسيكي بنكهة الليمون المنعشة والنعناع البارد.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "available": true
@@ -6910,8 +6910,8 @@
         "ar": "شاي مثلج بالخوخ"
        },
        "desc": {
-        "en": "Smooth iced tea with sweet, juicy peach, served ice cold.\nAllergens: ✔ None declared\nMay contain: Sulphites",
-        "ar": "شاي مثلج ناعم بنكهة الخوخ الحلوة والعصيرية، يُقدَّم بارداً جداً.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد\nقد يحتوي على: الكبريتيت"
+        "en": "Smooth iced tea with sweet, juicy peach, served ice cold.\nAllergens: 🧪 Sulphites",
+        "ar": "شاي مثلج ناعم بنكهة الخوخ الحلوة والعصيرية، يُقدَّم بارداً جداً.\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 30,
        "available": true
@@ -6925,8 +6925,8 @@
         "ar": "عصير برتقال"
        },
        "desc": {
-        "en": "Freshly squeezed orange juice served chilled.\nAllergens: ✔ None declared",
-        "ar": "عصير برتقال طازج معصور عند الطلب، يُقدَّم بارداً.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Freshly squeezed orange juice served chilled.\nAllergens: ✔ None declared",
+        "ar": "عصير برتقال طازج معصور عند الطلب، يُقدَّم بارداً.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "available": true
@@ -6940,8 +6940,8 @@
         "ar": "ليمون بالنعناع"
        },
        "desc": {
-        "en": "Fresh lemon juice blended with mint leaves, tangy and refreshing.\nAllergens: ✔ None declared",
-        "ar": "عصير ليمون طازج ممزوج بأوراق النعناع، منعش وبطعم حامض لذيذ.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Fresh lemon juice blended with mint leaves, tangy and refreshing.\nAllergens: ✔ None declared",
+        "ar": "عصير ليمون طازج ممزوج بأوراق النعناع، منعش وبطعم حامض لذيذ.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "available": true
@@ -6955,8 +6955,8 @@
         "ar": "عصير أناناس"
        },
        "desc": {
-        "en": "Sweet, tropical pineapple juice, served chilled.\nAllergens: ✔ None declared",
-        "ar": "عصير أناناس استوائي حلو الطعم، يُقدَّم بارداً.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Sweet, tropical pineapple juice, served chilled.\nAllergens: ✔ None declared",
+        "ar": "عصير أناناس استوائي حلو الطعم، يُقدَّم بارداً.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "available": true
@@ -6970,8 +6970,8 @@
         "ar": "عصير فراولة"
        },
        "desc": {
-        "en": "Ripe strawberries blended into a smooth, naturally sweet juice.\nAllergens: ✔ None declared",
-        "ar": "فراولة ناضجة مخفوقة في عصير ناعم وحلو بشكل طبيعي.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Ripe strawberries blended into a smooth, naturally sweet juice.\nAllergens: ✔ None declared",
+        "ar": "فراولة ناضجة مخفوقة في عصير ناعم وحلو بشكل طبيعي.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "available": true
@@ -6985,8 +6985,8 @@
         "ar": "أمريكانو"
        },
        "desc": {
-        "en": "Allergens: ✔ None declared",
-        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "available": true
@@ -7000,8 +7000,8 @@
         "ar": "إسبريسو"
        },
        "desc": {
-        "en": "Allergens: ✔ None declared",
-        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "available": true
@@ -7015,8 +7015,8 @@
         "ar": "إسبريسو دبل"
        },
        "desc": {
-        "en": "Allergens: ✔ None declared",
-        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "available": true
@@ -7030,8 +7030,8 @@
         "ar": "ماكياتو"
        },
        "desc": {
-        "en": "Allergens: 🥛 Milk",
-        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 30,
        "available": true
@@ -7045,8 +7045,8 @@
         "ar": "كابتشينو"
        },
        "desc": {
-        "en": "Allergens: 🥛 Milk",
-        "ar": "إسبريسو مع الحليب المبخّر وطبقة كثيفة من الرغوة المخملية.\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
+        "en": "Allergens: 🥛 Milk",
+        "ar": "إسبريسو مع الحليب المبخّر وطبقة كثيفة من الرغوة المخملية.\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 30,
        "available": true
@@ -7060,8 +7060,8 @@
         "ar": "لاتيه"
        },
        "desc": {
-        "en": "Allergens: 🥛 Milk",
-        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 35,
        "available": true
@@ -7075,8 +7075,8 @@
         "ar": "شوكولاتة ساخنة"
        },
        "desc": {
-        "en": "Rich, creamy chocolate blended with steamed milk.\nAllergens: 🥛 Milk\nMay also contain: Tree nuts · Soya",
-        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب\nقد يحتوي أيضًا على: المكسرات ‏·‏ الصويا"
+        "en": "Rich, creamy chocolate blended with steamed milk.\nAllergens: 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 35,
        "available": true
@@ -7090,8 +7090,8 @@
         "ar": "قهوة تركية"
        },
        "desc": {
-        "en": "Allergens: ✔ None declared",
-        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "available": true
@@ -7105,8 +7105,8 @@
         "ar": "سبانش لاتيه"
        },
        "desc": {
-        "en": "Allergens: 🥛 Milk",
-        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 35,
        "available": true
@@ -7120,8 +7120,8 @@
         "ar": "شاي بريكفاست الإنجليزي"
        },
        "desc": {
-        "en": "A classic, robust black tea blend with a bold, full flavour.\nAllergens: ✔ None declared",
-        "ar": "مزيج كلاسيكي من الشاي الأسود القوي بنكهة غنية.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "A classic, robust black tea blend with a bold, full flavour.\nAllergens: ✔ None declared",
+        "ar": "مزيج كلاسيكي من الشاي الأسود القوي بنكهة غنية.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "available": true
@@ -7135,8 +7135,8 @@
         "ar": "شاي زهور البابونج الطبيعية"
        },
        "desc": {
-        "en": "A soothing, caffeine-free infusion of whole chamomile flowers.\nAllergens: ✔ None declared",
-        "ar": "منقوع مهدّئ خالٍ من الكافيين من زهور البابونج الكاملة.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "A soothing, caffeine-free infusion of whole chamomile flowers.\nAllergens: ✔ None declared",
+        "ar": "منقوع مهدّئ خالٍ من الكافيين من زهور البابونج الكاملة.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "available": true
@@ -7150,8 +7150,8 @@
         "ar": "شاي إيرل غراي"
        },
        "desc": {
-        "en": "Fine black tea scented with fragrant bergamot.\nAllergens: ✔ None declared",
-        "ar": "شاي أسود فاخر معطّر بالبرغموت العطري.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Fine black tea scented with fragrant bergamot.\nAllergens: ✔ None declared",
+        "ar": "شاي أسود فاخر معطّر بالبرغموت العطري.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "available": true
@@ -7165,8 +7165,8 @@
         "ar": "الشاي الأخضر الطبيعي"
        },
        "desc": {
-        "en": "Light, fresh green tea with a clean, gentle taste.\nAllergens: ✔ None declared",
-        "ar": "شاي أخضر خفيف ومنعش بمذاق نقي ولطيف.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Light, fresh green tea with a clean, gentle taste.\nAllergens: ✔ None declared",
+        "ar": "شاي أخضر خفيف ومنعش بمذاق نقي ولطيف.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "available": true
@@ -7180,8 +7180,8 @@
         "ar": "شاي مغربي"
        },
        "desc": {
-        "en": "Green tea infused with fresh mint, brewed in the traditional Moroccan style.\nAllergens: ✔ None declared",
-        "ar": "شاي أخضر منقوع بالنعناع الطازج ومحضّر على الطريقة المغربية التقليدية.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Green tea infused with fresh mint, brewed in the traditional Moroccan style.\nAllergens: ✔ None declared",
+        "ar": "شاي أخضر منقوع بالنعناع الطازج ومحضّر على الطريقة المغربية التقليدية.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "available": true
@@ -7195,8 +7195,8 @@
         "ar": "مياه فوس معدنية – صغيرة"
        },
        "desc": {
-        "en": "Allergens: ✔ None declared",
-        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 18,
        "available": true
@@ -7210,8 +7210,8 @@
         "ar": "مياه فوس معدنية – كبيرة"
        },
        "desc": {
-        "en": "Allergens: ✔ None declared",
-        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 28,
        "available": true
@@ -7225,8 +7225,8 @@
         "ar": "مياه فوس الغازية – صغيرة"
        },
        "desc": {
-        "en": "Allergens: ✔ None declared",
-        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 18,
        "available": true
@@ -7240,8 +7240,8 @@
         "ar": "مياه فوس الغازية – كبيرة"
        },
        "desc": {
-        "en": "Allergens: ✔ None declared",
-        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 28,
        "available": true
@@ -7255,8 +7255,8 @@
         "ar": "صودا"
        },
        "desc": {
-        "en": "Pepsi, Diet Pepsi, Miranda orange, Ginger ale, Tonic water, Soda water, 7up, 7Diet 7up.\nAllergens: ✔ None declared\nMay contain: Sulphites",
-        "ar": "بيبسي، بيبسي دايت، ميرندا برتقال، جينجر أيل، ماء التونيك، مياه صودا، سفن أب، سفن أب دايت.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد\nقد يحتوي على: الكبريتيت"
+        "en": "Pepsi, Diet Pepsi, Miranda orange, Ginger ale, Tonic water, Soda water, 7up, 7Diet 7up.\nAllergens: 🧪 Sulphites",
+        "ar": "بيبسي، بيبسي دايت، ميرندا برتقال، جينجر أيل، ماء التونيك، مياه صودا، سفن أب، سفن أب دايت.\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 25,
        "available": true
@@ -7270,8 +7270,8 @@
         "ar": "ريد بول مشروب الطاقة"
        },
        "desc": {
-        "en": "Allergens: ✔ None declared   |   ⚡ Caffeine",
-        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد ‏|‏ ‏⚡‏ كافيين"
+        "en": "Allergens: ✔ None declared   |   ⚡ Caffeine",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد ‏|‏ ‏⚡‏ كافيين"
        },
        "price": 35,
        "available": true
