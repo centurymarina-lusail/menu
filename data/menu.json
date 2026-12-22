@@ -6190,8 +6190,8 @@
         "ar": "كيساديا"
        },
        "desc": {
-        "en": "Melted cheese, peppers, salsa. Chicken / beef.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🫘 Soya",
-        "ar": "جبن ذائب، فلفل، صلصة السالسا. دجاج / لحم بقري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا"
+        "en": "Melted cheese, peppers, salsa. Chicken / beef.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🥬 Celery",
+        "ar": "جبن ذائب، فلفل، صلصة السالسا. دجاج / لحم بقري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": "55 / 60",
        "available": true
@@ -6220,8 +6220,8 @@
         "ar": "ثلاثية السلايدر"
        },
        "desc": {
-        "en": "Three mini beef burgers, cheddar, pickles, fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
-        "ar": "ثلاث قطع برجر لحم بقري صغيرة، جبن شيدر، مخلل، بطاطس مقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Three mini beef burgers, cheddar, pickles, fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "ثلاث قطع برجر لحم بقري صغيرة، جبن شيدر، مخلل، بطاطس مقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 70,
        "available": true
@@ -6265,8 +6265,8 @@
         "ar": "كلوب ساندويتش"
        },
        "desc": {
-        "en": "Grilled chicken, egg, tomato, lettuce, toasted bread. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya",
-        "ar": "دجاج مشوي، بيض، طماطم، خس، خبز محمّص. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا"
+        "en": "Grilled chicken, egg, tomato, lettuce, toasted bread. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites",
+        "ar": "دجاج مشوي، بيض، طماطم، خس، خبز محمّص. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 65,
        "available": true
@@ -6355,8 +6355,8 @@
         "ar": "أم علي"
        },
        "desc": {
-        "en": "Warm pastry pudding, nuts, cream.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🥜 Peanuts · 🧪 Sulphites",
-        "ar": "حلوى العجين الدافئة، مكسرات، كريمة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🥜‏ الفول السوداني ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Warm pastry pudding, nuts, cream.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts · 🧪 Sulphites",
+        "ar": "حلوى العجين الدافئة، مكسرات، كريمة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 36,
        "available": true
@@ -6475,8 +6475,8 @@
         "ar": "ساندويتش فيلي تشيز ستيك"
        },
        "desc": {
-        "en": "Thinly sliced beef sauteed with onions and peppers, smothered in melted cheese and tucked into a warm toasted roll, served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya",
-        "ar": "شرائح لحم بقري رقيقة مُسوّاة مع البصل والفلفل، مغطاة بالجبن الذائب في رغيف محمّص دافئ، تُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا"
+        "en": "Thinly sliced beef sauteed with onions and peppers, smothered in melted cheese and tucked into a warm toasted roll, served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "شرائح لحم بقري رقيقة مُسوّاة مع البصل والفلفل، مغطاة بالجبن الذائب في رغيف محمّص دافئ، تُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 85,
        "available": false
@@ -6535,8 +6535,8 @@
         "ar": "كيساديا الدجاج"
        },
        "desc": {
-        "en": "Grilled tortilla filled with seasoned chicken and melted cheese, served with guacamole, sour cream and salsa.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🫘 Soya",
-        "ar": "تورتيلا مشوية محشوة بدجاج متبّل وجبن ذائب، تُقدَّم مع الغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا"
+        "en": "Grilled tortilla filled with seasoned chicken and melted cheese, served with guacamole, sour cream and salsa.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🥬 Celery",
+        "ar": "تورتيلا مشوية محشوة بدجاج متبّل وجبن ذائب، تُقدَّم مع الغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 80,
        "available": false
