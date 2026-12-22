@@ -1542,21 +1542,6 @@
      ],
      "items": [
       {
-       "id": "pa5552127d8",
-       "photo": "images/the-4-regions/pa5552127d8-mwbale4f.jpg",
-       "group": "",
-       "title": {
-        "en": "pasta test 2",
-        "ar": ""
-       },
-       "desc": {
-        "en": "test 2",
-        "ar": ""
-       },
-       "price": 100,
-       "available": true
-      },
-      {
        "id": "gf001",
        "group": "soup",
        "title": {
@@ -7481,5 +7466,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T12:57:45.201Z"
+ "updated": "2026-12-22T14:40:58.237Z"
 }
