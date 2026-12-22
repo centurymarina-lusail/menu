@@ -3724,7 +3724,7 @@
         "ar": "بيبسي، بيبسي دايت، ميرندا برتقال، جينجر أيل، ماء التونيك، مياه صودا، سفن أب، سفن أب دايت."
        },
        "price": 25,
-       "photo": "",
+       "photo": "images/knife/drink-soft-drinks-group.jpg",
        "available": true
       },
       {
@@ -3739,7 +3739,7 @@
         "ar": ""
        },
        "price": 35,
-       "photo": "",
+       "photo": "images/knife/drink-red-bull-2.jpg",
        "available": true
       },
       {
@@ -3769,7 +3769,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-orange-juice.jpg",
        "available": true
       },
       {
@@ -3784,7 +3784,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-lemon-juice.jpg",
        "available": true
       },
       {
@@ -3814,7 +3814,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-pineapple-juice.jpg",
        "available": true
       },
       {
@@ -3829,7 +3829,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-strawberry-juice.jpg",
        "available": true
       },
       {
@@ -3844,7 +3844,7 @@
         "ar": ""
        },
        "price": 28,
-       "photo": "",
+       "photo": "images/knife/drink-voss-still-3.jpg",
        "available": true
       },
       {
@@ -3859,7 +3859,7 @@
         "ar": ""
        },
        "price": 18,
-       "photo": "",
+       "photo": "images/knife/drink-voss-still-3.jpg",
        "available": true
       },
       {
@@ -3874,7 +3874,7 @@
         "ar": ""
        },
        "price": 28,
-       "photo": "",
+       "photo": "images/knife/drink-voss-sparkling-2.jpg",
        "available": true
       },
       {
@@ -3889,7 +3889,7 @@
         "ar": ""
        },
        "price": 18,
-       "photo": "",
+       "photo": "images/knife/drink-voss-sparkling-2.jpg",
        "available": true
       },
       {
@@ -3964,7 +3964,7 @@
         "ar": "بدون كحول."
        },
        "price": 45,
-       "photo": "",
+       "photo": "images/knife/drink-pina-colada.jpg",
        "available": true
       },
       {
@@ -4024,7 +4024,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-espresso-cup.jpg",
        "available": true
       },
       {
@@ -4039,7 +4039,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-double-espresso-cup.jpg",
        "available": true
       },
       {
@@ -4054,7 +4054,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-americano-cup.jpg",
        "available": true
       },
       {
@@ -4069,7 +4069,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-macchiato-cup.jpg",
        "available": true
       },
       {
@@ -4084,7 +4084,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-cappuccino-cup.jpg",
        "available": true
       },
       {
@@ -4099,7 +4099,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-cafe-latte-cup.jpg",
        "available": true
       },
       {
@@ -4114,7 +4114,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-hot-chocolate-cup.jpg",
        "available": true
       },
       {
@@ -4129,7 +4129,7 @@
         "ar": ""
        },
        "price": 30,
-       "photo": "",
+       "photo": "images/knife/drink-turkish-coffee-cup.jpg",
        "available": true
       },
       {
@@ -4144,7 +4144,7 @@
         "ar": ""
        },
        "price": 35,
-       "photo": "",
+       "photo": "images/knife/tea-english-breakfast.jpg",
        "available": true
       },
       {
@@ -4159,7 +4159,7 @@
         "ar": ""
        },
        "price": 35,
-       "photo": "",
+       "photo": "images/knife/tea-green-tea.jpg",
        "available": true
       },
       {
@@ -4174,7 +4174,7 @@
         "ar": ""
        },
        "price": 35,
-       "photo": "",
+       "photo": "images/knife/tea-earl-grey.jpg",
        "available": true
       },
       {
@@ -4204,7 +4204,7 @@
         "ar": ""
        },
        "price": 35,
-       "photo": "",
+       "photo": "images/knife/tea-chamomile.jpg",
        "available": true
       },
       {
@@ -4219,7 +4219,7 @@
         "ar": ""
        },
        "price": 35,
-       "photo": "",
+       "photo": "images/knife/tea-peppermint.jpg",
        "available": true
       },
       {
@@ -4239,7 +4239,7 @@
       },
       {
        "id": "p2ea1f4f28f",
-       "photo": "",
+       "photo": "images/knife/drink-virgin-mojito.jpg",
        "group": "mocktails",
        "title": {
         "en": "Virgin Mojito",
