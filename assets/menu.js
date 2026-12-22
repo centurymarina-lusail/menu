@@ -17,9 +17,8 @@
   /* browser bar colour and landing "door" colour for each look */
   var THEME_COLOR = { hotel: '#ffffff', north: '#163340', regions: '#fbfbf8', knife: '#724b4e', room: '#ffffff', soon: '#111b28' };
   var DOOR_COLOR = { north: '#163340', regions: '#e9f0ed', knife: '#220409', room: '#f1f4f6', soon: '#111b28' };
-  /* every outlet shares the same navigation: photo tiles, category buttons, search, tap to open.
-     Only these looks also put a photo banner behind each category title */
-  var BANNER = { knife: true };
+  /* every outlet shares the same navigation: photo tiles, category buttons, search,
+     a photo banner behind each category title, dish cards, tap to open */
 
   var TEXT = {
     en: {
@@ -232,7 +231,6 @@
 
   function drawSection(r, s) {
     setChrome(r.theme, '#/' + encodeURIComponent(r.id), r, tx(s.name) + ' · ' + tx(r.name), tx(s.name));
-    var banner = BANNER[r.theme];
     var all = s.items || [];
     var mains = all.filter(function (it) { return it.main; });
     var items = all.filter(function (it) { return !it.main; });
@@ -255,13 +253,13 @@
       : '';
     var feature = mains.length ? '<div class="features">' + mains.map(featureHtml).join('') + '</div>' : '';
     var body = blocks.map(function (b) {
-      var photo = banner ? firstPhoto(b.items) : '';
+      var photo = firstPhoto(b.items);
       return '<section class="group" id="g-' + esc(b.id) + '">' +
         (b.name ? '<h2 class="group-title' + (photo ? ' has-img' : '') + '"' + bgStyle(photo) + '><span>' + esc(b.name) + '</span></h2>' : '') +
         '<div class="items">' + b.items.map(function (it) { return itemHtml(it); }).join('') + '</div></section>';
     }).join('');
     if (!blocks.length && !mains.length) body = emptyHtml();
-    return '<section class="menu' + (chips ? ' has-chips' : '') + '"><header class="menu-head"><h1>' + esc(tx(s.name)) + '</h1></header>' +
+    return '<section class="menu' + (named.length ? ' has-chips' : '') + '"><header class="menu-head"><h1>' + esc(tx(s.name)) + '</h1></header>' +
       chips + search + feature + body +
       '<p class="noresults" id="noresults" hidden>' + t('noResults') + '</p>' +
       '<p class="foot">' + esc(tx(r.name)) + ' · ' + esc(tx(data.hotel.name)) + '</p></section>';
