@@ -67,6 +67,11 @@
   var firstPaint = true;
   var observer = null;
 
+  // Description text, with the allergens always on a line of their own.
+  function descHtml(s) {
+    var m = /\s*((?:Allergens|مسببات الحساسية)\s*:[\s\S]*)$/i.exec(s);
+    return m ? esc(s.slice(0, m.index)) + '<span class="allergens">' + esc(m[1]) + '</span>' : esc(s);
+  }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -197,7 +202,7 @@
     return '<article class="item' + (off ? ' item-off' : '') + (photo ? ' has-ph' : '') + '" data-q="' + searchKey(it) + '"' + (rich ? ' data-open="' + esc(it.id) + '"' : '') + '>' + photo +
       '<div class="item-body"><div class="item-row"><h3 class="item-name">' + esc(name) + '</h3><span class="item-lead" aria-hidden="true"></span>' +
       '<p class="price">' + priceHtml(it.price) + '</p></div>' +
-      (desc ? '<p class="item-desc">' + esc(desc) + '</p>' : '') +
+      (desc ? '<p class="item-desc">' + descHtml(desc) + '</p>' : '') +
       (off ? '<span class="item-flag">' + t('off') + '</span>' : '') +
       '</div></article>';
   }
@@ -219,7 +224,7 @@
     }
     return '<article class="feature' + (off ? ' item-off' : '') + '" data-q="' + searchKey(it) + '">' + gal +
       '<div class="feature-tx"><div class="feature-row"><h2 class="feature-name">' + esc(name) + '</h2><p class="price">' + priceHtml(it.price) + '</p></div>' +
-      (desc ? '<p class="feature-desc">' + esc(desc) + '</p>' : '') +
+      (desc ? '<p class="feature-desc">' + descHtml(desc) + '</p>' : '') +
       (off ? '<span class="item-flag">' + t('off') + '</span>' : '') + '</div></article>';
   }
 
@@ -315,7 +320,7 @@
     img.hidden = !src;
     if (src) { img.src = src; img.alt = tx(it.title); } else img.removeAttribute('src');
     document.getElementById('zoomTitle').textContent = tx(it.title);
-    document.getElementById('zoomDesc').textContent = tx(it.desc);
+    document.getElementById('zoomDesc').innerHTML = descHtml(tx(it.desc));
     document.getElementById('zoomDesc').hidden = !tx(it.desc);
     document.getElementById('zoomPrice').innerHTML = priceHtml(it.price);
     if (zoom.showModal) zoom.showModal(); else zoom.setAttribute('open', '');
