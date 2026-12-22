@@ -6126,12 +6126,12 @@
        "photo": "",
        "group": "bites",
        "title": {
-        "en": "Halloumi Fries",
-        "ar": "أصابع الحلوم المقلية"
+        "en": "Mozzarella Sticks",
+        "ar": "أصابع الموزاريلا"
        },
        "desc": {
-        "en": "Halloumi sticks, sumac, pomegranate molasses.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "أصابع جبن الحلوم، سماق، دبس الرمان.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+        "en": "Breaded mozzarella, oregano, paprika.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "جبن موزاريلا بالبقسماط، أوريغانو، بابريكا.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 45,
        "available": true
@@ -6276,12 +6276,12 @@
        "photo": "",
        "group": "burgers-more",
        "title": {
-        "en": "Grilled Chicken Wrap",
-        "ar": "راب الدجاج المشوي"
+        "en": "Shish Taouk Wrap",
+        "ar": "راب شيش طاووق"
        },
        "desc": {
-        "en": "Tawook-style chicken, garlic sauce, pickles. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
-        "ar": "دجاج على طريقة الطاووق، صلصة الثوم، مخلل. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Grilled shish taouk chicken marinated in yogurt, lemon and garlic, garlic sauce, pickles. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
+        "ar": "دجاج شيش طاووق مشوي متبّل بالزبادي والليمون والثوم، صلصة الثوم، مخلل. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 58,
        "available": true
