@@ -3717,10 +3717,10 @@
        "group": "soft-drinks",
        "title": {
         "en": "Soda",
-        "ar": "مشريوب غازي"
+        "ar": "مشروب غازي"
        },
        "desc": {
-        "en": "Pepsi, Diet Pepsi, Miranda orange, Ginger ale, Tonic water, Soda water, 7up, 7Diet 7up.",
+        "en": "Pepsi, Diet Pepsi, Mirinda orange, Ginger ale, Tonic water, Soda water, 7up, Diet 7up.",
         "ar": "بيبسي، بيبسي دايت، ميرندا برتقال، جينجر أيل، ماء التونيك، مياه صودا، سفن أب، سفن أب دايت."
        },
        "price": 25,
@@ -3901,7 +3901,7 @@
        },
        "desc": {
         "en": "Gin or Whisky",
-        "ar": ""
+        "ar": "جن أو ويسكي"
        },
        "price": 40,
        "photo": "",
@@ -3912,11 +3912,11 @@
        "group": "non-alcoholic-drinks",
        "title": {
         "en": "Bottle of virgin spirits",
-        "ar": "زجاجة"
+        "ar": "زجاجة شراب دون كحول"
        },
        "desc": {
         "en": "Gin or Whisky",
-        "ar": ""
+        "ar": "جن أو ويسكي"
        },
        "price": 250,
        "photo": "",
@@ -3926,12 +3926,12 @@
        "id": "b066",
        "group": "non-alcoholic-drinks",
        "title": {
-        "en": "Glass of wine",
+        "en": "Glass of alcohol-free wine",
         "ar": "كأس نبيذ بدون كحول"
        },
        "desc": {
-        "en": "White, Rose or Red.",
-        "ar": ""
+        "en": "White, Rosé or Red",
+        "ar": "أبيض أو وردي أو أحمر"
        },
        "price": 45,
        "photo": "",
@@ -3941,12 +3941,12 @@
        "id": "b067",
        "group": "non-alcoholic-drinks",
        "title": {
-        "en": "Bottle of Wine",
+        "en": "Bottle of alcohol-free wine",
         "ar": "زجاجة نبيذ دون كحول"
        },
        "desc": {
-        "en": "White, Rose or Red",
-        "ar": ""
+        "en": "White, Rosé or Red",
+        "ar": "أبيض أو وردي أو أحمر"
        },
        "price": 170,
        "photo": "",
@@ -4243,11 +4243,11 @@
        "group": "mocktails",
        "title": {
         "en": "Virgin Mojito",
-        "ar": "مخيتو فيرجين"
+        "ar": "موهيتو بدون كحول"
        },
        "desc": {
         "en": "Refreshing virgin mojito, fresh mint combined with fresh lime wedges, topped up with fizzy water.\nCan add fresh fruits.",
-        "ar": ""
+        "ar": "موهيتو منعش بدون كحول، نعناع طازج مع شرائح الليمون الأخضر الطازج، يضاف إليه الماء الغازي.\nيمكن إضافة فواكه طازجة."
        },
        "price": 35,
        "available": true
