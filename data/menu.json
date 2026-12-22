@@ -6078,7 +6078,7 @@
      "items": [
       {
        "id": "pe15d1d77f0",
-       "photo": "images/coming-soon/pbc1bd1a45b-mwuhvh96.jpg",
+       "photo": "images/coming-soon/food-caesar-chicken-shrimp.jpg",
        "group": "bites",
        "title": {
         "en": "Caesar Salad",
@@ -6093,7 +6093,7 @@
       },
       {
        "id": "pe30a201c00",
-       "photo": "images/coming-soon/food-fish-chips.jpg",
+       "photo": "images/coming-soon/food-fish-chips-2.jpg",
        "group": "bites",
        "title": {
         "en": "Fish & Chips",
@@ -6108,7 +6108,7 @@
       },
       {
        "id": "pc9abe6fc21",
-       "photo": "images/coming-soon/food-loaded-fries.jpg",
+       "photo": "images/coming-soon/food-loaded-fries-2.jpg",
        "group": "bites",
        "title": {
         "en": "Loaded Fries",
@@ -6153,7 +6153,7 @@
       },
       {
        "id": "pb085e70469",
-       "photo": "images/coming-soon/food-cheese-nachos.jpg",
+       "photo": "images/coming-soon/food-cheese-nachos-2.jpg",
        "group": "bites",
        "title": {
         "en": "Cheese Nachos",
@@ -6168,7 +6168,7 @@
       },
       {
        "id": "p2e7ba535a8",
-       "photo": "images/coming-soon/food-crispy-chicken-strips.jpg",
+       "photo": "images/coming-soon/food-crispy-chicken-strips-2.jpg",
        "group": "bites",
        "title": {
         "en": "Crispy Chicken Strips",
@@ -6213,7 +6213,7 @@
       },
       {
        "id": "p5db45a904e",
-       "photo": "images/coming-soon/food-slider-trio.jpg",
+       "photo": "images/coming-soon/food-slider-trio-2.jpg",
        "group": "sharing",
        "title": {
         "en": "Slider Trio",
@@ -6303,7 +6303,7 @@
       },
       {
        "id": "p1fbc0f4f40",
-       "photo": "images/coming-soon/food-falafel-wrap.jpg",
+       "photo": "images/coming-soon/food-falafel-wrap-2.jpg",
        "group": "burgers-more",
        "title": {
         "en": "Falafel Wrap",
@@ -6348,7 +6348,7 @@
       },
       {
        "id": "p9b5893f41e",
-       "photo": "",
+       "photo": "images/coming-soon/food-umm-ali.jpg",
        "group": "sweet-finish",
        "title": {
         "en": "Umm Ali",

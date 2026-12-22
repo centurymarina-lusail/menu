@@ -262,7 +262,8 @@
     return '<section class="menu' + (named.length ? ' has-chips' : '') + '"><header class="menu-head"><h1>' + esc(tx(s.name)) + '</h1></header>' +
       chips + search + feature + body +
       '<p class="noresults" id="noresults" hidden>' + t('noResults') + '</p>' +
-      '<p class="foot">' + esc(tx(r.name)) + ' · ' + esc(tx(data.hotel.name)) + '</p></section>';
+      '<p class="foot">' + esc(tx(r.name)) + ' · ' + esc(tx(data.hotel.name)) +
+      (r.id === 'coming-soon' && s.id === 'food' ? ' · <a href="credits.html" style="color:inherit">' + (lang === 'ar' ? 'حقوق الصور' : 'Photo credits') + '</a>' : '') + '</p></section>';
   }
 
   function watchGroups() {
