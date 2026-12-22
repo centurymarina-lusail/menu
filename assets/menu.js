@@ -17,8 +17,9 @@
   /* browser bar colour and landing "door" colour for each look */
   var THEME_COLOR = { hotel: '#ffffff', north: '#163340', regions: '#fbfbf8', knife: '#724b4e', room: '#ffffff', soon: '#111b28' };
   var DOOR_COLOR = { north: '#163340', regions: '#e9f0ed', knife: '#220409', room: '#f1f4f6', soon: '#111b28' };
-  /* looks that use photo tiles, banners, cards and a search box */
-  var RICH = { knife: true };
+  /* every outlet shares the same navigation: photo tiles, category buttons, search, tap to open.
+     Only these looks also put a photo banner behind each category title */
+  var BANNER = { knife: true };
 
   var TEXT = {
     en: {
@@ -172,9 +173,8 @@
   function drawRestaurant(r) {
     setChrome(r.theme, '#/', null, tx(r.name) + ' · ' + tx(data.hotel.name));
     var label = tx(r.name) + (tx(r.tagline) ? ', ' + tx(r.tagline) : '');
-    var rich = RICH[r.theme];
     var secs = (r.sections || []).map(function (s) {
-      var photo = rich ? firstPhoto(s.items || []) : '';
+      var photo = firstPhoto(s.items || []);
       return '<a class="sec' + (photo ? ' has-img' : '') + '" href="#/' + encodeURIComponent(r.id) + '/' + encodeURIComponent(s.id) + '"' + bgStyle(photo) + '>' +
         '<span class="sec-name">' + esc(tx(s.name)) + '</span><span class="chev" aria-hidden="true"></span></a>';
     }).join('');
@@ -192,7 +192,7 @@
     return esc(s.toLowerCase());
   }
 
-  function itemHtml(it, rich) {
+  function itemHtml(it) {
     var name = tx(it.title);
     var desc = tx(it.desc);
     var off = it.available === false;
@@ -200,7 +200,7 @@
     var photo = photos.length
       ? '<button class="item-ph" type="button" data-zoom="' + esc(it.id) + '" aria-label="' + esc(t('photo') + name) + '"><img src="' + esc(photos[0]) + '" alt="" loading="lazy" decoding="async"></button>'
       : '';
-    return '<article class="item' + (off ? ' item-off' : '') + (photo ? ' has-ph' : '') + '" data-q="' + searchKey(it) + '"' + (rich ? ' data-open="' + esc(it.id) + '"' : '') + '>' + photo +
+    return '<article class="item' + (off ? ' item-off' : '') + (photo ? ' has-ph' : '') + '" data-q="' + searchKey(it) + '"' + ' data-open="' + esc(it.id) + '">' + photo +
       '<div class="item-body"><div class="item-row"><h3 class="item-name">' + esc(name) + '</h3><span class="item-lead" aria-hidden="true"></span>' +
       '<p class="price">' + priceHtml(it.price) + '</p></div>' +
       (desc ? '<p class="item-desc">' + descHtml(desc) + '</p>' : '') +
@@ -231,7 +231,7 @@
 
   function drawSection(r, s) {
     setChrome(r.theme, '#/' + encodeURIComponent(r.id), r, tx(s.name) + ' · ' + tx(r.name), tx(s.name));
-    var rich = RICH[r.theme];
+    var banner = BANNER[r.theme];
     var all = s.items || [];
     var mains = all.filter(function (it) { return it.main; });
     var items = all.filter(function (it) { return !it.main; });
@@ -245,22 +245,22 @@
     var named = blocks.filter(function (b) { return b.name; });
     var chips = named.length > 1
       ? '<nav class="chips" aria-label="' + t('jump') + '">' + named.map(function (b) {
-          var photo = rich ? firstPhoto(b.items) : '';
+          var photo = firstPhoto(b.items);
           return '<button class="chip' + (photo ? ' has-img' : '') + '" type="button" data-jump="g-' + esc(b.id) + '"' + bgStyle(photo) + '><span>' + esc(b.name) + '</span></button>';
         }).join('') + '</nav>'
       : '';
-    var search = rich && all.length > 6
+    var search = all.length > 6
       ? '<div class="search"><input id="q" type="search" placeholder="' + t('search') + '" aria-label="' + t('search') + '" autocomplete="off"></div>'
       : '';
     var feature = mains.length ? '<div class="features">' + mains.map(featureHtml).join('') + '</div>' : '';
     var body = blocks.map(function (b) {
-      var photo = rich ? firstPhoto(b.items) : '';
+      var photo = banner ? firstPhoto(b.items) : '';
       return '<section class="group" id="g-' + esc(b.id) + '">' +
         (b.name ? '<h2 class="group-title' + (photo ? ' has-img' : '') + '"' + bgStyle(photo) + '><span>' + esc(b.name) + '</span></h2>' : '') +
-        '<div class="items">' + b.items.map(function (it) { return itemHtml(it, rich); }).join('') + '</div></section>';
+        '<div class="items">' + b.items.map(function (it) { return itemHtml(it); }).join('') + '</div></section>';
     }).join('');
     if (!blocks.length && !mains.length) body = emptyHtml();
-    return '<section class="menu"><header class="menu-head"><h1>' + esc(tx(s.name)) + '</h1></header>' +
+    return '<section class="menu' + (chips ? ' has-chips' : '') + '"><header class="menu-head"><h1>' + esc(tx(s.name)) + '</h1></header>' +
       chips + search + feature + body +
       '<p class="noresults" id="noresults" hidden>' + t('noResults') + '</p>' +
       '<p class="foot">' + esc(tx(r.name)) + ' · ' + esc(tx(data.hotel.name)) + '</p></section>';
