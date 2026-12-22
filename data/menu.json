@@ -3076,8 +3076,8 @@
         "ar": "سلطة سيزر"
        },
        "desc": {
-        "en": "Romaine lettuce, Caesar dressing, parmesan cheese, croutons.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Dairy · 🟡 Mustard.",
-        "ar": "خس روماني، صلصة سيزر، جبن بارميزان وخبز محمص.\nمسببات الحساسية:  ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🥛‏ الحليب·🐟‏ الأسماك ."
+        "en": "Romaine lettuce, Caesar dressing, parmesan cheese, croutons.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard",
+        "ar": "خس روماني، صلصة سيزر، جبن بارميزان وخبز محمص.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 65,
        "photo": "images/knife/f001-caesar-salad.jpg",
@@ -3091,8 +3091,8 @@
         "ar": "سلطة جرجير"
        },
        "desc": {
-        "en": "Baby arugula, apple, grilled apricot, pears, pomegranate, blackberry, balsamic dressing, caramelized walnuts, feta cheese.\nAllergens: 🌰 Tree nuts · 🥛 Dairy · ⚪ Sesame.",
-        "ar": "أوراق الجرجير الصغيرة، شرائح التفاح، مشمش مشوي، شرائح الإجاص، رمان، توت أسود، صلصة البلسميك الخاصة، الجوز المكرمل، جبنة فيتا.\nمسببات الحساسية:‏ ‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب ‏·‏⚪‏ السمسم ‏."
+        "en": "Baby arugula, apple, grilled apricot, pears, pomegranate, blackberry, balsamic dressing, caramelized walnuts, feta cheese.\nAllergens: 🌰 Tree nuts · 🥛 Milk · ⚪ Sesame",
+        "ar": "أوراق الجرجير الصغيرة، شرائح التفاح، مشمش مشوي، شرائح الإجاص، رمان، توت أسود، صلصة البلسميك الخاصة، الجوز المكرمل، جبنة فيتا.\nمسببات الحساسية:‏ ‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏⚪‏ السمسم"
        },
        "price": 70,
        "photo": "images/knife/f002-rocca.jpg",
@@ -3106,8 +3106,8 @@
         "ar": "سلطة شمندر مع جبن الماعز"
        },
        "desc": {
-        "en": "Beetroot carpaccio, walnut crumble, balsamic glaze, goat cheese, baby spinach.\nAllergens: 🌰 Tree nuts · 🥛 Dairy ·⚪ Sesame.",
-        "ar": "شمندر كارباتشيو، جوز مفتت، بلسميك جليز، جبن الماعز، سبانخ صغيرة.\n\nمسببات الحساسية:‏ ‏‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏⚪‏ السمسم."
+        "en": "Beetroot carpaccio, walnut crumble, balsamic glaze, goat cheese, baby spinach.\nAllergens: 🌰 Tree nuts · 🥛 Milk · ⚪ Sesame",
+        "ar": "شمندر كارباتشيو، جوز مفتت، بلسميك جليز، جبن الماعز، سبانخ صغيرة.\n\nمسببات الحساسية:‏ ‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏⚪‏ السمسم"
        },
        "price": 75,
        "photo": "images/knife/f003-carpaccio-beetroot-with-goat-cheese.jpg",
@@ -3121,8 +3121,8 @@
         "ar": "سلطة الكينوا والأفوكادو والسلمون"
        },
        "desc": {
-        "en": "Salmon, steamed quinoa, guacamole dip, avocado slices, feta cheese. Served with lemon dressing.\n\nAllergens: 🥛 Dairy · 🐟 Fish ·",
-        "ar": "سلمون، كينوا مطهو على البخار، غواكامولي، شريحة أفوكادو، جبنة فيتا. تقدم مع صلصة الليمون.\n\nمسببات الحساسية:‏  ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏"
+        "en": "Salmon, steamed quinoa, guacamole dip, avocado slices, feta cheese. Served with lemon dressing.\n\nAllergens: 🥛 Milk · 🐟 Fish",
+        "ar": "سلمون، كينوا مطهو على البخار، غواكامولي، شريحة أفوكادو، جبنة فيتا. تقدم مع صلصة الليمون.\n\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك"
        },
        "price": 80,
        "photo": "images/knife/f004-quinoa-avocado-salmon-salad.jpg",
@@ -3151,8 +3151,8 @@
         "ar": "شوربة بصل"
        },
        "desc": {
-        "en": "Served with baked French bread and Monterey Jack.\nAllergens: 🌾 Gluten ·🥛 Dairy ·",
-        "ar": "يقدم مع خبز فرنسي مخبوز وجبنة مونتيري جاك.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·"
+        "en": "Served with baked French bread and Monterey Jack.\nAllergens: 🌾 Gluten · 🥛 Milk",
+        "ar": "يقدم مع خبز فرنسي مخبوز وجبنة مونتيري جاك.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 50,
        "photo": "images/knife/f006-onion-soup.jpg",
@@ -3166,8 +3166,8 @@
         "ar": "روبيان بنديكت"
        },
        "desc": {
-        "en": "Pan-seared shrimp with hollandaise sauce and toasted brioche.\nAllergens:🌾 Gluten · 🥚 Eggs · 🥛 Dairy ·🟡 Mustard · 🦐 Crustaceans.",
-        "ar": "روبيان مع صلصة هولنديز وبريوش محمص.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب  ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات."
+        "en": "Pan-seared shrimp with hollandaise sauce and toasted brioche.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🦐 Crustaceans",
+        "ar": "روبيان مع صلصة هولنديز وبريوش محمص.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات"
        },
        "price": 90,
        "photo": "images/knife/f007-shrimp-benedict.jpg",
@@ -3181,8 +3181,8 @@
         "ar": "بروشيتا"
        },
        "desc": {
-        "en": "Roasted brisket braised in BBQ sauce, served on a baguette, served with parmesan.\n\nAllergens: 🌾 Gluten · 🥛 Dairy ·",
-        "ar": "بريسكيت محمص مذاب في صلصة باربيكيو، مغطى على خبز الباغيت، يقدم مع جبن بارميزان.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏"
+        "en": "Roasted brisket braised in BBQ sauce, served on a baguette, served with parmesan.\n\nAllergens: 🌾 Gluten · 🥛 Milk",
+        "ar": "بريسكيت محمص مذاب في صلصة باربيكيو، مغطى على خبز الباغيت، يقدم مع جبن بارميزان.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 90,
        "photo": "images/knife/f008-bruschetta.jpg",
@@ -3196,8 +3196,8 @@
         "ar": "دجاج التندر المقرمش"
        },
        "desc": {
-        "en": "Marinated fresh chicken tenders with our chef's seasoning, crispy style, with skinny potatoes.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Dairy · 🟡 Mustard.",
-        "ar": "دجاج طري متبل طازج مع توابل الشيف بأسلوب مقرمش مع بطاطس رفيعة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·🟡‏ الخردل."
+        "en": "Marinated fresh chicken tenders with our chef's seasoning, crispy style, with skinny potatoes.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "دجاج طري متبل طازج مع توابل الشيف بأسلوب مقرمش مع بطاطس رفيعة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 75,
        "photo": "images/knife/f009-crunchy-chicken-tender.jpg",
@@ -3211,8 +3211,8 @@
         "ar": "نايف أنجوس بيف برجر 185 جرام"
        },
        "desc": {
-        "en": "Angus beef burger, brioche bun, caramelized shallots and mushrooms, cheddar cheese, lollo rosso, tomato. Served with Knife sauce and choice of fries.\nAllergens: 🌾 Gluten  · 🥛 Dairy ·🟡 Mustard. ·🥚Egg",
-        "ar": "برجر لحم أنجوس، خبز البريوش، بصل الشالوت و فطر  مكرمل، جبنة شيدر، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏ ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏🟡‏ الخردل."
+        "en": "Angus beef burger, brioche bun, caramelized shallots and mushrooms, cheddar cheese, lollo rosso, tomato. Served with Knife sauce and choice of fries.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🥚 Eggs",
+        "ar": "برجر لحم أنجوس، خبز البريوش، بصل الشالوت و فطر  مكرمل، جبنة شيدر، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🥚‏ البيض"
        },
        "price": 110,
        "photo": "images/knife/f010-mx0csdf4.jpg",
@@ -3226,8 +3226,8 @@
         "ar": "تيكس ميكس برجر"
        },
        "desc": {
-        "en": "Angus beef burger, brioche bun, Tex-Mex sauce, guacamole, jalapeño pickle, Monterey Jack cheese, lollo rosso, tomato. Served with Knife sauce and skinny fries.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Dairy · 🟡 Mustard.",
-        "ar": "بيف برجر أنجوس، خبز بريوش، صلصة تيكس ميكس، جواكامولي الأفوكادو، مخلل هالابينو، جبنة مونتيري جاك، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏‏🟡‏ الخردل."
+        "en": "Angus beef burger, brioche bun, Tex-Mex sauce, guacamole, jalapeño pickle, Monterey Jack cheese, lollo rosso, tomato. Served with Knife sauce and skinny fries.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "بيف برجر أنجوس، خبز بريوش، صلصة تيكس ميكس، جواكامولي الأفوكادو، مخلل هالابينو، جبنة مونتيري جاك، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 110,
        "photo": "images/knife/f011-tix-mix-burger.jpg",
@@ -3241,8 +3241,8 @@
         "ar": "برجر دجاج لويزيانا"
        },
        "desc": {
-        "en": "Fried chicken breast, red sauerkraut, chili mayonnaise, lollo rosso, tomato. Served with Knife sauce and skinny fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard.",
-        "ar": "صدر دجاج مقلي، مخلل ملفوف أحمر، مايونيز مع الفلفل الحار، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏‏🟡‏ الخردل."
+        "en": "Fried chicken breast, red sauerkraut, chili mayonnaise, lollo rosso, tomato. Served with Knife sauce and skinny fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "صدر دجاج مقلي، مخلل ملفوف أحمر، مايونيز مع الفلفل الحار، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 110,
        "photo": "images/knife/f012-louisiana-chicken-burger.jpg",
@@ -3256,8 +3256,8 @@
         "ar": "برجر ضلوع الشواء"
        },
        "desc": {
-        "en": "Angus beef burger, slow-cooked beef ribs with barbecue sauce, golden fried onion, brioche bun, lollo rosso, tomato. Served with Knife sauce and skinny fries.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard.",
-        "ar": "برجر لحم البقر، أضلاع لحم البقر المطبوخة ببطء مع صلصة الباربكيو، بصل مقلي ذهبي، خبز بريوش، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·🟡‏ الخردل."
+        "en": "Angus beef burger, slow-cooked beef ribs with barbecue sauce, golden fried onion, brioche bun, lollo rosso, tomato. Served with Knife sauce and skinny fries.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "برجر لحم البقر، أضلاع لحم البقر المطبوخة ببطء مع صلصة الباربكيو، بصل مقلي ذهبي، خبز بريوش، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 110,
        "photo": "images/knife/f013-bbq-ribs-burger.jpg",
@@ -3271,8 +3271,8 @@
         "ar": "ستيك ساندويتش"
        },
        "desc": {
-        "en": "Brioche bun, BBQ hoisin sauce, dill pickle, coleslaw, onion, cheddar cheese, lettuce. Served with smoked mashed potato.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Dairy ·🟡 Mustard.",
-        "ar": "خبز البريوش، صوص الباربيكيو هويسن، مخلل شبت، كول سلو، بصل، جبنة شيدر، خس. يقدم مع بطاطا مهروسة مدخنة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏‏🟡‏ الخردل."
+        "en": "Brioche bun, BBQ hoisin sauce, dill pickle, coleslaw, onion, cheddar cheese, lettuce. Served with smoked mashed potato.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "خبز البريوش، صوص الباربيكيو هويسن، مخلل شبت، كول سلو، بصل، جبنة شيدر، خس. يقدم مع بطاطا مهروسة مدخنة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 135,
        "photo": "images/knife/f014-steak-sandwich.jpg",
@@ -3286,8 +3286,8 @@
         "ar": "صدر دجاج ذهبي"
        },
        "desc": {
-        "en": "Carefully roasted chicken breast to preserve its tenderness, seasoned with a blend of herbs and spices, served with a creamy mushroom sauce. A balanced and light dish that suits all tastes.\nAllergens:🥛 Dairy ·🟡 Mustard.",
-        "ar": "صدر دجاج مشوي بعناية ليحافظ على طراوته، يتبل بتوليفة من الأعشاب والبهارات، ويقدم مع صوص كريمي ماشروم. طبق متوازن وخفيف يناسب جميع الأذواق.\nمسببات الحساسية:‏ ‏ ‏🥛‏ الحليب ‏· 🟡‏ الخردل."
+        "en": "Carefully roasted chicken breast to preserve its tenderness, seasoned with a blend of herbs and spices, served with a creamy mushroom sauce. A balanced and light dish that suits all tastes.\nAllergens: 🥛 Milk · 🟡 Mustard",
+        "ar": "صدر دجاج مشوي بعناية ليحافظ على طراوته، يتبل بتوليفة من الأعشاب والبهارات، ويقدم مع صوص كريمي ماشروم. طبق متوازن وخفيف يناسب جميع الأذواق.\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 90,
        "photo": "images/knife/f015-golden-chicken-breast.jpg",
@@ -3301,8 +3301,8 @@
         "ar": "واغيو لازانيا"
        },
        "desc": {
-        "en": "Layers of fresh pasta stuffed with slow-cooked premium Wagyu beef in a rich Italian tomato sauce, combined with melted cheese and aromatic spices. A classic dish with a luxurious twist that melts in the mouth.\nAllergens: 🌾 Gluten · 🥛 Dairy ·🥚 Eggs.",
-        "ar": "طبقات من الباستا الطازجة محشوة بلحم واغيو الفاخر المطهو ببطء مع صلصة طماطم إيطالية غنية، ومزيج من الجبن الذائب والبهارات العطرية. طبق كلاسيكي بلمسة فاخرة يذوب في الفم.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏‏ ‏🥛‏ الحليب ‏·‏ ‏‏🥚‏ البيض."
+        "en": "Layers of fresh pasta stuffed with slow-cooked premium Wagyu beef in a rich Italian tomato sauce, combined with melted cheese and aromatic spices. A classic dish with a luxurious twist that melts in the mouth.\nAllergens: 🌾 Gluten · 🥛 Milk · 🥚 Eggs",
+        "ar": "طبقات من الباستا الطازجة محشوة بلحم واغيو الفاخر المطهو ببطء مع صلصة طماطم إيطالية غنية، ومزيج من الجبن الذائب والبهارات العطرية. طبق كلاسيكي بلمسة فاخرة يذوب في الفم.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🥚‏ البيض"
        },
        "price": 110,
        "photo": "images/knife/f016-wagyu-lasagna.jpg",
@@ -3313,11 +3313,11 @@
        "group": "vegetarian-meals",
        "title": {
         "en": "Truffle Mushroom Risotto",
-        "ar": "ريزوتو الترافل"
+        "ar": "ريزوتو الفطر بالترافل"
        },
        "desc": {
-        "en": "Creamy risotto with wild mushroom, black truffle and parmesan, finished with fresh herbs.\nAllergens:  🥛 Milk",
-        "ar": "ريزوتو كريمي بالفطر البري والكمأة السوداء وجبن البارميزان، مزين  بالأعشاب الطازجة\nمسببات الحساسية:‏ ‏ ‏🥛‏ الحليب"
+        "en": "Creamy risotto with wild mushroom, black truffle and parmesan, finished with fresh herbs.\nAllergens: 🥛 Milk",
+        "ar": "ريزوتو كريمي بالفطر البري والكمأة السوداء وجبن البارميزان، مزين  بالأعشاب الطازجة\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 80,
        "photo": "images/knife/f017-truffle-mushroom-risotto.jpg",
@@ -3331,8 +3331,8 @@
         "ar": "لازانيا نباتية"
        },
        "desc": {
-        "en": "Layers of tender lasagna sheets with rich tomato sauce, creamy béchamel and a delicious selection of fresh vegetables, topped with melted cheese and baked to golden perfection.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·",
-        "ar": "طبقات من رقائق اللازانيا الطرية مع صلصة الطماطم الغنية، وصلصة البشاميل الكريمية، وتشكيلة لذيذة من الخضروات الطازجة، تعلوها طبقة من الجبن الذائب وتخبز حتى تكتسب لونا ذهبيا مثاليا.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏"
+        "en": "Layers of tender lasagna sheets with rich tomato sauce, creamy béchamel and a delicious selection of fresh vegetables, topped with melted cheese and baked to golden perfection.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "طبقات من رقائق اللازانيا الطرية مع صلصة الطماطم الغنية، وصلصة البشاميل الكريمية، وتشكيلة لذيذة من الخضروات الطازجة، تعلوها طبقة من الجبن الذائب وتخبز حتى تكتسب لونا ذهبيا مثاليا.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 80,
        "photo": "images/knife/f018-vegetarian-lasagna.jpg",
@@ -3346,8 +3346,8 @@
         "ar": "ريجاتوني زعفران"
        },
        "desc": {
-        "en": "Rigatoni pasta cooked in a rich creamy sauce infused with pure saffron, adding a luxurious aromatic flavor and a distinctive golden color. Served with a touch of parmesan cheese and carefully selected seasonal vegetables.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·",
-        "ar": "مكرونة ريجاتوني مطهوة في صلصة كريمية غنية مشبعة بالزعفران النقي، مما يضيف نكهة عطرية فاخرة ولونا ذهبيا مميزا. يقدم الطبق مع لمسة من جبن بارميزان وخضروات موسمية مختارة بعناية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏"
+        "en": "Rigatoni pasta cooked in a rich creamy sauce infused with pure saffron, adding a luxurious aromatic flavor and a distinctive golden color. Served with a touch of parmesan cheese and carefully selected seasonal vegetables.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "مكرونة ريجاتوني مطهوة في صلصة كريمية غنية مشبعة بالزعفران النقي، مما يضيف نكهة عطرية فاخرة ولونا ذهبيا مميزا. يقدم الطبق مع لمسة من جبن بارميزان وخضروات موسمية مختارة بعناية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 80,
        "photo": "images/knife/f019-rigatoni-saffron.jpg",
@@ -3361,8 +3361,8 @@
         "ar": "فيليه السلمون المشوي"
        },
        "desc": {
-        "en": "Grilled marinated salmon fillet with sautéed vegetables and creamy pesto sauce. \nServed with mashed potato.\n\nAllergens: 🐟 Fish · 🌰 Tree nuts ·🥛 Dairy.",
-        "ar": "فيليه السلمون المتبل والمشوي، مع خضار سوتيه وصلصة البيستو الكريمية، ويقدم مع البطاطس المهروسة.\nمسببات الحساسية:‏ ‏ ‏🌰‏ المكسرات ‏·‏ ‏🐟‏ الأسماك·‏ ‏🥛‏ الحليب."
+        "en": "Grilled marinated salmon fillet with sautéed vegetables and creamy pesto sauce. \nServed with mashed potato.\n\nAllergens: 🐟 Fish · 🌰 Tree nuts · 🥛 Milk",
+        "ar": "فيليه السلمون المتبل والمشوي، مع خضار سوتيه وصلصة البيستو الكريمية، ويقدم مع البطاطس المهروسة.\nمسببات الحساسية:‏ ‏🐟‏ الأسماك ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 120,
        "photo": "images/knife/f020-mx0d0jgp.jpg",
@@ -3376,8 +3376,8 @@
         "ar": "متعة السيباس"
        },
        "desc": {
-        "en": "Fresh sea bass fillet, cooked to perfection to maintain its tender texture and marine flavor, served with French ratatouille vegetables. A light, elegant, and rich dish.\nAllergens:  🐟 Fish ·",
-        "ar": "فيليه سمك سيباس طازج، يطهى بطريقة مثالية ليحافظ على قوامه الطري ونكهته البحرية، ويقدم مع خضار الراتاتوي الفرنسية. طبق خفيف، راق، وغني.\nمسببات الحساسية:‏  ‏🐟‏ الأسماك ‏·"
+        "en": "Fresh sea bass fillet, cooked to perfection to maintain its tender texture and marine flavor, served with French ratatouille vegetables. A light, elegant, and rich dish.\nAllergens: 🐟 Fish",
+        "ar": "فيليه سمك سيباس طازج، يطهى بطريقة مثالية ليحافظ على قوامه الطري ونكهته البحرية، ويقدم مع خضار الراتاتوي الفرنسية. طبق خفيف، راق، وغني.\nمسببات الحساسية:‏ ‏🐟‏ الأسماك"
        },
        "price": 120,
        "photo": "images/knife/f021-seabass-delight.jpg",
@@ -3391,8 +3391,8 @@
         "ar": "ريبس ريزوتو"
        },
        "desc": {
-        "en": "Creamy risotto cooked slowly with rich broth, served with tender, fall-apart beef short ribs cooked for 12 hours and seasoned with special spices that add a deep and distinctive flavor to every bite.\nAllergens:  🥛 Dairy ·",
-        "ar": "ريزوتو كريمي مطهو ببطء مع مرق غني، يقدم مع لحم أضلاع بقرية طرية ومتفككة مطهية لمدة 12 ساعة، تتبل بتوابل خاصة تضيف نكهة عميقة ومميزة لكل قضمة. مزيج مثالي بين الطراوة والنعومة.\n\nمسببات الحساسية:‏ ‏‏🥛‏ الحليب ‏·‏"
+        "en": "Creamy risotto cooked slowly with rich broth, served with tender, fall-apart beef short ribs cooked for 12 hours and seasoned with special spices that add a deep and distinctive flavor to every bite.\nAllergens: 🥛 Milk",
+        "ar": "ريزوتو كريمي مطهو ببطء مع مرق غني، يقدم مع لحم أضلاع بقرية طرية ومتفككة مطهية لمدة 12 ساعة، تتبل بتوابل خاصة تضيف نكهة عميقة ومميزة لكل قضمة. مزيج مثالي بين الطراوة والنعومة.\n\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 150,
        "photo": "images/knife/f022-ribs-risotto.jpg",
@@ -3406,8 +3406,8 @@
         "ar": "بلاك أنجوس بيف تندرلوين ستيك"
        },
        "desc": {
-        "en": "250g cut with a marbling score of 5+ (natural grains). The most delicious and tender piece of meat available.\nAllergens: N.A",
-        "ar": "250 جرام بدرجة تداخل +5 أكثر قطعة لحم لذيذة وطرية متاحة، (حبوب طبيعية).\nمسببات الحساسية:‏ لايوجد."
+        "en": "250g cut with a marbling score of 5+ (grain-fed). The most delicious and tender piece of meat available.\nAllergens: N.A",
+        "ar": "250 جرام بدرجة تداخل +5 أكثر قطعة لحم لذيذة وطرية متاحة، (تغذية بالحبوب).\nمسببات الحساسية:‏ لايوجد."
        },
        "price": 190,
        "photo": "images/knife/f023-mx0d5h96.jpg",
@@ -3422,7 +3422,7 @@
        },
        "desc": {
         "en": "300g cut with a marbling score of 5+. Black Angus ribeye steak. (Grain-fed).\nAllergens:  N.A",
-        "ar": "بلاك أنجوس ريب آي، 300 جرام مع درجة تداخل دهنية +5 (حبوب طبيعية).\nمسببات الحساسية:‏ لايوجد"
+        "ar": "بلاك أنجوس ريب آي، 300 جرام مع درجة تداخل دهنية +5 (تغذية بالحبوب).\nمسببات الحساسية:‏ لايوجد"
        },
        "price": 175,
        "photo": "images/knife/f024-mx0dam27.jpg",
@@ -3466,8 +3466,8 @@
         "ar": "تشيزكيك"
        },
        "desc": {
-        "en": "Cheesecake served with raspberry sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·",
-        "ar": "تشيزكيك مع توت العليق (راسبيري). يقدم مع صلصة التوت البري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏"
+        "en": "Cheesecake served with raspberry sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "تشيزكيك مع توت العليق (راسبيري). يقدم مع صلصة توت العليق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 60,
        "photo": "images/knife/f027-cheesecake.jpg",
@@ -3481,8 +3481,8 @@
         "ar": "تراميسو"
        },
        "desc": {
-        "en": "Elegant oval-shaped tiramisu with rich espresso and mascarpone, finished with chocolate and cocoa.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk ·",
-        "ar": "تراميسو فاخر بنكهة الإسبريسو والماسكاربوني، مغطى بالشوكولاتة والكاكاو، بتقديم أنيق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏"
+        "en": "Elegant oval-shaped tiramisu with rich espresso and mascarpone, finished with chocolate and cocoa.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "تراميسو فاخر بنكهة الإسبريسو والماسكاربوني، مغطى بالشوكولاتة والكاكاو، بتقديم أنيق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 60,
        "photo": "images/knife/f028-tiramisu.jpg",
@@ -3496,8 +3496,8 @@
         "ar": "لندن كيك"
        },
        "desc": {
-        "en": "Indulgent cake layered with rich chocolate, caramel, and nuts, creating a perfect harmony of smooth flavors. \nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts.",
-        "ar": "كيك فاخر بطبقات غنية من الشوكولاتة والكراميل والمكسرات، بتوازن متناغم و متوازن المذاق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·🌰‏ المكسرات."
+        "en": "Indulgent cake layered with rich chocolate, caramel, and nuts, creating a perfect harmony of smooth flavors. \nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts",
+        "ar": "كيك فاخر بطبقات غنية من الشوكولاتة والكراميل والمكسرات، بتوازن متناغم و متوازن المذاق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 60,
        "photo": "images/knife/f029-london-cake.jpg",
@@ -3511,8 +3511,8 @@
         "ar": "فوندان الشوكولاتة"
        },
        "desc": {
-        "en": "Baked fondant served with vanilla ice cream.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk· 🌰 Tree nuts.",
-        "ar": "فوندان الشوكولاتة المخبوز يقدم مع آيس كريم الفانيليا.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ 🌰المكسرات \n\n‏"
+        "en": "Baked fondant served with vanilla ice cream.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts",
+        "ar": "فوندان الشوكولاتة المخبوز يقدم مع آيس كريم الفانيليا.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 60,
        "photo": "images/knife/f030-chocolate-fondant.jpg",
@@ -3556,8 +3556,8 @@
         "ar": "بطاطا صغيرة"
        },
        "desc": {
-        "en": "Allergens: 🥛 Milk ·",
-        "ar": "مسببات الحساسية:🥛‏ الحليب"
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 25,
        "photo": "images/knife/f033-baby-potato.jpg",
@@ -3571,7 +3571,7 @@
         "ar": "بطاطا مهروسة كريمية"
        },
        "desc": {
-        "en": "Allergens:  🥛 Milk",
+        "en": "Allergens: 🥛 Milk",
         "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 25,
@@ -3601,8 +3601,8 @@
         "ar": "سبانخ كريمي"
        },
        "desc": {
-        "en": "Allergens:🥛 Milk ·",
-        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب ‏"
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 25,
        "photo": "images/knife/f036-creamed-spinach.jpg",
@@ -3616,8 +3616,8 @@
         "ar": "بطاطا مهروسة مع الثوم"
        },
        "desc": {
-        "en": "Allergens: 🥛 Milk ·",
-        "ar": "مسببات الحساسية:‏ 🥛‏ الحليب ‏·‏ ‏"
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 25,
        "photo": "",
