@@ -412,7 +412,7 @@
       '<button class="thumb" type="button" data-act="edit" data-id="' + esc(it.id) + '" aria-label="Edit ' + esc(en(it.title)) + '">' + thumb + '</button>' +
       '<div class="row-text"><strong>' + esc(en(it.title)) + (it.main ? '<span class="badge">Main plate</span>' : '') + '</strong>' + (en(it.desc) ? '<span class="row-desc">' + esc(en(it.desc)) + '</span>' : '') + '</div>' +
       '<span class="row-price">' + (money(it.price) === '' ? '<small>No price</small>' : esc(money(it.price)) + ' <small>' + esc(cur) + '</small>') + '</span>' +
-      '<label class="switch" title="Available today"><input type="checkbox" data-act="toggle" data-id="' + esc(it.id) + '"' + (it.available === false ? '' : ' checked') + '><span class="switch-ui"></span><span class="switch-label">Available</span></label>' +
+      '<label class="switch" title="Show on guest menu"><input type="checkbox" data-act="toggle" data-id="' + esc(it.id) + '"' + (it.available === false ? '' : ' checked') + '><span class="switch-ui"></span><span class="switch-label">Available</span></label>' +
       '<button class="btn btn--ghost btn--small" type="button" data-act="edit" data-id="' + esc(it.id) + '">Edit</button></li>';
   }
   function viewSection(r, s) {
@@ -926,7 +926,7 @@
         it.available = on;
       });
       render();
-      toast(on ? 'Marked as available.' : 'Marked as not available today.');
+      toast(on ? 'Now visible on the guest menu.' : 'Hidden from the guest menu.');
     } catch (x) {
       box.checked = !on; box.disabled = false;
       toast(explain(x), 'error');

@@ -59,7 +59,7 @@ browser; a wrong password simply fails to decrypt.
 
 Restaurant → section → **Add product**: photo, title, description, price,
 then **Publish**. Open any product to change its price, text or photo, to
-mark it *not available today*, or to delete it. The fifth restaurant shows guests a “Coming soon”
+switch it off (guests no longer see it), or to delete it. The fifth restaurant shows guests a “Coming soon”
 door until it is switched on: open it from the dashboard to set its name and
 logo, build its menu, and turn on **Open to guests**. Tick **Main plate** on a product to show it
 large at the top of its section with several photos and a long description. Sections can be added,

@@ -400,12 +400,25 @@
   });
   window.addEventListener('hashchange', function () { if (zoom.open) zoom.close(); draw(false); });
 
+  /* products switched off in the menu manager never reach the guest page;
+     a section whose products are all switched off is hidden with them */
+  function onlyAvailable(json) {
+    (json.restaurants || []).forEach(function (r) {
+      r.sections = (r.sections || []).filter(function (s) {
+        var all = s.items || [];
+        s.items = all.filter(function (it) { return it.available !== false; });
+        return s.items.length || !all.length;
+      });
+    });
+    return json;
+  }
+
   function load() {
     view.innerHTML = '<p class="state">' + (lang === 'ar' ? 'جارٍ تحميل القائمة…' : 'Loading the menu…') + '</p>';
     /* the stamp changes every minute, so guests always get a menu at most a minute old */
     fetch('data/menu.json?v=' + Math.floor(Date.now() / 60000), { cache: 'no-cache' })
       .then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); })
-      .then(function (json) { data = json; draw(false); })
+      .then(function (json) { data = onlyAvailable(json); draw(false); })
       .catch(function () {
         view.innerHTML = '<p class="state">' + t('fail') + '<button type="button" data-retry>' + t('retry') + '</button></p>';
       });
