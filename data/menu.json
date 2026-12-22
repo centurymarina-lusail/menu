@@ -6740,7 +6740,7 @@
       },
       {
        "id": "p21776f9dfd",
-       "photo": "images/coming-soon/drink-americano.jpg",
+       "photo": "images/coming-soon/drink-americano-cup.jpg",
        "group": "coffees",
        "title": {
         "en": "Americano",
@@ -6755,7 +6755,7 @@
       },
       {
        "id": "p9339b5db0e",
-       "photo": "images/coming-soon/drink-espresso.jpg",
+       "photo": "images/coming-soon/drink-espresso-cup.jpg",
        "group": "coffees",
        "title": {
         "en": "Espresso",
@@ -6770,7 +6770,7 @@
       },
       {
        "id": "p4d632285b2",
-       "photo": "images/coming-soon/drink-double-espresso.jpg",
+       "photo": "images/coming-soon/drink-double-espresso-cup.jpg",
        "group": "coffees",
        "title": {
         "en": "Double Espresso",
@@ -6785,7 +6785,7 @@
       },
       {
        "id": "pe6c3567d60",
-       "photo": "images/coming-soon/drink-macchiato.jpg",
+       "photo": "images/coming-soon/drink-macchiato-cup.jpg",
        "group": "coffees",
        "title": {
         "en": "Macchiato",
@@ -6800,7 +6800,7 @@
       },
       {
        "id": "p77a7631e8b",
-       "photo": "images/coming-soon/drink-cappuccino.jpg",
+       "photo": "images/coming-soon/drink-cappuccino-cup.jpg",
        "group": "coffees",
        "title": {
         "en": "Cappuccino",
@@ -6815,7 +6815,7 @@
       },
       {
        "id": "pc6ff94ad95",
-       "photo": "images/coming-soon/drink-cafe-latte.jpg",
+       "photo": "images/coming-soon/drink-cafe-latte-cup.jpg",
        "group": "coffees",
        "title": {
         "en": "Cafe Latte",
@@ -6830,7 +6830,7 @@
       },
       {
        "id": "p62618003a7",
-       "photo": "images/coming-soon/drink-hot-chocolate.jpg",
+       "photo": "images/coming-soon/drink-hot-chocolate-cup.jpg",
        "group": "coffees",
        "title": {
         "en": "Hot Chocolate",
@@ -6845,7 +6845,7 @@
       },
       {
        "id": "pc181fb67b7",
-       "photo": "images/coming-soon/drink-turkish-coffee.jpg",
+       "photo": "images/coming-soon/drink-turkish-coffee-cup.jpg",
        "group": "coffees",
        "title": {
         "en": "Turkish Coffee",
@@ -6860,7 +6860,7 @@
       },
       {
        "id": "pcedcb835ec",
-       "photo": "images/coming-soon/drink-spanish-latte.jpg",
+       "photo": "images/coming-soon/drink-spanish-latte-cup.jpg",
        "group": "coffees",
        "title": {
         "en": "Spanish Latte",
