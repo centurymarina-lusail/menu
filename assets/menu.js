@@ -112,6 +112,7 @@
     langBtn.textContent = lang === 'ar' ? 'English' : 'عربي';
     langBtn.lang = lang === 'ar' ? 'en' : 'ar';
     backLabel.textContent = t('back');
+    back.setAttribute('aria-label', t('back'));
     document.getElementById('zoomClose').setAttribute('aria-label', t('close'));
   }
 
