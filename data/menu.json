@@ -3648,13 +3648,6 @@
      },
      "groups": [
       {
-       "id": "relaxing",
-       "name": {
-        "en": "Relaxing",
-        "ar": "استرخاء"
-       }
-      },
-      {
        "id": "soft-drinks",
        "name": {
         "en": "Soft Drinks",
@@ -3719,21 +3712,6 @@
       }
      ],
      "items": [
-      {
-       "id": "b040",
-       "group": "relaxing",
-       "title": {
-        "en": "Mangosto",
-        "ar": "مانجوستو"
-       },
-       "desc": {
-        "en": "Fresh mango juice blended with banana and lemon juice, with a splash of mint leaves.",
-        "ar": "عصير مانجا طازج ممزوج بالموز وعصير الليمون مع قطع أوراق النعناع"
-       },
-       "price": 35,
-       "photo": "",
-       "available": true
-      },
       {
        "id": "b041",
        "group": "soft-drinks",
@@ -3982,8 +3960,8 @@
         "ar": "بينا كولادا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Alcohol-free.",
+        "ar": "بدون كحول."
        },
        "price": 45,
        "photo": "",
@@ -3997,8 +3975,8 @@
         "ar": "مارغريتا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Alcohol-free.",
+        "ar": "بدون كحول."
        },
        "price": 45,
        "photo": "",
@@ -4012,8 +3990,8 @@
         "ar": "سانغريا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Alcohol-free.",
+        "ar": "بدون كحول."
        },
        "price": 45,
        "photo": "",
@@ -4272,6 +4250,21 @@
         "ar": ""
        },
        "price": 35,
+       "available": true
+      },
+      {
+       "id": "b040",
+       "group": "mocktails",
+       "title": {
+        "en": "Mangosto",
+        "ar": "مانجوستو"
+       },
+       "desc": {
+        "en": "Fresh mango juice blended with banana and lemon juice, with a splash of mint leaves.",
+        "ar": "عصير مانجا طازج ممزوج بالموز وعصير الليمون مع قطع أوراق النعناع"
+       },
+       "price": 35,
+       "photo": "",
        "available": true
       }
      ]
