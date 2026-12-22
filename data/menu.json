@@ -6015,50 +6015,50 @@
       {
        "id": "sandwiches",
        "name": {
-        "en": "SANDWICHES",
-        "ar": ""
+        "en": "Sandwiches",
+        "ar": "ساندويتشات"
        }
       },
       {
        "id": "sizzlin-fajitas",
        "name": {
-        "en": "SIZZLIN & FAJITAS",
-        "ar": ""
+        "en": "Sizzling & Fajitas",
+        "ar": "سيزلينغ وفاهيتا"
        }
       },
       {
        "id": "appetizers",
        "name": {
-        "en": "APPETIZERS",
-        "ar": ""
+        "en": "Appetizers",
+        "ar": "مقبلات"
        }
       },
       {
        "id": "tacos-nachos",
        "name": {
-        "en": "TACOS & NACHOS",
-        "ar": ""
+        "en": "Tacos & Nachos",
+        "ar": "تاكو وناتشوز"
        }
       },
       {
        "id": "pasta",
        "name": {
-        "en": "PASTA",
-        "ar": ""
+        "en": "Pasta",
+        "ar": "باستا"
        }
       },
       {
        "id": "from-the-charcoal",
        "name": {
-        "en": "FROM THE CHARCOAL",
-        "ar": ""
+        "en": "From the Charcoal",
+        "ar": "من الفحم"
        }
       },
       {
        "id": "desserts",
        "name": {
-        "en": "DESSERTS",
-        "ar": ""
+        "en": "Desserts",
+        "ar": "حلويات"
        }
       }
      ],
@@ -6128,7 +6128,7 @@
        "photo": "images/coming-soon/pea44d60f76-mwuhxh3t.jpg",
        "group": "cold-starters",
        "title": {
-        "en": "Shrimps Caeser Salad",
+        "en": "Shrimp Caesar Salad",
         "ar": "سلطة سيزر بالروبيان"
        },
        "desc": {
@@ -6233,8 +6233,8 @@
        "photo": "",
        "group": "sizzlin-fajitas",
        "title": {
-        "en": "Marinated Chicken",
-        "ar": "دجاج متبّل"
+        "en": "Chicken Fajitas",
+        "ar": "فاهيتا الدجاج"
        },
        "desc": {
         "en": "Tender marinated chicken served sizzling with caramelized peppers and onions, warm tortillas, guacamole, sour cream and salsa.\n\nAllergens: 🌾 Gluten · 🥛 Milk",
@@ -6248,8 +6248,8 @@
        "photo": "",
        "group": "sizzlin-fajitas",
        "title": {
-        "en": "Shrimp",
-        "ar": "روبيان"
+        "en": "Shrimp Fajitas",
+        "ar": "فاهيتا الروبيان"
        },
        "desc": {
         "en": "Juicy spiced shrimp served sizzling with caramelized peppers and onions, warm tortillas, guacamole, sour cream and salsa.\n\nAllergens: 🦐 Crustaceans · 🌾 Gluten · 🥛 Milk",
@@ -6263,8 +6263,8 @@
        "photo": "",
        "group": "sizzlin-fajitas",
        "title": {
-        "en": "Marinated Steak",
-        "ar": "ستيك متبّل"
+        "en": "Steak Fajitas",
+        "ar": "فاهيتا الستيك"
        },
        "desc": {
         "en": "Slow-marinated strips of steak served sizzling with caramelized peppers and onions, warm tortillas, guacamole, sour cream and salsa.\n\nAllergens: 🌾 Gluten · 🥛 Milk",
@@ -6343,7 +6343,7 @@
        },
        "desc": {
         "en": "The ultimate match-day board of our crowd favorites, including wings, crispy chicken and mozzarella sticks, with dips for the table.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🥬 Celery",
-        "ar": "الطبق المثالي لليالي المباريات من أطباقنا المفضلة لدى الجميع، يضم الأجنحة والدجاج المقرمش وأصابع الموزاريلا مع الغموس لكامل الطاولة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🥬‏ الكرف"
+        "ar": "الطبق المثالي لليالي المباريات من أطباقنا المفضلة لدى الجميع، يضم الأجنحة والدجاج المقرمش وأصابع الموزاريلا مع الغموس لكامل الطاولة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 120,
        "available": true
@@ -6477,7 +6477,7 @@
         "ar": "فوندو الشوكولاتة"
        },
        "desc": {
-        "en": "Warm, fudgy chocolate brownie topped with a scoop of vanilla ice cream and a drizzle of chocolate sauce.\n\nAllergens: 🌾 Gluten · 🥛 Milk",
+        "en": "Silky melted chocolate served warm with fresh fruit, marshmallows and biscuits for dipping. Perfect for sharing.\n\nAllergens: 🌾 Gluten · 🥛 Milk",
         "ar": "شوكولاتة ذائبة حريرية تُقدَّم دافئة مع الفواكه الطازجة والمارشميلو والبسكويت للغمس. مثالية للمشاركة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 50,
@@ -6492,7 +6492,7 @@
         "ar": "سان سيباستيان"
        },
        "desc": {
-        "en": "Silky melted chocolate served warm with fresh fruit, marshmallows and biscuits for dipping. Perfect for sharing.\n\nAllergens: 🥚 Eggs · 🥛 Milk · 🌾 Gluten",
+        "en": "Creamy Basque-style cheesecake with a caramelized top and a soft, custard-like center.\n\nAllergens: 🥚 Eggs · 🥛 Milk · 🌾 Gluten",
         "ar": "تشيز كيك كريمي على الطريقة الباسكية بوجه مكرمل وقلب طري كالكاسترد.\n\nمسببات الحساسية:‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌾‏ الغلوتين"
        },
        "price": 55,
