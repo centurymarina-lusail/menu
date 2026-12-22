@@ -6085,8 +6085,8 @@
         "ar": "سلطة سيزر"
        },
        "desc": {
-        "en": "Romaine, parmesan, croutons. Plain / grilled chicken / shrimps.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites · 🦐 Crustaceans (with shrimps)",
-        "ar": "خس روماني، جبن بارميزان، خبز محمّص. سادة / مع دجاج مشوي / مع روبيان.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🦐‏ القشريات (مع الروبيان)"
+        "en": "Lettuce, parmesan, anchovies, Caesar dressing. Plain / crispy chicken / crispy shrimps.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites · 🦐 Crustaceans (with shrimps)",
+        "ar": "خس، جبن بارميزان، أنشوجة، صلصة السيزر. سادة / مع دجاج مقرمش / مع روبيان مقرمش.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🦐‏ القشريات (مع الروبيان)"
        },
        "price": "52 / 60 / 68",
        "available": true
@@ -6100,8 +6100,8 @@
         "ar": "سمك وبطاطس"
        },
        "desc": {
-        "en": "Crispy battered fish, fries, tartar sauce, mushy peas, lemon.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
-        "ar": "سمك مقرمش مغلف بالعجينة، بطاطس مقلية، صلصة التارتار، بازلاء مهروسة، ليمون.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Crispy battered hamour, fries, tartar sauce, lemon.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "سمك هامور مقرمش مغلف بالعجينة، بطاطس مقلية، صلصة التارتار، ليمون.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 75,
        "available": true
@@ -6138,15 +6138,15 @@
       },
       {
        "id": "pd6c0047104",
-       "photo": "",
+       "photo": "images/coming-soon/p0c89c0bfc9-mwujyuza.jpg",
        "group": "bites",
        "title": {
-        "en": "BBQ Chicken Wings",
-        "ar": "أجنحة الدجاج بصلصة الباربكيو"
+        "en": "Buffalo Chicken Wings",
+        "ar": "أجنحة الدجاج بصلصة بافلو"
        },
        "desc": {
-        "en": "Smoky barbecue glaze, chilli sauce, ranch dip.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
-        "ar": "صلصة باربكيو مدخّنة، صلصة حارة، غموس الرانش.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
+        "en": "Buffalo sauce, butter, garlic, labneh ranch dip.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
+        "ar": "صلصة بافلو، زبدة، ثوم، غموس الرانش باللبنة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 60,
        "available": true
@@ -6160,8 +6160,8 @@
         "ar": "ناتشوز بالجبن"
        },
        "desc": {
-        "en": "Cheddar, jalapeño, guacamole, sour cream.\nAllergens: 🌾 Gluten · 🥛 Milk · 🧪 Sulphites",
-        "ar": "جبن شيدر، هالبينو، غواكامولي، قشطة حامضة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Tortilla chips, cheese sauce, red beans, jalapeño, olives, tomato, red onion, guacamole, labneh.\nAllergens: 🌾 Gluten · 🥛 Milk · 🧪 Sulphites",
+        "ar": "رقائق التورتيلا، صلصة الجبن، فاصوليا حمراء، هالبينو، زيتون، طماطم، بصل أحمر، غواكامولي، لبنة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 55,
        "available": true
@@ -6190,8 +6190,8 @@
         "ar": "كيساديا"
        },
        "desc": {
-        "en": "Melted cheese, peppers, salsa. Chicken / beef.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🥬 Celery",
-        "ar": "جبن ذائب، فلفل، صلصة السالسا. دجاج / لحم بقري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🥬‏ الكرفس"
+        "en": "Cheddar, mozzarella, bell peppers, onion, Mexican seasoning. Chicken / beef.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🥬 Celery",
+        "ar": "جبن شيدر، موزاريلا، فلفل رومي، بصل، توابل مكسيكية. دجاج / لحم بقري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": "55 / 60",
        "available": true
@@ -6205,8 +6205,8 @@
         "ar": "طبق يوم المباراة"
        },
        "desc": {
-        "en": "Wings, strips, fries and dips. Serves 3 to 4.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
-        "ar": "أجنحة دجاج، أصابع دجاج مقرمشة، بطاطس مقلية وغموس. يكفي من 3 إلى 4 أشخاص.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
+        "en": "Buffalo wings, crispy chicken with cheddar and pickles, fries, ranch dip. Serves 3 to 4.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
+        "ar": "أجنحة دجاج بصلصة بافلو، دجاج مقرمش مع جبن شيدر ومخلل، بطاطس مقلية، غموس الرانش. يكفي من 3 إلى 4 أشخاص.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 165,
        "available": true
@@ -6235,8 +6235,8 @@
         "ar": "برجر اللحم البقري"
        },
        "desc": {
-        "en": "Beef patty, cheddar, lettuce, tomato, BBQ sauce, potato bun. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
-        "ar": "قطعة لحم بقري، جبن شيدر، خس، طماطم، صلصة الباربكيو، خبز البطاطس. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
+        "en": "Beef patty, cheddar, lettuce, tomato, pickles, mayonnaise, mustard, ketchup, burger bun. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "قطعة لحم بقري، جبن شيدر، خس، طماطم، مخلل، مايونيز، خردل، كاتشب، خبز البرجر. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 78,
        "available": true
@@ -6250,8 +6250,8 @@
         "ar": "برجر الدجاج المقرمش"
        },
        "desc": {
-        "en": "Panko chicken, coleslaw, herb sauce, brioche bun. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites · 🥬 Celery",
-        "ar": "دجاج مقرمش بالبانكو، كول سلو، صلصة الأعشاب، خبز البريوش. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🥬‏ الكرفس"
+        "en": "Crispy chicken breast, cheddar, lettuce, tomato, pickles, mayonnaise, mustard, ketchup, burger bun. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "صدر دجاج مقرمش، جبن شيدر، خس، طماطم، مخلل، مايونيز، خردل، كاتشب، خبز البرجر. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 68,
        "available": true
@@ -6265,8 +6265,8 @@
         "ar": "كلوب ساندويتش"
        },
        "desc": {
-        "en": "Grilled chicken, egg, tomato, lettuce, toasted bread. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites",
-        "ar": "دجاج مشوي، بيض، طماطم، خس، خبز محمّص. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Grilled chicken, smoked turkey, beef bacon, cheddar, lettuce, tomato, mayonnaise, mustard, toasted bread. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🫘 Soya · 🧪 Sulphites",
+        "ar": "دجاج مشوي، ديك رومي مدخّن، لحم بقري مقدد، جبن شيدر، خس، طماطم، مايونيز، خردل، خبز محمّص. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 65,
        "available": true
@@ -6295,8 +6295,8 @@
         "ar": "ساندويتش ستيك"
        },
        "desc": {
-        "en": "Sliced beef steak, caramelised onion, mustard mayo, baguette. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
-        "ar": "شرائح ستيك لحم بقري، بصل مكرمل، مايونيز بالخردل، خبز الباغيت. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Beef tenderloin, cheddar, mushroom, lettuce, pickles, mayonnaise, mustard, toasted bread. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "لحم تندرلوين بقري، جبن شيدر، فطر، خس، مخلل، مايونيز، خردل، خبز محمّص. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 78,
        "available": true
@@ -6310,8 +6310,8 @@
         "ar": "راب الفلافل"
        },
        "desc": {
-        "en": "Falafel, tahini, tomato, pickles, parsley. Served with fries.\nAllergens: 🌾 Gluten · 🟡 Mustard · ⚪ Sesame · 🧪 Sulphites",
-        "ar": "فلافل، طحينة، طماطم، مخلل، بقدونس. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Falafel, tahini sauce, lettuce, tomato, cucumber, pickles, parsley, tortilla bread. Served with fries.\nAllergens: 🌾 Gluten · 🟡 Mustard · ⚪ Sesame · 🧪 Sulphites",
+        "ar": "فلافل، صلصة الطحينة، خس، طماطم، خيار، مخلل، بقدونس، خبز التورتيلا. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 45,
        "available": true
@@ -6325,8 +6325,8 @@
         "ar": "وافل مع آيس كريم"
        },
        "desc": {
-        "en": "Vanilla ice cream, chocolate sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
-        "ar": "آيس كريم الفانيلا، صلصة الشوكولاتة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
+        "en": "Vanilla ice cream, Nutella, strawberry.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "آيس كريم الفانيلا، نوتيلا، فراولة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 40,
        "available": true
@@ -6340,8 +6340,8 @@
         "ar": "فوندان الشوكولاتة"
        },
        "desc": {
-        "en": "Warm centre, vanilla ice cream.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
-        "ar": "قلب دافئ ذائب، آيس كريم الفانيلا.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
+        "en": "Warm dark chocolate centre, vanilla ice cream, strawberry.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "قلب دافئ من الشوكولاتة الداكنة، آيس كريم الفانيلا، فراولة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 42,
        "available": true
@@ -6355,8 +6355,8 @@
         "ar": "أم علي"
        },
        "desc": {
-        "en": "Warm pastry pudding, nuts, cream.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts · 🧪 Sulphites",
-        "ar": "حلوى العجين الدافئة، مكسرات، كريمة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Warm pastry pudding, pistachio, almonds, raisins, cream.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts · 🧪 Sulphites",
+        "ar": "حلوى العجين الدافئة، فستق، لوز، زبيب، كريمة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 36,
        "available": true
