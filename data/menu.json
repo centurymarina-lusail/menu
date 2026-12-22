@@ -6575,7 +6575,7 @@
      "items": [
       {
        "id": "pb63c79bde4",
-       "photo": "",
+       "photo": "images/coming-soon/drink-tiki-coconut.jpg",
        "group": "mocktails",
        "title": {
         "en": "Tiki Coconut",
@@ -6590,7 +6590,7 @@
       },
       {
        "id": "pd3a23a5672",
-       "photo": "",
+       "photo": "images/coming-soon/drink-cucumber-mojito.jpg",
        "group": "mocktails",
        "title": {
         "en": "Cucumber & Lemon grass Mojito",
@@ -6605,7 +6605,7 @@
       },
       {
        "id": "p35e9c5f941",
-       "photo": "",
+       "photo": "images/coming-soon/drink-sailors-navy.jpg",
        "group": "mocktails",
        "title": {
         "en": "Sailors Navy",
@@ -6620,7 +6620,7 @@
       },
       {
        "id": "p72b3141ce3",
-       "photo": "",
+       "photo": "images/coming-soon/drink-basil-nojito.jpg",
        "group": "mocktails",
        "title": {
         "en": "Basil Nojito",
@@ -6635,7 +6635,7 @@
       },
       {
        "id": "pe2cc819b99",
-       "photo": "",
+       "photo": "images/coming-soon/drink-iced-tea-red-fruit.jpg",
        "group": "ice-tea",
        "title": {
         "en": "Infused Red Fruit & Passion Fruit",
@@ -6650,7 +6650,7 @@
       },
       {
        "id": "p8d8152b647",
-       "photo": "",
+       "photo": "images/coming-soon/drink-iced-tea-lemon-mint.jpg",
        "group": "ice-tea",
        "title": {
         "en": "Lemon Mint Classic",
@@ -6665,7 +6665,7 @@
       },
       {
        "id": "p16ed789b39",
-       "photo": "",
+       "photo": "images/coming-soon/drink-iced-tea-peach.jpg",
        "group": "ice-tea",
        "title": {
         "en": "Peach",
@@ -6680,7 +6680,7 @@
       },
       {
        "id": "p4f9e86b7fc",
-       "photo": "",
+       "photo": "images/coming-soon/drink-orange-juice.jpg",
        "group": "fresh-juices",
        "title": {
         "en": "Orange Juice",
@@ -6695,7 +6695,7 @@
       },
       {
        "id": "p1c4ff663d4",
-       "photo": "",
+       "photo": "images/coming-soon/drink-lemon-mint.jpg",
        "group": "fresh-juices",
        "title": {
         "en": "Lemon with mint",
@@ -6710,7 +6710,7 @@
       },
       {
        "id": "p4d314e2356",
-       "photo": "",
+       "photo": "images/coming-soon/drink-pineapple-juice.jpg",
        "group": "fresh-juices",
        "title": {
         "en": "Pineapple",
@@ -6725,7 +6725,7 @@
       },
       {
        "id": "pa3a33a1c49",
-       "photo": "",
+       "photo": "images/coming-soon/drink-strawberry-juice.jpg",
        "group": "fresh-juices",
        "title": {
         "en": "Strawberry",
@@ -6740,7 +6740,7 @@
       },
       {
        "id": "p21776f9dfd",
-       "photo": "",
+       "photo": "images/coming-soon/drink-americano.jpg",
        "group": "coffees",
        "title": {
         "en": "Americano",
@@ -6755,7 +6755,7 @@
       },
       {
        "id": "p9339b5db0e",
-       "photo": "",
+       "photo": "images/coming-soon/drink-espresso.jpg",
        "group": "coffees",
        "title": {
         "en": "Espresso",
@@ -6770,7 +6770,7 @@
       },
       {
        "id": "p4d632285b2",
-       "photo": "",
+       "photo": "images/coming-soon/drink-double-espresso.jpg",
        "group": "coffees",
        "title": {
         "en": "Double Espresso",
@@ -6785,7 +6785,7 @@
       },
       {
        "id": "pe6c3567d60",
-       "photo": "",
+       "photo": "images/coming-soon/drink-macchiato.jpg",
        "group": "coffees",
        "title": {
         "en": "Macchiato",
@@ -6800,7 +6800,7 @@
       },
       {
        "id": "p77a7631e8b",
-       "photo": "",
+       "photo": "images/coming-soon/drink-cappuccino.jpg",
        "group": "coffees",
        "title": {
         "en": "Cappuccino",
@@ -6815,7 +6815,7 @@
       },
       {
        "id": "pc6ff94ad95",
-       "photo": "",
+       "photo": "images/coming-soon/drink-cafe-latte.jpg",
        "group": "coffees",
        "title": {
         "en": "Cafe Latte",
@@ -6830,7 +6830,7 @@
       },
       {
        "id": "p62618003a7",
-       "photo": "",
+       "photo": "images/coming-soon/drink-hot-chocolate.jpg",
        "group": "coffees",
        "title": {
         "en": "Hot Chocolate",
@@ -6845,7 +6845,7 @@
       },
       {
        "id": "pc181fb67b7",
-       "photo": "",
+       "photo": "images/coming-soon/drink-turkish-coffee.jpg",
        "group": "coffees",
        "title": {
         "en": "Turkish Coffee",
@@ -6860,7 +6860,7 @@
       },
       {
        "id": "pcedcb835ec",
-       "photo": "",
+       "photo": "images/coming-soon/drink-spanish-latte.jpg",
        "group": "coffees",
        "title": {
         "en": "Spanish Latte",
@@ -6875,7 +6875,7 @@
       },
       {
        "id": "pe5fcb03e67",
-       "photo": "",
+       "photo": "images/coming-soon/drink-english-breakfast.jpg",
        "group": "tea",
        "title": {
         "en": "English breakfast",
@@ -6890,7 +6890,7 @@
       },
       {
        "id": "p70bfe0397a",
-       "photo": "",
+       "photo": "images/coming-soon/drink-chamomile.jpg",
        "group": "tea",
        "title": {
         "en": "Pure Chamomile Flowers",
@@ -6905,7 +6905,7 @@
       },
       {
        "id": "p29b13bc941",
-       "photo": "",
+       "photo": "images/coming-soon/drink-earl-grey.jpg",
        "group": "tea",
        "title": {
         "en": "Earl Gray",
@@ -6920,7 +6920,7 @@
       },
       {
        "id": "p9dff1b3705",
-       "photo": "",
+       "photo": "images/coming-soon/drink-green-tea.jpg",
        "group": "tea",
        "title": {
         "en": "Pure Green",
@@ -6935,7 +6935,7 @@
       },
       {
        "id": "p2fb05e143a",
-       "photo": "",
+       "photo": "images/coming-soon/drink-moroccan-tea.jpg",
        "group": "tea",
        "title": {
         "en": "Moroccan tea",
@@ -6950,7 +6950,7 @@
       },
       {
        "id": "pb61a02c800",
-       "photo": "",
+       "photo": "images/coming-soon/drink-voss-still.jpg",
        "group": "water",
        "title": {
         "en": "Voss mineral water small",
@@ -6965,7 +6965,7 @@
       },
       {
        "id": "p009fe7f605",
-       "photo": "",
+       "photo": "images/coming-soon/drink-voss-still.jpg",
        "group": "water",
        "title": {
         "en": "Voss mineral water large",
@@ -6980,7 +6980,7 @@
       },
       {
        "id": "p7b0819b0d2",
-       "photo": "",
+       "photo": "images/coming-soon/drink-voss-sparkling.jpg",
        "group": "water",
        "title": {
         "en": "Voss sparkling water small",
@@ -6995,7 +6995,7 @@
       },
       {
        "id": "pe6c89b291e",
-       "photo": "",
+       "photo": "images/coming-soon/drink-voss-sparkling.jpg",
        "group": "water",
        "title": {
         "en": "Voss sparkling water large",
@@ -7010,7 +7010,7 @@
       },
       {
        "id": "p1199205e42",
-       "photo": "",
+       "photo": "images/coming-soon/drink-pepsi.jpg",
        "group": "soft-drinks",
        "title": {
         "en": "Soda",
@@ -7025,7 +7025,7 @@
       },
       {
        "id": "p3ce4fc6d46",
-       "photo": "",
+       "photo": "images/coming-soon/drink-red-bull.jpg",
        "group": "soft-drinks",
        "title": {
         "en": "Red Bull Energy Drinks",
