@@ -6078,30 +6078,60 @@
      "items": [
       {
        "id": "pe15d1d77f0",
-       "photo": "images/coming-soon/food-caesar-chicken-shrimp.jpg",
+       "photo": "images/coming-soon/food-caesar-plain.jpg",
        "group": "bites",
        "title": {
         "en": "Caesar Salad",
         "ar": "سلطة سيزر"
        },
        "desc": {
-        "en": "Lettuce, parmesan, anchovies, Caesar dressing. Plain / crispy chicken / crispy shrimps.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites · 🦐 Crustaceans (with shrimps)",
-        "ar": "خس، جبن بارميزان، أنشوجة، صلصة السيزر. سادة / مع دجاج مقرمش / مع روبيان مقرمش.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🦐‏ القشريات (مع الروبيان)"
+        "en": "Lettuce, parmesan, anchovies, Caesar dressing.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "خس، جبن بارميزان، أنشوجة، صلصة السيزر.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
-       "price": "52 / 60 / 68",
+       "price": 52,
+       "available": true
+      },
+      {
+       "id": "p19caesarchk",
+       "photo": "images/coming-soon/pbc1bd1a45b-mwuhvh96.jpg",
+       "group": "bites",
+       "title": {
+        "en": "Crispy Chicken Caesar Salad",
+        "ar": "سلطة سيزر بالدجاج المقرمش"
+       },
+       "desc": {
+        "en": "Crispy chicken, lettuce, parmesan, anchovies, Caesar dressing.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "دجاج مقرمش، خس، جبن بارميزان، أنشوجة، صلصة السيزر.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+       },
+       "price": 60,
+       "available": true
+      },
+      {
+       "id": "p19caesarshr",
+       "photo": "images/coming-soon/pea44d60f76-mwuhxh3t.jpg",
+       "group": "bites",
+       "title": {
+        "en": "Crispy Shrimp Caesar Salad",
+        "ar": "سلطة سيزر بالروبيان المقرمش"
+       },
+       "desc": {
+        "en": "Crispy shrimps, lettuce, parmesan, anchovies, Caesar dressing.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites · 🦐 Crustaceans",
+        "ar": "روبيان مقرمش، خس، جبن بارميزان، أنشوجة، صلصة السيزر.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت ‏·‏ ‏🦐‏ القشريات"
+       },
+       "price": 68,
        "available": true
       },
       {
        "id": "pe30a201c00",
-       "photo": "images/coming-soon/food-fish-chips-2.jpg",
+       "photo": "images/coming-soon/food-fish-chips-3.jpg",
        "group": "bites",
        "title": {
         "en": "Fish & Chips",
         "ar": "سمك وبطاطس"
        },
        "desc": {
-        "en": "Crispy battered hamour, fries, tartar sauce, lemon.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🟡 Mustard · 🧪 Sulphites",
-        "ar": "سمك هامور مقرمش مغلف بالعجينة، بطاطس مقلية، صلصة التارتار، ليمون.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Crispy battered hamour, fries, green peas, tartar sauce, lemon.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "سمك هامور مقرمش مغلف بالعجينة، بطاطس مقلية، بازلاء خضراء، صلصة التارتار، ليمون.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 75,
        "available": true
