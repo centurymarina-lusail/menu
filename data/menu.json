@@ -5991,6 +5991,34 @@
      },
      "groups": [
       {
+       "id": "bites",
+       "name": {
+        "en": "Bites",
+        "ar": "لقيمات"
+       }
+      },
+      {
+       "id": "sharing",
+       "name": {
+        "en": "Sharing",
+        "ar": "أطباق للمشاركة"
+       }
+      },
+      {
+       "id": "burgers-more",
+       "name": {
+        "en": "Burgers & More",
+        "ar": "برجر وأكثر"
+       }
+      },
+      {
+       "id": "sweet-finish",
+       "name": {
+        "en": "Sweet Finish",
+        "ar": "ختامها حلو"
+       }
+      },
+      {
        "id": "cold-starters",
        "name": {
         "en": "Cold Starters",
@@ -6049,6 +6077,291 @@
      ],
      "items": [
       {
+       "id": "pe15d1d77f0",
+       "photo": "images/coming-soon/pbc1bd1a45b-mwuhvh96.jpg",
+       "group": "bites",
+       "title": {
+        "en": "Caesar Salad",
+        "ar": "سلطة سيزر"
+       },
+       "desc": {
+        "en": "Romaine, parmesan, croutons. Plain / grilled chicken / shrimps.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🐟 Fish · 🟡 Mustard · 🦐 Crustaceans (with shrimps)",
+        "ar": "خس روماني، جبن بارميزان، خبز محمّص. سادة / مع دجاج مشوي / مع روبيان.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات (مع الروبيان)"
+       },
+       "price": "52 / 60 / 68",
+       "available": true
+      },
+      {
+       "id": "pe30a201c00",
+       "photo": "images/coming-soon/pe30a201c00-mwuk3siu.jpg",
+       "group": "bites",
+       "title": {
+        "en": "Fish & Chips",
+        "ar": "سمك وبطاطس"
+       },
+       "desc": {
+        "en": "Crispy battered fish, fries, tartar sauce, mushy peas, lemon.\nAllergens: 🌾 Gluten · 🐟 Fish · 🥚 Eggs · 🟡 Mustard",
+        "ar": "سمك مقرمش مغلف بالعجينة، بطاطس مقلية، صلصة التارتار، بازلاء مهروسة، ليمون.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 75,
+       "available": true
+      },
+      {
+       "id": "pc9abe6fc21",
+       "photo": "",
+       "group": "bites",
+       "title": {
+        "en": "Loaded Fries",
+        "ar": "بطاطس محمّلة بالجبن"
+       },
+       "desc": {
+        "en": "Cheese sauce, jalapeño.\nAllergens: 🌾 Gluten · 🥛 Milk",
+        "ar": "بطاطس مقلية مع صلصة الجبن والهالبينو.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
+       },
+       "price": 45,
+       "available": true
+      },
+      {
+       "id": "p426a0ce7e1",
+       "photo": "",
+       "group": "bites",
+       "title": {
+        "en": "Halloumi Fries",
+        "ar": "أصابع الحلوم المقلية"
+       },
+       "desc": {
+        "en": "Halloumi sticks, sumac, pomegranate molasses.\nAllergens: 🌾 Gluten · 🥛 Milk",
+        "ar": "أصابع جبن الحلوم، سماق، دبس الرمان.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
+       },
+       "price": 45,
+       "available": true
+      },
+      {
+       "id": "pd6c0047104",
+       "photo": "",
+       "group": "bites",
+       "title": {
+        "en": "BBQ Chicken Wings",
+        "ar": "أجنحة الدجاج بصلصة الباربكيو"
+       },
+       "desc": {
+        "en": "Smoky barbecue glaze, chilli sauce, ranch dip.\nAllergens: 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "صلصة باربكيو مدخّنة، صلصة حارة، غموس الرانش.\nمسببات الحساسية:‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 60,
+       "available": true
+      },
+      {
+       "id": "pb085e70469",
+       "photo": "",
+       "group": "bites",
+       "title": {
+        "en": "Cheese Nachos",
+        "ar": "ناتشوز بالجبن"
+       },
+       "desc": {
+        "en": "Cheddar, jalapeño, guacamole, sour cream.\nAllergens: 🥛 Milk",
+        "ar": "جبن شيدر، هالبينو، غواكامولي، قشطة حامضة.\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
+       },
+       "price": 55,
+       "available": true
+      },
+      {
+       "id": "p2e7ba535a8",
+       "photo": "",
+       "group": "bites",
+       "title": {
+        "en": "Crispy Chicken Strips",
+        "ar": "أصابع الدجاج المقرمشة"
+       },
+       "desc": {
+        "en": "Golden breaded strips, honey mustard.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "أصابع دجاج ذهبية بالبقسماط، صلصة الخردل بالعسل.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 55,
+       "available": true
+      },
+      {
+       "id": "pdfeda18ee7",
+       "photo": "",
+       "group": "bites",
+       "title": {
+        "en": "Quesadilla",
+        "ar": "كيساديا"
+       },
+       "desc": {
+        "en": "Melted cheese, peppers, salsa. Chicken / beef.\nAllergens: 🌾 Gluten · 🥛 Milk",
+        "ar": "جبن ذائب، فلفل، صلصة السالسا. دجاج / لحم بقري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
+       },
+       "price": "55 / 60",
+       "available": true
+      },
+      {
+       "id": "pd339389be1",
+       "photo": "",
+       "group": "sharing",
+       "title": {
+        "en": "Match Day Platter",
+        "ar": "طبق يوم المباراة"
+       },
+       "desc": {
+        "en": "Wings, strips, fries and dips. Serves 3 to 4.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "أجنحة دجاج، أصابع دجاج مقرمشة، بطاطس مقلية وغموس. يكفي من 3 إلى 4 أشخاص.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 165,
+       "available": true
+      },
+      {
+       "id": "p5db45a904e",
+       "photo": "",
+       "group": "sharing",
+       "title": {
+        "en": "Slider Trio",
+        "ar": "ثلاثية السلايدر"
+       },
+       "desc": {
+        "en": "Three mini beef burgers, cheddar, pickles, fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "ثلاث قطع برجر لحم بقري صغيرة، جبن شيدر، مخلل، بطاطس مقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 70,
+       "available": true
+      },
+      {
+       "id": "p3da75a70d6",
+       "photo": "images/coming-soon/p3da75a70d6-mwujj6in.jpg",
+       "group": "burgers-more",
+       "title": {
+        "en": "Beef Burger",
+        "ar": "برجر اللحم البقري"
+       },
+       "desc": {
+        "en": "Beef patty, cheddar, lettuce, tomato, BBQ sauce, potato bun. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "قطعة لحم بقري، جبن شيدر، خس، طماطم، صلصة الباربكيو، خبز البطاطس. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 78,
+       "available": true
+      },
+      {
+       "id": "p9762134e64",
+       "photo": "images/coming-soon/p9762134e64-mwujmdgj.jpg",
+       "group": "burgers-more",
+       "title": {
+        "en": "Crispy Chicken Burger",
+        "ar": "برجر الدجاج المقرمش"
+       },
+       "desc": {
+        "en": "Panko chicken, coleslaw, herb sauce, brioche bun. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "دجاج مقرمش بالبانكو، كول سلو، صلصة الأعشاب، خبز البريوش. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 68,
+       "available": true
+      },
+      {
+       "id": "p554c101183",
+       "photo": "images/coming-soon/p554c101183-mwujqkw3.jpg",
+       "group": "burgers-more",
+       "title": {
+        "en": "Club Sandwich",
+        "ar": "كلوب ساندويتش"
+       },
+       "desc": {
+        "en": "Grilled chicken, egg, tomato, lettuce, toasted bread. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs",
+        "ar": "دجاج مشوي، بيض، طماطم، خس، خبز محمّص. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض"
+       },
+       "price": 65,
+       "available": true
+      },
+      {
+       "id": "p4143235989",
+       "photo": "",
+       "group": "burgers-more",
+       "title": {
+        "en": "Grilled Chicken Wrap",
+        "ar": "راب الدجاج المشوي"
+       },
+       "desc": {
+        "en": "Tawook-style chicken, garlic sauce, pickles. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "دجاج على طريقة الطاووق، صلصة الثوم، مخلل. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+       },
+       "price": 58,
+       "available": true
+      },
+      {
+       "id": "p0ee5547244",
+       "photo": "",
+       "group": "burgers-more",
+       "title": {
+        "en": "Steak Sandwich",
+        "ar": "ساندويتش ستيك"
+       },
+       "desc": {
+        "en": "Sliced beef steak, caramelised onion, mustard mayo, baguette. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🟡 Mustard",
+        "ar": "شرائح ستيك لحم بقري، بصل مكرمل، مايونيز بالخردل، خبز الباغيت. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 78,
+       "available": true
+      },
+      {
+       "id": "p1fbc0f4f40",
+       "photo": "",
+       "group": "burgers-more",
+       "title": {
+        "en": "Falafel Wrap",
+        "ar": "راب الفلافل"
+       },
+       "desc": {
+        "en": "Falafel, tahini, tomato, pickles, parsley. Served with fries.\nAllergens: 🌾 Gluten · ⚪ Sesame",
+        "ar": "فلافل، طحينة، طماطم، مخلل، بقدونس. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏⚪‏ السمسم"
+       },
+       "price": 45,
+       "available": true
+      },
+      {
+       "id": "p862184f632",
+       "photo": "",
+       "group": "sweet-finish",
+       "title": {
+        "en": "Waffle & Ice Cream",
+        "ar": "وافل مع آيس كريم"
+       },
+       "desc": {
+        "en": "Vanilla ice cream, chocolate sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "آيس كريم الفانيلا، صلصة الشوكولاتة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+       },
+       "price": 40,
+       "available": true
+      },
+      {
+       "id": "pce23948e60",
+       "photo": "",
+       "group": "sweet-finish",
+       "title": {
+        "en": "Chocolate Fondant",
+        "ar": "فوندان الشوكولاتة"
+       },
+       "desc": {
+        "en": "Warm centre, vanilla ice cream.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "قلب دافئ ذائب، آيس كريم الفانيلا.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+       },
+       "price": 42,
+       "available": true
+      },
+      {
+       "id": "p9b5893f41e",
+       "photo": "",
+       "group": "sweet-finish",
+       "title": {
+        "en": "Umm Ali",
+        "ar": "أم علي"
+       },
+       "desc": {
+        "en": "Warm pastry pudding, nuts, cream.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts",
+        "ar": "حلوى العجين الدافئة، مكسرات، كريمة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
+       },
+       "price": 36,
+       "available": true
+      },
+      {
        "id": "p66f5116d8e",
        "photo": "images/coming-soon/p66f5116d8e-mwuhldm8.jpg",
        "group": "cold-starters",
@@ -6061,7 +6374,7 @@
         "ar": "حمص كريمي ممزوج بصلصة البيستو والريحان الطازج ومزيّن بالصنوبر المحمّص، يُقدَّم مع الخبز العربي الساخن.\nمسببات الحساسية:‏ ‏⚪‏ السمسم ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌾‏ الغلوتين"
        },
        "price": 40,
-       "available": true
+       "available": false
       },
       {
        "id": "ped58ec873b",
@@ -6091,7 +6404,7 @@
         "ar": "ثلاثة من غموساتنا المميزة تُقدَّم معًا مع الخبز العربي الساخن وأصابع الخضار المقرمشة. مثالية للمشاركة.\n\nمسببات الحساسية:‏ ‏⚪‏ السمسم ‏·‏ ‏🌾‏ الغلوتين"
        },
        "price": 50,
-       "available": true
+       "available": false
       },
       {
        "id": "pbc1bd1a45b",
@@ -6106,7 +6419,7 @@
         "ar": "خس روماني مقرمش وجبن بارميزان مبشور وقطع خبز محمّصة بالثوم مع صلصة سيزر الكريمية، تعلوها قطع دجاج مشوية مقرمشة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏"
        },
        "price": 55,
-       "available": true
+       "available": false
       },
       {
        "id": "pea44d60f76",
@@ -6121,7 +6434,7 @@
         "ar": "خس روماني مقرمش وجبن بارميزان مبشور وقطع خبز محمّصة بالثوم مع صلصة سيزر الكريمية، مع روبيان مشوية مقرمشة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🦐‏ القشريات"
        },
        "price": 55,
-       "available": true
+       "available": false
       },
       {
        "id": "pa32e6ad747",
@@ -6136,7 +6449,7 @@
         "ar": "روبيان طري وأفوكادو كريمي على أوراق خضراء طازجة مع الطماطم الكرزية والخيار، مع صلصة حمضيات خفيفة.\nمسببات الحساسية:‏ ‏🦐‏ القشريات"
        },
        "price": 55,
-       "available": true
+       "available": false
       },
       {
        "id": "p598196a7b0",
@@ -6151,37 +6464,7 @@
         "ar": "خضار طازجة من الحديقة مع النعناع وصلصة السماق والرمان المنعشة، تعلوها قطع خبز بيتا محمّصة ومقرمشة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏|‏ ‏🌱‏ نباتي"
        },
        "price": 40,
-       "available": true
-      },
-      {
-       "id": "p3da75a70d6",
-       "photo": "images/coming-soon/p3da75a70d6-mwujj6in.jpg",
-       "group": "sandwiches",
-       "title": {
-        "en": "Classic Beef Burger",
-        "ar": "برجر اللحم الكلاسيكي"
-       },
-       "desc": {
-        "en": "Juicy grilled beef patty with melted cheddar, lettuce, tomato, pickles and house sauce in a toasted brioche bun, served with fries.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
-        "ar": "قطعة لحم بقري مشوية طرية مع جبن شيدر ذائب وخس وطماطم ومخلل وصلصة البيت في خبز بريوش محمّص، تُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
-       },
-       "price": 75,
-       "available": true
-      },
-      {
-       "id": "p9762134e64",
-       "photo": "images/coming-soon/p9762134e64-mwujmdgj.jpg",
-       "group": "sandwiches",
-       "title": {
-        "en": "Crispy Chicken Burger",
-        "ar": "برجر الدجاج المقرمش"
-       },
-       "desc": {
-        "en": "Golden crispy chicken fillet with crunchy lettuce, pickles and creamy mayo in a toasted brioche bun, served with fries.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "فيليه دجاج ذهبي مقرمش مع خس طازج ومخلل ومايونيز كريمي في خبز بريوش محمّص، يُقدَّم مع البطاطس المقلية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
-       },
-       "price": 70,
-       "available": true
+       "available": false
       },
       {
        "id": "p2c69922e3b",
@@ -6196,22 +6479,7 @@
         "ar": "شرائح لحم بقري رقيقة مُسوّاة مع البصل والفلفل، مغطاة بالجبن الذائب في رغيف محمّص دافئ، تُقدَّم مع البطاطس المقلية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 85,
-       "available": true
-      },
-      {
-       "id": "p554c101183",
-       "photo": "images/coming-soon/p554c101183-mwujqkw3.jpg",
-       "group": "sandwiches",
-       "title": {
-        "en": "Club Sandwich",
-        "ar": "كلوب ساندويتش"
-       },
-       "desc": {
-        "en": "Triple-decker toasted bread layered with grilled chicken, egg, fresh lettuce and tomato, served with fries.\n\nAllergens: 🌾 Gluten · 🥚 Eggs",
-        "ar": "خبز محمّص من ثلاث طبقات مع دجاج مشوي وبيض وخس طازج وطماطم، يُقدَّم مع البطاطس المقلية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض"
-       },
-       "price": 70,
-       "available": true
+       "available": false
       },
       {
        "id": "p08095ec817",
@@ -6226,7 +6494,7 @@
         "ar": "دجاج طري متبّل يُقدَّم ساخنًا على الصحن الساخن مع الفلفل والبصل المكرمل وخبز التورتيلا الدافئ والغواكامولي والقشطة الحامضة والصلصة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 80,
-       "available": true
+       "available": false
       },
       {
        "id": "p124044e12b",
@@ -6241,7 +6509,7 @@
         "ar": "روبيان متبّل بالبهارات يُقدَّم ساخنًا على الصحن الساخن مع الفلفل والبصل المكرمل وخبز التورتيلا الدافئ والغواكامولي والقشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🦐‏ القشريات ‏·‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 85,
-       "available": true
+       "available": false
       },
       {
        "id": "p18711ed898",
@@ -6256,7 +6524,7 @@
         "ar": "شرائح ستيك متبّلة ببطء تُقدَّم ساخنة على الصحن الساخن مع الفلفل والبصل المكرمل وخبز التورتيلا الدافئ والغواكامولي والقشطة الحامضة والصلصة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 85,
-       "available": true
+       "available": false
       },
       {
        "id": "p2e0fb17ccd",
@@ -6271,7 +6539,7 @@
         "ar": "تورتيلا مشوية محشوة بدجاج متبّل وجبن ذائب، تُقدَّم مع الغواكامولي والقشطة الحامضة والصلصة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 80,
-       "available": true
+       "available": false
       },
       {
        "id": "p0c89c0bfc9",
@@ -6286,22 +6554,7 @@
         "ar": "أجنحة مقرمشة مغموسة بصلصة بافلو الحارة اللاذعة، تُقدَّم مع أصابع الكرفس المقرمشة وغموس الرانش البارد.\n\nمسببات الحساسية:‏ ‏🥬‏ الكرفس ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🥚‏ البيض ‏|‏ ‏🌶️‏ حار"
        },
        "price": 65,
-       "available": true
-      },
-      {
-       "id": "pe30a201c00",
-       "photo": "images/coming-soon/pe30a201c00-mwuk3siu.jpg",
-       "group": "appetizers",
-       "title": {
-        "en": "Fish & Chips",
-        "ar": "سمك وبطاطس"
-       },
-       "desc": {
-        "en": "Golden crispy battered fish fillet with thick-cut chips, tartar sauce and a fresh lemon wedge.\n\nAllergens: 🌾 Gluten · 🐟 Fish · 🥚 Eggs",
-        "ar": "فيليه سمك مقرمش ذهبي مع بطاطس مقلية سميكة وصلصة التارتار وشريحة ليمون طازج.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥚‏ البيض"
-       },
-       "price": 70,
-       "available": true
+       "available": false
       },
       {
        "id": "p0ce282e5fd",
@@ -6316,7 +6569,7 @@
         "ar": "روبيان مقرمش مغموس في صلصة دايناميت الكريمية الحارة ومزيّن بالبصل الأخضر الطازج.\nمسببات الحساسية:‏ ‏🦐‏ القشريات ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🌾‏ الغلوتين ‏|‏ ‏🌶️‏ حار"
        },
        "price": 70,
-       "available": true
+       "available": false
       },
       {
        "id": "p81ad383609",
@@ -6331,7 +6584,7 @@
         "ar": "الطبق المثالي لليالي المباريات من أطباقنا المفضلة لدى الجميع، يضم الأجنحة والدجاج المقرمش وأصابع الموزاريلا مع الغموس لكامل الطاولة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🥬‏ الكرفس"
        },
        "price": 120,
-       "available": true
+       "available": false
       },
       {
        "id": "p741b311700",
@@ -6346,7 +6599,7 @@
         "ar": "رقائق التورتيلا المقرمشة مع الجبن الذائب والهالبينو وصلصة بيكو دي غايو الطازجة، تُقدَّم مع القشطة الحامضة والصلصة.\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 60,
-       "available": true
+       "available": false
       },
       {
        "id": "p47582701cf",
@@ -6361,7 +6614,7 @@
         "ar": "برج سخي من رقائق التورتيلا المقرمشة مغطى بالجبن الذائب واللحم المتبّل والهالبينو والغواكامولي والقشطة الحامضة والصلصة. مخصص للمشاركة.\n\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 85,
-       "available": true
+       "available": false
       },
       {
        "id": "pcb24a6cdf8",
@@ -6376,7 +6629,7 @@
         "ar": "روبيان طري مع اللينغويني في صلصة زبدة وثوم خفيفة مع الطماطم الكرزية والبقدونس الطازج ولمسة من الفلفل الحار.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 70,
-       "available": true
+       "available": false
       },
       {
        "id": "p7a57b95a5f",
@@ -6391,7 +6644,7 @@
         "ar": "دجاج مشوي طري وبيني في صلصة بارميزان كريمية غنية وناعمة مع الفطر المسوّى والأعشاب الطازجة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 65,
-       "available": true
+       "available": false
       },
       {
        "id": "p16b5aaf1d3",
@@ -6406,7 +6659,7 @@
         "ar": "تشكيلة سخية من الكباب والشيش طاووق ولحم الضأن المشوية على الفحم، تُقدَّم مع الطماطم المشوية والبصل وصلصة الثوم والخبز الدافئ.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض"
        },
        "price": 130,
-       "available": true
+       "available": false
       },
       {
        "id": "p7d1250f5fe",
@@ -6421,7 +6674,7 @@
         "ar": "مكعبات دجاج متبّلة بالزبادي والليمون والثوم، مشوية على الفحم وتُقدَّم مع صلصة الثوم والبطاطس المقلية والخبز الدافئ.\n\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🌾‏ الغلوتين"
        },
        "price": 85,
-       "available": true
+       "available": false
       },
       {
        "id": "p69a6c42cc1",
@@ -6436,7 +6689,7 @@
         "ar": "أسياخ طرية من اللحم البقري والضأن المفروم مع البقدونس والبصل، مشوية على الفحم وتُقدَّم مع الطماطم المشوية والخبز الدافئ.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين"
        },
        "price": 85,
-       "available": true
+       "available": false
       },
       {
        "id": "pc38709548d",
@@ -6451,7 +6704,7 @@
         "ar": "براوني شوكولاتة دافئ وغني تعلوه كرة آيس كريم فانيلا ورذاذ من صلصة الشوكولاتة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 55,
-       "available": true
+       "available": false
       },
       {
        "id": "p93c4a44fce",
@@ -6466,7 +6719,7 @@
         "ar": "شوكولاتة ذائبة حريرية تُقدَّم دافئة مع الفواكه الطازجة والمارشميلو والبسكويت للغمس. مثالية للمشاركة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 50,
-       "available": true
+       "available": false
       },
       {
        "id": "p14032d793d",
@@ -6481,7 +6734,7 @@
         "ar": "تشيز كيك كريمي على الطريقة الباسكية بوجه مكرمل وقلب طري كالكاسترد.\n\nمسببات الحساسية:‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌾‏ الغلوتين"
        },
        "price": 55,
-       "available": true
+       "available": false
       },
       {
        "id": "p76620cbcd9",
@@ -6496,7 +6749,7 @@
         "ar": "تشكيلة من الأجبان الفاخرة تُقدَّم مع الفواكه الطازجة والمكسرات والعسل.\n\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 75,
-       "available": true
+       "available": false
       }
      ]
     },

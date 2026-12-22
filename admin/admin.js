@@ -49,7 +49,14 @@
   function slug(s) {
     return String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40);
   }
-  function money(n) { if (n === '' || n == null) return ''; var v = Number(n); return isFinite(v) ? (v % 1 === 0 ? String(v) : v.toFixed(2)) : ''; }
+  function money(n) { if (n === '' || n == null) return ''; var v = Number(n); return isFinite(v) ? (v % 1 === 0 ? String(v) : v.toFixed(2)) : String(n); }
+  /* one price ("65") is kept as a number; options ("52 / 60 / 68") are kept as text */
+  function readPrice(raw) {
+    var parts = raw.split('/').map(function (p) { return p.trim(); });
+    if (!parts.every(function (p) { return /^\d+(\.\d+)?$/.test(p); })) return null;
+    var nums = parts.map(function (p) { return Math.round(Number(p) * 100) / 100; });
+    return nums.length === 1 ? nums[0] : nums.map(money).join(' / ');
+  }
   function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
   function UserError(message) { var e = new Error(message); e.userMessage = message; return e; }
 
@@ -559,13 +566,13 @@
     ev.preventDefault();
     if (!editing || saving) return;
     var e = editing, err = $('productError');
-    var titleEn = $('fTitleEn').value.trim(), priceRaw = $('fPrice').value.trim(), price = Math.round(Number(priceRaw) * 100) / 100;
+    var titleEn = $('fTitleEn').value.trim(), priceRaw = $('fPrice').value.trim(), price = readPrice(priceRaw);
     var picked = $('fGroup').value, group = picked, newEn = $('fGroupEn').value.trim(), newAr = $('fGroupAr').value.trim();
     var titleAr = $('fTitleAr').value.trim(), descEn = $('fDescEn').value.trim(), descAr = $('fDescAr').value.trim(), avail = $('fAvail').checked;
     var isMain = $('fMain').checked, extras = isMain ? e.extras.slice() : [], uploaded = [], dropped = [];
     var problem = '';
     if (!titleEn) problem = 'Enter a title for the product.';
-    else if (priceRaw === '' || !isFinite(price) || price < 0) problem = 'Enter the price as a number, for example 65.';
+    else if (price === null) problem = 'Enter the price as a number, for example 65. For options, use a slash: 52 / 60 / 68.';
     else if (picked === '__new' && !newEn) problem = 'Enter a name for the new group, or pick an existing group.';
     err.hidden = true;
     if (problem) { err.textContent = problem; err.hidden = false; return; }

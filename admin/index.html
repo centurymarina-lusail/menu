@@ -26,7 +26,7 @@
       <div class="photo-actions"><button class="link" type="button" id="photoRemove" hidden>Remove photo</button></div>
       <label class="field"><span>Title</span><input id="fTitleEn" type="text" maxlength="120" required autocomplete="off"></label>
       <label class="field"><span>Description</span><textarea id="fDescEn" rows="3" maxlength="2000"></textarea></label>
-      <label class="field field--price"><span>Price (<span id="fCur">QAR</span>)</span><input id="fPrice" type="number" inputmode="decimal" min="0" step="0.01" required></label>
+      <label class="field field--price"><span>Price (<span id="fCur">QAR</span>)</span><input id="fPrice" type="text" inputmode="text" autocomplete="off" placeholder="65  or  52 / 60 / 68" required></label>
       <label class="field"><span>Menu group</span><select id="fGroup"></select><small>Groups are the headings inside a section, like Salads or Hot Drinks.</small></label>
       <div class="newgroup" id="newGroup" hidden>
         <label class="field"><span>New group name</span><input id="fGroupEn" type="text" maxlength="60" autocomplete="off"></label>
@@ -120,6 +120,6 @@
 
 <script src="config.js"></script>
 <script src="vendor/qrcode.js"></script>
-<script src="admin.js?v=20261222k"></script>
+<script src="admin.js?v=20261222l"></script>
 </body>
 </html>
