@@ -7058,7 +7058,7 @@
      "items": [
       {
        "id": "p2599d76c01",
-       "photo": "images/coming-soon/p2599d76c01-mwvuni2t.jpg",
+       "photo": "images/coming-soon/shisha-double-apple.jpg",
        "group": "shisha",
        "title": {
         "en": "Double Apple",
@@ -7073,7 +7073,7 @@
       },
       {
        "id": "paead31c0da",
-       "photo": "images/coming-soon/paead31c0da-mwvuoe5f.jpg",
+       "photo": "images/coming-soon/shisha-lemon-mint.jpg",
        "group": "shisha",
        "title": {
         "en": "Lemon Mint",
@@ -7088,7 +7088,7 @@
       },
       {
        "id": "p93a24c6eae",
-       "photo": "images/coming-soon/p93a24c6eae-mwvusklu.jpg",
+       "photo": "images/coming-soon/shisha-mint.jpg",
        "group": "shisha",
        "title": {
         "en": "Mint",
@@ -7196,8 +7196,8 @@
        "photo": "images/coming-soon/shisha-lsd.jpg",
        "group": "shisha",
        "title": {
-        "en": "LSD",
-        "ar": "أل أس دي"
+        "en": "Lychee Dragon",
+        "ar": "ليتشي دراغون"
        },
        "desc": {
         "en": "Lychee and Sweet Dragon fruit.",
@@ -7256,11 +7256,11 @@
        "photo": "images/coming-soon/shisha-adams-sin.jpg",
        "group": "shisha",
        "title": {
-        "en": "Adam's Sin",
-        "ar": "آدمز سين"
+        "en": "Apple Cinnamon Gum",
+        "ar": "تفاح وقرفة وعلكة"
        },
        "desc": {
-        "en": "A forbidden mix of apple, cinnamon and gum.",
+        "en": "A warm mix of apple, cinnamon and gum.",
         "ar": "مزيج مميز من التفاح والقرفة والعلكة."
        },
        "price": 109,
