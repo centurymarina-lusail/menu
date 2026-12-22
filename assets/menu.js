@@ -15,8 +15,8 @@
   var themeMeta = document.querySelector('meta[name="theme-color"]');
 
   /* browser bar colour and landing "door" colour for each look */
-  var THEME_COLOR = { hotel: '#ffffff', north: '#163340', regions: '#fbfbf8', knife: '#724b4e', room: '#ffffff', soon: '#f7f1e3' };
-  var DOOR_COLOR = { north: '#163340', regions: '#e9f0ed', knife: '#220409', room: '#f1f4f6', soon: '#efe6d3' };
+  var THEME_COLOR = { hotel: '#ffffff', north: '#163340', regions: '#fbfbf8', knife: '#724b4e', room: '#ffffff', soon: '#111b28' };
+  var DOOR_COLOR = { north: '#163340', regions: '#e9f0ed', knife: '#220409', room: '#f1f4f6', soon: '#111b28' };
   /* looks that use photo tiles, banners, cards and a search box */
   var RICH = { knife: true };
 
@@ -125,6 +125,7 @@
 
   function setChrome(theme, backHref, markRest, title, subtitle) {
     document.body.dataset.theme = theme;
+    document.body.dataset.screen = markRest ? 'menu' : 'cover';
     if (themeMeta) themeMeta.content = THEME_COLOR[theme] || '#ffffff';
     back.hidden = !backHref;
     if (backHref) back.href = backHref;

@@ -87,12 +87,12 @@ code{font-size:.92em;background:var(--blue-soft);padding:1px 5px;border-radius:4
 .tile--regions .tile-logo{background:#e9f0ed}
 .tile--knife .tile-logo{background:#220409}
 .tile--room .tile-logo{background:#f1f4f6}
-.tile--soon .tile-logo{background:#efe6d3;color:#147f84;font-size:24px;font-weight:600;text-align:center}
+.tile--soon .tile-logo{background:#111b28;color:#f7efe3;font-size:24px;font-weight:600;text-align:center}
 .status{display:inline-block;margin-inline-start:8px;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:600;vertical-align:2px;white-space:nowrap}
 .status--on{background:#e2f3ea;color:#14603b}
 .status--off{background:#eef0f2;color:#55636f}
 .brand{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
-.brand-logo{display:flex;align-items:center;justify-content:center;flex:none;width:112px;height:76px;padding:8px;background:#efe6d3;border-radius:8px;color:#147f84;font-size:12.5px;font-weight:600;text-align:center}
+.brand-logo{display:flex;align-items:center;justify-content:center;flex:none;width:112px;height:76px;padding:8px;background:#111b28;border-radius:8px;color:#f7efe3;font-size:12.5px;font-weight:600;text-align:center}
 .brand-logo img{max-width:100%;max-height:100%}
 .brand-text{flex:1;min-width:200px}
 .brand-text strong{display:block;font-size:16px}

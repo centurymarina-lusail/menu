@@ -31,8 +31,10 @@ body[data-theme="knife"]{
   --display:"Nunito Sans","Tajawal",system-ui,sans-serif;--body:"Nunito Sans","Tajawal",system-ui,sans-serif;
 }
 body[data-theme="soon"]{
-  --bg:#f7f1e3;--panel:#efe6d3;--ink:#12403f;--muted:#5f6f63;--accent:#147f84;--line:#d6c9ab;
-  --display:"Marcellus","El Messiri",serif;--body:"Figtree","Tajawal",system-ui,sans-serif;
+  /* The 19th Café visual identity: midnight #111B28, champagne #C49B5C, ivory #F7EFE3 */
+  --bg:#f7efe3;--panel:#efe4d2;--ink:#111b28;--muted:#434a54;--accent:#111b28;--line:rgba(196,155,92,.5);--gold:#c49b5c;
+  --bar-bg:#111b28;--bar-ink:#f7efe3;--bar-line:rgba(196,155,92,.7);
+  --display:"El Messiri",Georgia,"Gelasio",serif;--body:"Tajawal","Helvetica Neue",Helvetica,Arial,sans-serif;
 }
 body[data-theme="room"]{
   --bg:#ffffff;--panel:#eef2f5;--ink:#1d3b55;--muted:#5f6f7c;--accent:#2b699b;--line:#dfe5ea;
@@ -72,14 +74,15 @@ body[data-theme="room"]{
 .door--regions{--logo-h:58px;--door-focus:#437066}
 .door--knife{--logo-h:88px}
 .door--room{--logo-h:104px;--door-focus:#2b699b}
-/* a restaurant that is not open yet: turquoise on beige, not a link */
-.door--soon{flex-direction:column;--logo-h:96px;--door-focus:#147f84}
-.door-name{font-family:var(--display);font-weight:400;font-size:32px;line-height:1.15;text-align:center;color:#147f84}
+/* The 19th Café: ivory and gold on midnight. While it is closed the door says "Coming soon" and is not a link */
+.door--soon{flex-direction:column;--logo-h:60px;--door-focus:#c49b5c}
+.door--soon img{width:min(280px,74vw)}
+.door-name{font-family:var(--display);font-weight:400;font-size:32px;line-height:1.15;text-align:center;color:#f7efe3}
 .rest-name{display:block;margin:26px 0 40px;font-family:var(--display);font-weight:400;font-size:44px;line-height:1.1;text-align:center;color:var(--accent);overflow-wrap:anywhere}
 .bar-name{font-family:var(--display);font-size:18px;color:var(--bar-ink,var(--accent));white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw}
-.soon{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;color:#147f84}
-.soon span{font-size:14px;letter-spacing:.04em;color:#5f6f63}
-.soon strong{font-family:var(--display);font-weight:400;font-size:34px;line-height:1.1;padding:10px 26px;border-block:1px solid #2aa6a6}
+.soon{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;color:#f7efe3}
+.soon span{font-size:14px;letter-spacing:.04em;color:#d9d0c2}
+.soon strong{font-family:var(--display);font-weight:400;font-size:34px;line-height:1.1;padding:10px 26px;border-block:1px solid #c49b5c}
 .home .door{animation:doorIn .7s cubic-bezier(.2,.7,.2,1) both}
 .home .door:nth-child(2){animation-delay:.09s}
 .home .door:nth-child(3){animation-delay:.18s}
@@ -87,7 +90,6 @@ body[data-theme="room"]{
 .home .door:nth-child(5){animation-delay:.36s}
 @keyframes doorIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 @media (min-width:860px){
-  .door--soon{--logo-h:140px}
   .home-top{padding-bottom:44px}
   .home-logo{width:250px}
   .doors{flex-direction:row}
@@ -220,22 +222,40 @@ body[data-theme="room"]{
    ROOM SERVICE · the hotel's own colours: white, marina blue, silver.
    ===================================================== */
 /* =====================================================
-   THE NEW RESTAURANT · turquoise on beige, the colours of its "Coming soon" door.
+   THE 19TH CAFÉ · a midnight cover with the gold seal, then ivory menu pages.
+   Gold is kept for the seal, the word THE and fine lines; small text is navy on ivory.
    ===================================================== */
-[data-theme="soon"] .rest-logo{height:auto;max-height:170px;max-width:78%;margin-bottom:40px}
-[data-theme="soon"] .secs{gap:16px}
-[data-theme="soon"] .sec{justify-content:center;min-height:100px;border-block:1px solid #2aa6a6;font-size:32px;color:var(--accent)}
+body[data-theme="soon"][data-screen="cover"]{--bg:#111b28;--ink:#f7efe3;--muted:#d9d0c2;--accent:#c49b5c;--panel:#1a2636}
+[data-theme="soon"] .rest{padding-top:26px}
+[data-theme="soon"] .rest::before{content:"";display:block;width:132px;height:132px;margin:0 auto 34px;background:url(logos/the-19th-seal.svg) center/contain no-repeat}
+[data-theme="soon"] .rest-logo{width:min(320px,80vw);height:auto;margin:0 auto 40px}
+[data-theme="soon"] .rest-name{color:var(--ink)}
+[data-theme="soon"] .secs{gap:0;max-width:420px;margin:0 auto;border-top:1px solid var(--gold)}
+[data-theme="soon"] .sec{justify-content:center;min-height:86px;border-bottom:1px solid var(--line);font-size:22px;letter-spacing:.24em;text-indent:.24em;text-transform:uppercase;color:#f7efe3;transition:background-color .2s}
+[data-theme="soon"] .sec:last-child{border-bottom-color:var(--gold)}
 [data-theme="soon"] .sec .chev{display:none}
 [data-theme="soon"] .sec:hover{background:var(--panel)}
-[data-theme="soon"] .menu-head{text-align:center}
-[data-theme="soon"] .menu-head h1{color:var(--accent)}
-[data-theme="soon"] .chips{justify-content:safe center}
-[data-theme="soon"] .group-title{display:table;margin:0 auto;padding:8px 22px;border-block:1px solid #2aa6a6;color:var(--accent);text-align:center}
+[data-theme="soon"] :focus-visible{outline-color:var(--gold)}
+[data-theme="soon"] .bar-logo img{width:min(168px,37vw);height:auto}
+[data-theme="soon"] .menu-head{padding:30px 0 20px;text-align:center}
+[data-theme="soon"] .menu-head h1{font-size:clamp(36px,10vw,50px)}
+[data-theme="soon"] .chips{gap:26px;padding-block:0;justify-content:safe center;border-block:1px solid var(--line)}
+[data-theme="soon"] .chip{min-height:48px;padding:2px 0 0;border:0;border-bottom:2px solid transparent;border-radius:0;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+[data-theme="soon"] .chip[aria-current="true"]{background:none;color:var(--ink);font-weight:700;border-bottom-color:var(--gold)}
+[data-theme="soon"] .group{padding-top:44px}
+[data-theme="soon"] .group-title{font-size:21px;letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;text-align:center}
+[data-theme="soon"] .group-title::after{content:"";display:block;width:56px;height:1px;margin:14px auto 0;background:var(--gold)}
 [data-theme="soon"] .item{border-bottom:1px solid var(--line)}
 [data-theme="soon"] .item:last-child{border-bottom:0}
-[data-theme="soon"] .item-name{color:var(--ink)}
-[data-theme="soon"] .item-ph{border-radius:8px}
-[data-theme="soon"] .feature{border-radius:10px}
+[data-theme="soon"] .item-name{font-family:var(--display);font-weight:400;font-size:19px}
+[data-theme="soon"] .price{font-family:var(--body);font-size:17px}
+[data-theme="soon"] .item-ph{border-radius:4px}
+[data-theme="soon"] .foot{border-top-color:var(--gold)}
+/* Arabic letters join, so they are never spaced apart */
+[dir="rtl"] [data-theme="soon"] :is(.sec,.chip,.group-title){letter-spacing:0;text-indent:0}
+[dir="rtl"] [data-theme="soon"] .sec{font-size:26px}
+[dir="rtl"] [data-theme="soon"] .chip{font-size:15px}
+[dir="rtl"] [data-theme="soon"] .group-title{font-size:25px}
 
 [data-theme="room"] .rest-logo{height:170px;margin-bottom:40px}
 [data-theme="room"] .sec{justify-content:center;min-height:100px;border-block:1px solid var(--line);font-size:30px;letter-spacing:.06em;color:var(--accent)}
