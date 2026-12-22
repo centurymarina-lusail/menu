@@ -70,7 +70,7 @@
   // Description text, with the allergens always on a line of their own.
   function descHtml(s) {
     var m = /\s*((?:Allergens|مسببات الحساسية)\s*:[\s\S]*)$/i.exec(s);
-    return m ? esc(s.slice(0, m.index)) + '<span class="allergens">' + esc(m[1]) + '</span>' : esc(s);
+    return m ? esc(s.slice(0, m.index)) + m[1].split(/\s*\n\s*/).map(function (line) { return '<span class="allergens">' + esc(line) + '</span>'; }).join('') : esc(s);
   }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
