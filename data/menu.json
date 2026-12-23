@@ -7592,7 +7592,7 @@
         "ar": "كولا مع الليمون والثلج."
        },
        "price": 109,
-       "available": true
+       "available": false
       },
       {
        "id": "pshindianess",
@@ -7749,5 +7749,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T13:25:24.059Z"
+ "updated": "2026-12-23T13:25:26.556Z"
 }
