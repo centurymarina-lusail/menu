@@ -2908,31 +2908,6 @@
      ]
     },
     {
-     "id": "breakfast",
-     "name": {
-      "en": "Breakfast Buffet from 6:30 to 10:30",
-      "ar": "فطور الصباح بوفاي من 6:30 الى 10:30"
-     },
-     "groups": [],
-     "items": [
-      {
-       "id": "p13b8e6c829",
-       "photo": "images/the-4-regions/p13b8e6c829-mweudiqf.jpg",
-       "group": "",
-       "title": {
-        "en": "Breakfast",
-        "ar": "فطور الصباح"
-       },
-       "desc": {
-        "en": "A generous morning spread of Arabic and international favourites, with freshly baked pastries, hot and cold dishes, fresh fruit, juices and unlimited coffee and tea.",
-        "ar": "تشكيلة صباحية سخية من الأطباق العربية والعالمية، مع المعجنات الطازجة والأطباق الساخنة والباردة والفواكه الطازجة والعصائر والقهوة والشاي دون حدود."
-       },
-       "price": 65,
-       "available": true
-      }
-     ]
-    },
-    {
      "id": "lunch",
      "name": {
       "en": "Lunch",
@@ -7749,5 +7724,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T10:36:08.813Z"
+ "updated": "2026-12-29T10:46:05.655Z"
 }
