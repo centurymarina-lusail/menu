@@ -182,7 +182,7 @@
         "en": "Fresh mushroom | butter | garlic | fresh milk | cream",
         "ar": "فطر | زبدة | ثوم | حليب | كريما"
        },
-       "price": 50,
+       "price": 35,
        "photo": "",
        "available": true
       },
@@ -7749,5 +7749,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T10:20:37.348Z"
+ "updated": "2026-12-29T10:36:08.813Z"
 }
