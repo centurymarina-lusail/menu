@@ -477,8 +477,8 @@
         "ar": "سي أو سنشري المميز"
        },
        "desc": {
-        "en": "Orange juice | carrot juice",
-        "ar": "عصير برتقال | عصير جزر"
+        "en": "Orange juice | carrot juice\nAllergens: ✔ None declared",
+        "ar": "عصير برتقال | عصير جزر\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "",
@@ -507,8 +507,8 @@
         "ar": "سنشري ليمون مع نعناع"
        },
        "desc": {
-        "en": "Lemon juice | pineapple juice | ginger | mint",
-        "ar": "عصير الليمون | عصير الأناناس | زنجبيل | نعناع"
+        "en": "Lemon juice | pineapple juice | ginger | mint\nAllergens: ✔ None declared",
+        "ar": "عصير الليمون | عصير الأناناس | زنجبيل | نعناع\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "",
@@ -522,8 +522,8 @@
         "ar": "ريد بول فراولة"
        },
        "desc": {
-        "en": "Strawberry | chilli | Red Bull",
-        "ar": "فراولة | فلفل حار | ريد بول"
+        "en": "Strawberry | chilli | Red Bull\nAllergens: ✔ None declared · ⚡ Caffeine",
+        "ar": "فراولة | فلفل حار | ريد بول\nمسببات الحساسية:‏ ‏✔‏ لا يوجد ‏·‏ ‏⚡‏ كافيين"
        },
        "price": 40,
        "photo": "",
@@ -537,8 +537,8 @@
         "ar": "باشن فروت ريد بول"
        },
        "desc": {
-        "en": "Passion fruit | lemon juice | lime | mint | Red Bull",
-        "ar": "باشن فروت | عصير ليمون | ليمون أخضر | نعنع | ريد بول"
+        "en": "Passion fruit | lemon juice | lime | mint | Red Bull\nAllergens: ✔ None declared · ⚡ Caffeine",
+        "ar": "باشن فروت | عصير ليمون | ليمون أخضر | نعنع | ريد بول\nمسببات الحساسية:‏ ‏✔‏ لا يوجد ‏·‏ ‏⚡‏ كافيين"
        },
        "price": 40,
        "photo": "",
@@ -552,8 +552,8 @@
         "ar": "موهيتو كلاسيكي"
        },
        "desc": {
-        "en": "Lemon juice | mint | lime wedges | wild mint syrup | soda water",
-        "ar": "عصير الليمون | نعناع | الليمون الأخضر | شراب النعناع البري | مياه غازية"
+        "en": "Lemon juice | mint | lime wedges | wild mint syrup | soda water\nAllergens: 🧪 Sulphites",
+        "ar": "عصير الليمون | نعناع | الليمون الأخضر | شراب النعناع البري | مياه غازية\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 35,
        "photo": "",
@@ -567,8 +567,8 @@
         "ar": "موهيتو الباشن فروت"
        },
        "desc": {
-        "en": "Passion fruit | orange juice | pineapple juice | mint | lime wedges | passion fruit syrup",
-        "ar": "باشن فروت | عصير برتقال | عصير أناناس | نعناع | الليمون الأخضر | شراب الباشن فروت"
+        "en": "Passion fruit | orange juice | pineapple juice | mint | lime wedges | passion fruit syrup\nAllergens: 🧪 Sulphites",
+        "ar": "باشن فروت | عصير برتقال | عصير أناناس | نعناع | الليمون الأخضر | شراب الباشن فروت\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 35,
        "photo": "",
@@ -582,8 +582,8 @@
         "ar": "مارينا كولر"
        },
        "desc": {
-        "en": "Mango juice | cranberry juice | lemon juice | cucumber | grenadine syrup",
-        "ar": "عصير مانجا | عصير التوت البري | عصير الليمون | خيار | شراب الجرنادين"
+        "en": "Mango juice | cranberry juice | lemon juice | cucumber | grenadine syrup\nAllergens: 🧪 Sulphites",
+        "ar": "عصير مانجا | عصير التوت البري | عصير الليمون | خيار | شراب الجرنادين\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 35,
        "photo": "",
@@ -597,8 +597,8 @@
         "ar": "بينا كولادا"
        },
        "desc": {
-        "en": "Pineapple juice | coconut milk | coconut syrup",
-        "ar": "عصير أناناس | حليب جوز الهند | شراب جوز الهند"
+        "en": "Pineapple juice | coconut milk | coconut syrup\nAllergens: 🥥 Coconut · 🧪 Sulphites",
+        "ar": "عصير أناناس | حليب جوز الهند | شراب جوز الهند\nمسببات الحساسية:‏ ‏🥥‏ جوز الهند ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 35,
        "photo": "",
@@ -612,8 +612,8 @@
         "ar": "بلو لاجون"
        },
        "desc": {
-        "en": "Lemon juice | Seven Up | simple syrup | blue curaçao syrup",
-        "ar": "عصير ليمون | سفن أب | شراب السكر | شراب كوراساو الأزرق"
+        "en": "Lemon juice | Seven Up | simple syrup | blue curaçao syrup\nAllergens: 🧪 Sulphites",
+        "ar": "عصير ليمون | سفن أب | شراب السكر | شراب كوراساو الأزرق\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 35,
        "photo": "",
@@ -627,8 +627,8 @@
         "ar": "مزيج من شاي الفواكه الحمراء والباشن فروت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 35,
        "photo": "",
@@ -642,8 +642,8 @@
         "ar": "الليمون والنعنع الكلاسيكي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "",
@@ -657,8 +657,8 @@
         "ar": "خوخ"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 35,
        "photo": "",
@@ -672,8 +672,8 @@
         "ar": "فواكه"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 35,
        "photo": "",
@@ -687,8 +687,8 @@
         "ar": "لوتس ميلك شيك"
        },
        "desc": {
-        "en": "Lotus purée | vanilla ice cream | milk | Lotus biscuit",
-        "ar": "اللوتس | آيس كريم الفانيلا | حليب | بسكويت اللوتس"
+        "en": "Lotus purée | vanilla ice cream | milk | Lotus biscuit\nAllergens: 🌾 Gluten · 🥛 Milk · 🫘 Soya",
+        "ar": "اللوتس | آيس كريم الفانيلا | حليب | بسكويت اللوتس\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 40,
        "photo": "",
@@ -702,8 +702,8 @@
         "ar": "أوريو ميلك شيك"
        },
        "desc": {
-        "en": "Oreo purée | vanilla ice cream | milk | Oreo biscuit",
-        "ar": "الأوريو | آيس كريم الفانيلا | حليب | بسكويت أوريو"
+        "en": "Oreo purée | vanilla ice cream | milk | Oreo biscuit\nAllergens: 🌾 Gluten · 🥛 Milk · 🫘 Soya",
+        "ar": "الأوريو | آيس كريم الفانيلا | حليب | بسكويت أوريو\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 40,
        "photo": "",
@@ -717,8 +717,8 @@
         "ar": "أفوكادو موز سموذي"
        },
        "desc": {
-        "en": "Avocado | banana | ginger | lime",
-        "ar": "أفوكادو | موز | زنجبيل | ليمون أخضر"
+        "en": "Avocado | banana | ginger | lime\nAllergens: ✔ None declared",
+        "ar": "أفوكادو | موز | زنجبيل | ليمون أخضر\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 40,
        "photo": "",
@@ -732,8 +732,8 @@
         "ar": "برتقال"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -747,8 +747,8 @@
         "ar": "ليمون"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -762,8 +762,8 @@
         "ar": "مانجا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -777,8 +777,8 @@
         "ar": "أناناس"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -792,8 +792,8 @@
         "ar": "فراولة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -807,8 +807,8 @@
         "ar": "إيفيان كبير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -822,8 +822,8 @@
         "ar": "أكوا بانا كبير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -837,8 +837,8 @@
         "ar": "إيفيان صغير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -852,8 +852,8 @@
         "ar": "أكوا بانا صغير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -867,8 +867,8 @@
         "ar": "بيريه كبير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -882,8 +882,8 @@
         "ar": "سان بيليغرينو كبير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -897,8 +897,8 @@
         "ar": "بيريه صغير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -912,8 +912,8 @@
         "ar": "سان بيليغرينو صغير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -927,8 +927,8 @@
         "ar": "بيبسي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -942,8 +942,8 @@
         "ar": "سفن أب"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -957,8 +957,8 @@
         "ar": "ميرندا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 25,
        "photo": "",
@@ -972,8 +972,8 @@
         "ar": "بيبسي دايت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -987,8 +987,8 @@
         "ar": "سفن أب دايت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -1002,8 +1002,8 @@
         "ar": "جنجر آيل"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 25,
        "photo": "",
@@ -1017,8 +1017,8 @@
         "ar": "تونيك"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 25,
        "photo": "",
@@ -1032,8 +1032,8 @@
         "ar": "مياه صودا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -1047,8 +1047,8 @@
         "ar": "ريد بول"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared · ⚡ Caffeine",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد ‏·‏ ‏⚡‏ كافيين"
        },
        "price": 35,
        "photo": "",
@@ -1062,8 +1062,8 @@
         "ar": "ريد بول بدون سكر"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared · ⚡ Caffeine",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد ‏·‏ ‏⚡‏ كافيين"
        },
        "price": 35,
        "photo": "",
@@ -1077,8 +1077,8 @@
         "ar": "إسبريسو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -1092,8 +1092,8 @@
         "ar": "إسبريسو دبل"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1107,8 +1107,8 @@
         "ar": "أمريكانو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1122,8 +1122,8 @@
         "ar": "ماكياتو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 30,
        "photo": "",
@@ -1137,8 +1137,8 @@
         "ar": "كابتشينو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 30,
        "photo": "",
@@ -1152,8 +1152,8 @@
         "ar": "لاتيه"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 30,
        "photo": "",
@@ -1167,8 +1167,8 @@
         "ar": "شوكولاتة ساخنة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 30,
        "photo": "",
@@ -1182,8 +1182,8 @@
         "ar": "قهوة تركية"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1197,8 +1197,8 @@
         "ar": "قهوة عربية"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 60,
        "photo": "",
@@ -1212,8 +1212,8 @@
         "ar": "وايت موكا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk · 🫘 Soya",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 40,
        "photo": "",
@@ -1227,8 +1227,8 @@
         "ar": "لاتيه إسباني"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 40,
        "photo": "",
@@ -1242,8 +1242,8 @@
         "ar": "لاتيه بالزعفران"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 40,
        "photo": "",
@@ -1257,8 +1257,8 @@
         "ar": "كراميل ماكياتو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 40,
        "photo": "",
@@ -1272,8 +1272,8 @@
         "ar": "لاتيه كراميل مملح"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 40,
        "photo": "",
@@ -1287,8 +1287,8 @@
         "ar": "جيلاتو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 40,
        "photo": "",
@@ -1302,8 +1302,8 @@
         "ar": "إنجليزي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1317,8 +1317,8 @@
         "ar": "أخضر"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1332,8 +1332,8 @@
         "ar": "إيرل غراي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1347,8 +1347,8 @@
         "ar": "ماسالا شاي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 30,
        "photo": "",
@@ -1362,8 +1362,8 @@
         "ar": "ياسمين"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1377,8 +1377,8 @@
         "ar": "بابونج"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1392,8 +1392,8 @@
         "ar": "رد فروت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1407,8 +1407,8 @@
         "ar": "باشن فروت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1422,8 +1422,8 @@
         "ar": "بيبرمنت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1437,8 +1437,8 @@
         "ar": "مغربي مع نعنع"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -1452,8 +1452,8 @@
         "ar": "زنجبيل ليمون وعسل"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -2298,8 +2298,8 @@
         "ar": "موهيتو كلاسيكي"
        },
        "desc": {
-        "en": "Lemon juice | mint | lime wedges | wild mint syrup | soda water",
-        "ar": "عصير الليمون | نعناع | الليمون الأخضر | شراب النعناع البري | مياه غازية"
+        "en": "Lemon juice | mint | lime wedges | wild mint syrup | soda water\nAllergens: 🧪 Sulphites",
+        "ar": "عصير الليمون | نعناع | الليمون الأخضر | شراب النعناع البري | مياه غازية\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 30,
        "photo": "",
@@ -2313,8 +2313,8 @@
         "ar": "بارادايس"
        },
        "desc": {
-        "en": "Strawberry juice | fresh mango juice | peach syrup",
-        "ar": "عصير فراولة | عصير مانجا | شراب الخوخ"
+        "en": "Strawberry juice | fresh mango juice | peach syrup\nAllergens: 🧪 Sulphites",
+        "ar": "عصير فراولة | عصير مانجا | شراب الخوخ\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 30,
        "photo": "",
@@ -2328,8 +2328,8 @@
         "ar": "أفوكادو موز سموذي"
        },
        "desc": {
-        "en": "Avocado | parsley | banana | ginger | lime",
-        "ar": "أفوكادو | بقدونس | موز | زنجبيل | ليمون أخضر"
+        "en": "Avocado | parsley | banana | ginger | lime\nAllergens: ✔ None declared",
+        "ar": "أفوكادو | بقدونس | موز | زنجبيل | ليمون أخضر\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "",
@@ -2343,8 +2343,8 @@
         "ar": "برتقال"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2358,8 +2358,8 @@
         "ar": "ليمون"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2373,8 +2373,8 @@
         "ar": "مانجا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2388,8 +2388,8 @@
         "ar": "أناناس"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2403,8 +2403,8 @@
         "ar": "فراولة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2418,8 +2418,8 @@
         "ar": "مياه كبير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 28,
        "photo": "",
@@ -2433,8 +2433,8 @@
         "ar": "مياه صغير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 18,
        "photo": "",
@@ -2448,8 +2448,8 @@
         "ar": "مياه كبير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 28,
        "photo": "",
@@ -2463,8 +2463,8 @@
         "ar": "مياه صغير"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 18,
        "photo": "",
@@ -2478,8 +2478,8 @@
         "ar": "بيبسي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -2493,8 +2493,8 @@
         "ar": "سفن أب"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -2508,8 +2508,8 @@
         "ar": "ميرندا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 20,
        "photo": "",
@@ -2523,8 +2523,8 @@
         "ar": "بيبسي دايت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -2538,8 +2538,8 @@
         "ar": "سفن أب دايت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -2553,8 +2553,8 @@
         "ar": "تونيك"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 20,
        "photo": "",
@@ -2568,8 +2568,8 @@
         "ar": "مياه صودا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -2583,8 +2583,8 @@
         "ar": "ريد بول"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared · ⚡ Caffeine",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد ‏·‏ ‏⚡‏ كافيين"
        },
        "price": 30,
        "photo": "",
@@ -2598,8 +2598,8 @@
         "ar": "ريد بول بدون سكر"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared · ⚡ Caffeine",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد ‏·‏ ‏⚡‏ كافيين"
        },
        "price": 30,
        "photo": "",
@@ -2613,8 +2613,8 @@
         "ar": "إسبريسو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -2628,8 +2628,8 @@
         "ar": "إسبريسو دبل"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2643,8 +2643,8 @@
         "ar": "أمريكانو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2658,8 +2658,8 @@
         "ar": "كافيه ماكياتو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 25,
        "photo": "",
@@ -2673,8 +2673,8 @@
         "ar": "كابتشينو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 25,
        "photo": "",
@@ -2688,8 +2688,8 @@
         "ar": "لاتيه"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 25,
        "photo": "",
@@ -2703,8 +2703,8 @@
         "ar": "شوكولاتة ساخنة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 25,
        "photo": "",
@@ -2718,8 +2718,8 @@
         "ar": "قهوة تركية"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2733,8 +2733,8 @@
         "ar": "وايت موكا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk · 🫘 Soya",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 35,
        "photo": "",
@@ -2748,8 +2748,8 @@
         "ar": "لاتيه إسباني"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 35,
        "photo": "",
@@ -2763,8 +2763,8 @@
         "ar": "كراميل ماكياتو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 35,
        "photo": "",
@@ -2778,8 +2778,8 @@
         "ar": "إنجليزي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2793,8 +2793,8 @@
         "ar": "أخضر"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2808,8 +2808,8 @@
         "ar": "إيرل غراي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2823,8 +2823,8 @@
         "ar": "ماسالا شاي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 25,
        "photo": "",
@@ -2838,8 +2838,8 @@
         "ar": "ياسمين"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2853,8 +2853,8 @@
         "ar": "بابونج"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2868,8 +2868,8 @@
         "ar": "بيبرمنت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2883,8 +2883,8 @@
         "ar": "مغربي مع نعناع"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -2898,8 +2898,8 @@
         "ar": "زنجبيل ليمون وعسل"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -3646,8 +3646,8 @@
         "ar": "مشروب غازي"
        },
        "desc": {
-        "en": "Pepsi, Diet Pepsi, Mirinda orange, Ginger ale, Tonic water, Soda water, 7up, Diet 7up.",
-        "ar": "بيبسي، بيبسي دايت، ميرندا برتقال، جينجر أيل، ماء التونيك، مياه صودا، سفن أب، سفن أب دايت."
+        "en": "Pepsi, Diet Pepsi, Mirinda orange, Ginger ale, Tonic water, Soda water, 7up, Diet 7up.\nAllergens: 🧪 Sulphites",
+        "ar": "بيبسي، بيبسي دايت، ميرندا برتقال، جينجر أيل، ماء التونيك، مياه صودا، سفن أب، سفن أب دايت.\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 25,
        "photo": "images/knife/drink-soft-drinks-group.jpg",
@@ -3661,8 +3661,8 @@
         "ar": "ريد بول"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared · ⚡ Caffeine",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد ‏·‏ ‏⚡‏ كافيين"
        },
        "price": 35,
        "photo": "images/knife/drink-red-bull-2.jpg",
@@ -3676,8 +3676,8 @@
         "ar": "ريد بول بدون سكر"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared · ⚡ Caffeine",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد ‏·‏ ‏⚡‏ كافيين"
        },
        "price": 35,
        "photo": "",
@@ -3691,8 +3691,8 @@
         "ar": "برتقال"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "images/knife/drink-orange-juice.jpg",
@@ -3706,8 +3706,8 @@
         "ar": "ليمون"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "images/knife/drink-lemon-juice.jpg",
@@ -3721,8 +3721,8 @@
         "ar": "مانجا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "",
@@ -3736,8 +3736,8 @@
         "ar": "أناناس"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "images/knife/drink-pineapple-juice.jpg",
@@ -3751,8 +3751,8 @@
         "ar": "فراولة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "images/knife/drink-strawberry-juice.jpg",
@@ -3766,8 +3766,8 @@
         "ar": "فوس (كبير)"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 28,
        "photo": "images/knife/drink-voss-still-3.jpg",
@@ -3781,8 +3781,8 @@
         "ar": "فوس (صغير)"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 18,
        "photo": "images/knife/drink-voss-still-3.jpg",
@@ -3796,8 +3796,8 @@
         "ar": "فوس (كبير)"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 28,
        "photo": "images/knife/drink-voss-sparkling-2.jpg",
@@ -3811,8 +3811,8 @@
         "ar": "فوس (صغير)"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 18,
        "photo": "images/knife/drink-voss-sparkling-2.jpg",
@@ -3856,8 +3856,8 @@
         "ar": "كأس نبيذ بدون كحول"
        },
        "desc": {
-        "en": "White, Rosé or Red",
-        "ar": "أبيض أو وردي أو أحمر"
+        "en": "White, Rosé or Red\nAllergens: 🧪 Sulphites",
+        "ar": "أبيض أو وردي أو أحمر\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 45,
        "photo": "",
@@ -3871,8 +3871,8 @@
         "ar": "زجاجة نبيذ دون كحول"
        },
        "desc": {
-        "en": "White, Rosé or Red",
-        "ar": "أبيض أو وردي أو أحمر"
+        "en": "White, Rosé or Red\nAllergens: 🧪 Sulphites",
+        "ar": "أبيض أو وردي أو أحمر\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 170,
        "photo": "",
@@ -3886,8 +3886,8 @@
         "ar": "بينا كولادا"
        },
        "desc": {
-        "en": "Alcohol-free.",
-        "ar": "بدون كحول."
+        "en": "Alcohol-free.\nAllergens: 🥥 Coconut",
+        "ar": "بدون كحول.\nمسببات الحساسية:‏ ‏🥥‏ جوز الهند"
        },
        "price": 45,
        "photo": "images/knife/drink-pina-colada.jpg",
@@ -3931,8 +3931,8 @@
         "ar": "تونيك الفراولة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 45,
        "photo": "",
@@ -3946,8 +3946,8 @@
         "ar": "إسبريسو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "images/knife/drink-espresso-cup.jpg",
@@ -3961,8 +3961,8 @@
         "ar": "دبل إسبريسو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "images/knife/drink-double-espresso-cup.jpg",
@@ -3976,8 +3976,8 @@
         "ar": "أمريكانو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "images/knife/drink-americano-cup.jpg",
@@ -3991,8 +3991,8 @@
         "ar": "كافيه ماكياتو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 30,
        "photo": "images/knife/drink-macchiato-cup.jpg",
@@ -4006,8 +4006,8 @@
         "ar": "كابتشينو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 30,
        "photo": "images/knife/drink-cappuccino-cup.jpg",
@@ -4021,8 +4021,8 @@
         "ar": "لاتيه"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 30,
        "photo": "images/knife/drink-cafe-latte-cup.jpg",
@@ -4036,8 +4036,8 @@
         "ar": "شوكولاتة ساخنة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 30,
        "photo": "images/knife/drink-hot-chocolate-cup.jpg",
@@ -4051,8 +4051,8 @@
         "ar": "قهوة تركية"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 30,
        "photo": "images/knife/drink-turkish-coffee-cup.jpg",
@@ -4066,8 +4066,8 @@
         "ar": "شاي الإفطار الإنجليزي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "images/knife/tea-english-breakfast.jpg",
@@ -4081,8 +4081,8 @@
         "ar": "شاي أخضر"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "images/knife/tea-green-tea.jpg",
@@ -4096,8 +4096,8 @@
         "ar": "إيرل غراي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "images/knife/tea-earl-grey.jpg",
@@ -4111,8 +4111,8 @@
         "ar": "شاي الياسمين"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "",
@@ -4126,8 +4126,8 @@
         "ar": "بابونج"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "images/knife/tea-chamomile.jpg",
@@ -4141,8 +4141,8 @@
         "ar": "نعناع"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "images/knife/tea-peppermint.jpg",
@@ -4156,8 +4156,8 @@
         "ar": "زنجبيل بالليمون والعسل"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "",
@@ -4172,8 +4172,8 @@
         "ar": "موهيتو بدون كحول"
        },
        "desc": {
-        "en": "Refreshing virgin mojito, fresh mint combined with fresh lime wedges, topped up with fizzy water.\nCan add fresh fruits.",
-        "ar": "موهيتو منعش بدون كحول، نعناع طازج مع شرائح الليمون الأخضر الطازج، يضاف إليه الماء الغازي.\nيمكن إضافة فواكه طازجة."
+        "en": "Refreshing virgin mojito, fresh mint combined with fresh lime wedges, topped up with fizzy water.\nCan add fresh fruits.\nAllergens: ✔ None declared",
+        "ar": "موهيتو منعش بدون كحول، نعناع طازج مع شرائح الليمون الأخضر الطازج، يضاف إليه الماء الغازي.\nيمكن إضافة فواكه طازجة.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "available": true
@@ -4186,8 +4186,8 @@
         "ar": "مانجوستو"
        },
        "desc": {
-        "en": "Fresh mango juice blended with banana and lemon juice, with a splash of mint leaves.",
-        "ar": "عصير مانجا طازج ممزوج بالموز وعصير الليمون مع قطع أوراق النعناع."
+        "en": "Fresh mango juice blended with banana and lemon juice, with a splash of mint leaves.\nAllergens: ✔ None declared",
+        "ar": "عصير مانجا طازج ممزوج بالموز وعصير الليمون مع قطع أوراق النعناع.\nمسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 35,
        "photo": "",
@@ -5388,8 +5388,8 @@
         "ar": "موهيتو كلاسيكي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 30,
        "photo": "",
@@ -5403,8 +5403,8 @@
         "ar": "موهيتو الفراولة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 30,
        "photo": "",
@@ -5418,8 +5418,8 @@
         "ar": "موهيتو المانجو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 30,
        "photo": "",
@@ -5433,8 +5433,8 @@
         "ar": "موهيتو الرمان"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 30,
        "photo": "",
@@ -5448,8 +5448,8 @@
         "ar": "برتقال"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5463,8 +5463,8 @@
         "ar": "مانجو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5478,8 +5478,8 @@
         "ar": "فراولة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5493,8 +5493,8 @@
         "ar": "أناناس"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5508,8 +5508,8 @@
         "ar": "مياه فوس كبيرة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 28,
        "photo": "",
@@ -5523,8 +5523,8 @@
         "ar": "مياه فوس صغيرة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 18,
        "photo": "",
@@ -5538,8 +5538,8 @@
         "ar": "مياه فوس الغازية كبيرة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 28,
        "photo": "",
@@ -5553,8 +5553,8 @@
         "ar": "مياه فوس الغازية صغيرة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 18,
        "photo": "",
@@ -5568,8 +5568,8 @@
         "ar": "بيبسي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -5583,8 +5583,8 @@
         "ar": "بيبسي دايت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -5598,8 +5598,8 @@
         "ar": "سفن أب"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -5613,8 +5613,8 @@
         "ar": "سفن أب دايت"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -5628,8 +5628,8 @@
         "ar": "ميرندا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 20,
        "photo": "",
@@ -5643,8 +5643,8 @@
         "ar": "مياه صودا"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -5658,8 +5658,8 @@
         "ar": "ماء التونيك"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 20,
        "photo": "",
@@ -5673,8 +5673,8 @@
         "ar": "جنجر إيل"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🧪 Sulphites",
+        "ar": "مسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 20,
        "photo": "",
@@ -5688,8 +5688,8 @@
         "ar": "ريد بول"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared · ⚡ Caffeine",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد ‏·‏ ‏⚡‏ كافيين"
        },
        "price": 30,
        "photo": "",
@@ -5703,8 +5703,8 @@
         "ar": "ريد بول خال من السكر"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared · ⚡ Caffeine",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد ‏·‏ ‏⚡‏ كافيين"
        },
        "price": 30,
        "photo": "",
@@ -5718,8 +5718,8 @@
         "ar": "إسبريسو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 20,
        "photo": "",
@@ -5733,8 +5733,8 @@
         "ar": "إسبريسو مزدوج"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5748,8 +5748,8 @@
         "ar": "أمريكانو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5763,8 +5763,8 @@
         "ar": "كابتشينو"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 25,
        "photo": "",
@@ -5778,8 +5778,8 @@
         "ar": "لاتيه"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 25,
        "photo": "",
@@ -5793,8 +5793,8 @@
         "ar": "شوكولاتة ساخنة"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 25,
        "photo": "",
@@ -5808,8 +5808,8 @@
         "ar": "القهوة التركية"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5823,8 +5823,8 @@
         "ar": "القهوة العربية"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 60,
        "photo": "",
@@ -5838,8 +5838,8 @@
         "ar": "لاتيه إسباني"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 35,
        "photo": "",
@@ -5853,8 +5853,8 @@
         "ar": "شاي الإفطار الإنجليزي"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5868,8 +5868,8 @@
         "ar": "شاي أخضر"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5883,8 +5883,8 @@
         "ar": "بابونج"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5898,8 +5898,8 @@
         "ar": "شاي الياسمين"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5913,8 +5913,8 @@
         "ar": "شاي النعناع"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -5928,8 +5928,8 @@
         "ar": "زنجبيل وليمون"
        },
        "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Allergens: ✔ None declared",
+        "ar": "مسببات الحساسية:‏ ‏✔‏ لا يوجد"
        },
        "price": 25,
        "photo": "",
@@ -6062,7 +6062,7 @@
       },
       {
        "id": "p19caesarchk",
-       "photo": "images/coming-soon/pbc1bd1a45b-mwuhvh96.jpg",
+       "photo": "images/coming-soon/food-crispy-chicken-caesar-2.jpg",
        "group": "bites",
        "title": {
         "en": "Crispy Chicken Caesar Salad",
@@ -7075,7 +7075,7 @@
        },
        "desc": {
         "en": "Rich, creamy chocolate blended with steamed milk.\nAllergens: 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
-        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
+        "ar": "شوكولاتة غنية وكريمية ممزوجة بالحليب المبخّر.\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 35,
        "available": true
