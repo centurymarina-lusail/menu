@@ -239,8 +239,8 @@
         "ar": "شاورما تويستر"
        },
        "desc": {
-        "en": "Grilled marinated shawarma | crispy pickles | garlic mayonnaise | French fries\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
-        "ar": "شاورما متبلة مشوية على الشواية | مخلل مقرمش | مايونيز بالثوم | بطاطا مقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+        "en": "Grilled marinated chicken shawarma | crispy pickles | garlic mayonnaise | French fries\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "شاورما دجاج متبلة مشوية على الشواية | مخلل مقرمش | مايونيز بالثوم | بطاطا مقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 75,
        "photo": "",
@@ -4317,10 +4317,38 @@
        }
       },
       {
+       "id": "appetizers",
+       "name": {
+        "en": "Appetizers",
+        "ar": "المقبلات"
+       }
+      },
+      {
+       "id": "sandwiches",
+       "name": {
+        "en": "Sandwiches & Burgers",
+        "ar": "الساندويتشات والبرغر"
+       }
+      },
+      {
        "id": "main-courses",
        "name": {
         "en": "Main Courses",
         "ar": "الأطباق الرئيسية"
+       }
+      },
+      {
+       "id": "side-dishes",
+       "name": {
+        "en": "Side Dishes",
+        "ar": "أطباق جانبية"
+       }
+      },
+      {
+       "id": "kids-menu",
+       "name": {
+        "en": "Kids Menu",
+        "ar": "قائمة طعام الأطفال"
        }
       },
       {
@@ -4453,21 +4481,6 @@
        "available": true
       },
       {
-       "id": "rsf009",
-       "group": "breakfast",
-       "title": {
-        "en": "Add Chicken",
-        "ar": "أضف الدجاج"
-       },
-       "desc": {
-        "en": "100 grams of chicken.",
-        "ar": "100 غرام من الدجاج"
-       },
-       "price": 15,
-       "photo": "",
-       "available": true
-      },
-      {
        "id": "rsf010",
        "group": "breakfast",
        "title": {
@@ -4483,21 +4496,6 @@
        "available": true
       },
       {
-       "id": "rsf011",
-       "group": "breakfast",
-       "title": {
-        "en": "Spring Rolls",
-        "ar": "لفائف السبرينغ رولز"
-       },
-       "desc": {
-        "en": "Served with sweet chilli sauce.\nAllergens: 🌾 Gluten · 🫘 Soya",
-        "ar": "تقدم مع صلصة الفلفل الحلو\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🫘‏ الصويا"
-       },
-       "price": 30,
-       "photo": "",
-       "available": true
-      },
-      {
        "id": "rsf012",
        "group": "breakfast",
        "title": {
@@ -4509,111 +4507,6 @@
         "ar": "رقائق الذرة، نخالة القمح الكاملة أو شوكولاتة، تقدم مع الحليب\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 30,
-       "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf013",
-       "group": "breakfast",
-       "title": {
-        "en": "Zinger Burger Style",
-        "ar": "على طريقة برجر الزنجر"
-       },
-       "desc": {
-        "en": "One butterflied chicken breast, seasoned, coated with flour, egg and breadcrumbs, then deep-fried until golden and crispy.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
-        "ar": "قطعة واحدة من صدر الدجاج مفتوحة بطريقة الفراشة، متبلة ومغطاة بالدقيق والبيض وفتات الخبز، ثم مقلية في زيت غزير حتى تصبح ذهبية ومقرمشة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
-       },
-       "price": 65,
-       "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf014",
-       "group": "breakfast",
-       "title": {
-        "en": "Sautéed Mushrooms",
-        "ar": "فطر مشوح"
-       },
-       "desc": {
-        "en": "Allergens: 🥛 Milk",
-        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
-       },
-       "price": 25,
-       "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf015",
-       "group": "breakfast",
-       "title": {
-        "en": "Oriental Cold Mezze",
-        "ar": "مقبلات شرقية باردة"
-       },
-       "desc": {
-        "en": "Hummus, moutabal, fattoush, yalanji (vine leaves stuffed with rice and herbs).\nAllergens: 🌾 Gluten · 🥚 Eggs · ⚪ Sesame · 🫘 Soya",
-        "ar": "حمص، متبل، فتوش، يلانجي (ورق عنب محشو بالأرز والأعشاب)\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا"
-       },
-       "price": 55,
-       "photo": "images/room-service/rsf015-oriental-cold-mezzeh.jpg",
-       "available": true
-      },
-      {
-       "id": "rsf016",
-       "group": "breakfast",
-       "title": {
-        "en": "Penne Pasta Kids",
-        "ar": "معكرونة بيني للأطفال"
-       },
-       "desc": {
-        "en": "Served with rosé sauce and parmesan cheese.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "تقدم مع صلصة الروز وجبنة البارميزان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
-       },
-       "price": 40,
-       "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf017",
-       "group": "breakfast",
-       "title": {
-        "en": "Turkey & Cheese Sandwich",
-        "ar": "شطيرة الديك الرومي والجبن"
-       },
-       "desc": {
-        "en": "Served with French fries.\nAllergens: 🌾 Gluten · 🥛 Milk · 🫘 Soya",
-        "ar": "تقدم مع البطاطس المقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🫘‏ الصويا"
-       },
-       "price": 40,
-       "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf018",
-       "group": "breakfast",
-       "title": {
-        "en": "Assorted Vegetables",
-        "ar": "خضروات متنوعة"
-       },
-       "desc": {
-        "en": "Vegetables, steamed or grilled.",
-        "ar": "خضروات مطهوة على البخار أو مشوية"
-       },
-       "price": 30,
-       "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf019",
-       "group": "breakfast",
-       "title": {
-        "en": "Qatari Shrimp Hamsa",
-        "ar": "حمسة الروبيان القطرية"
-       },
-       "desc": {
-        "en": "Served with vegetables and white rice.\nAllergens: 🦐 Crustaceans",
-        "ar": "تقدم مع الخضروات والأرز الأبيض\nمسببات الحساسية:‏ ‏🦐‏ القشريات"
-       },
-       "price": 95,
        "photo": "",
        "available": true
       },
@@ -4648,21 +4541,6 @@
        "available": true
       },
       {
-       "id": "rsf022",
-       "group": "breakfast",
-       "title": {
-        "en": "Add Shrimps",
-        "ar": "أضف الروبيان"
-       },
-       "desc": {
-        "en": "100 grams of shrimp.\nAllergens: 🦐 Crustaceans",
-        "ar": "100 غرام من الروبيان\nمسببات الحساسية:‏ ‏🦐‏ القشريات"
-       },
-       "price": 25,
-       "photo": "",
-       "available": true
-      },
-      {
        "id": "rsf023",
        "group": "breakfast",
        "title": {
@@ -4693,36 +4571,6 @@
        "available": true
       },
       {
-       "id": "rsf025",
-       "group": "breakfast",
-       "title": {
-        "en": "Century Black Angus Burger",
-        "ar": "برجر سنشري بلاك أنجوس"
-       },
-       "desc": {
-        "en": "Beef patty, burger bun, cheddar cheese, lettuce, tomato, onion, pickles, burger sauce, mushroom.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
-        "ar": "شريحة لحم، خبز برجر، جبن شيدر، خس، طماطم، بصل، مخلل، صلصة البرجر، فطر.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
-       },
-       "price": 65,
-       "photo": "images/room-service/rsf025-century-black-angus-burger.jpg",
-       "available": true
-      },
-      {
-       "id": "rsf026",
-       "group": "breakfast",
-       "title": {
-        "en": "Ciabatta Steak Sandwich",
-        "ar": "شطيرة ستيك بخبز تشياباتا"
-       },
-       "desc": {
-        "en": "Grilled beef steak sandwich with fresh rocket and caramelized onions.\nAllergens: 🌾 Gluten · 🥛 Milk",
-        "ar": "شطيرة شرائح لحم البقر المشوية مع أوراق الجرجير الطازجة والبصل المكرمل.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
-       },
-       "price": 65,
-       "photo": "images/room-service/rsf026-ciabatta-steak-sandwich.jpg",
-       "available": true
-      },
-      {
        "id": "rsf027",
        "group": "breakfast",
        "title": {
@@ -4735,21 +4583,6 @@
        },
        "price": 50,
        "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf028",
-       "group": "breakfast",
-       "title": {
-        "en": "Arabic Hot Mezze",
-        "ar": "مقبلات عربية ساخنة"
-       },
-       "desc": {
-        "en": "Cheese sambousek, meat sambousek, vegetable spring rolls, meat kibbeh.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
-        "ar": "سمبوسك بالجبن، سمبوسك باللحم، سبرينغ رولز بالخضار، كبة باللحم.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
-       },
-       "price": 55,
-       "photo": "images/room-service/rsf028-arabic-hot-mezza.jpg",
        "available": true
       },
       {
@@ -4794,66 +4627,6 @@
         "ar": "تقدم مع الخبز العربي\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 35,
-       "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf032",
-       "group": "breakfast",
-       "title": {
-        "en": "Mini Cheeseburger",
-        "ar": "شيزبرغر صغير"
-       },
-       "desc": {
-        "en": "Two small burgers served with French fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
-        "ar": "قطعتان من البرغر الصغير، تقدمان مع البطاطس المقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
-       },
-       "price": 40,
-       "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf033",
-       "group": "breakfast",
-       "title": {
-        "en": "Rice, White or Herbs",
-        "ar": "أرز أبيض أو بالأعشاب"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 25,
-       "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf034",
-       "group": "breakfast",
-       "title": {
-        "en": "French Fries",
-        "ar": "بطاطس مقلية"
-       },
-       "desc": {
-        "en": "",
-        "ar": ""
-       },
-       "price": 25,
-       "photo": "",
-       "available": true
-      },
-      {
-       "id": "rsf035",
-       "group": "breakfast",
-       "title": {
-        "en": "Chicken Nuggets",
-        "ar": "قطع دجاج ناجتس"
-       },
-       "desc": {
-        "en": "8 pieces of chicken nuggets served with French fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
-        "ar": "8 قطع دجاج ناجتس، تقدم مع البطاطس المقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
-       },
-       "price": 40,
        "photo": "",
        "available": true
       },
@@ -4978,6 +4751,126 @@
        "available": true
       },
       {
+       "id": "rsf009",
+       "group": "salads",
+       "title": {
+        "en": "Add Chicken",
+        "ar": "أضف الدجاج"
+       },
+       "desc": {
+        "en": "100 grams of chicken.",
+        "ar": "100 غرام من الدجاج"
+       },
+       "price": 15,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf022",
+       "group": "salads",
+       "title": {
+        "en": "Add Shrimps",
+        "ar": "أضف الروبيان"
+       },
+       "desc": {
+        "en": "100 grams of shrimp.\nAllergens: 🦐 Crustaceans",
+        "ar": "100 غرام من الروبيان\nمسببات الحساسية:‏ ‏🦐‏ القشريات"
+       },
+       "price": 25,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf015",
+       "group": "appetizers",
+       "title": {
+        "en": "Oriental Cold Mezze",
+        "ar": "مقبلات شرقية باردة"
+       },
+       "desc": {
+        "en": "Hummus, moutabal, fattoush, yalanji (vine leaves stuffed with rice and herbs).\nAllergens: 🌾 Gluten · 🥚 Eggs · ⚪ Sesame · 🫘 Soya",
+        "ar": "حمص، متبل، فتوش، يلانجي (ورق عنب محشو بالأرز والأعشاب)\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا"
+       },
+       "price": 55,
+       "photo": "images/room-service/rsf015-oriental-cold-mezzeh.jpg",
+       "available": true
+      },
+      {
+       "id": "rsf028",
+       "group": "appetizers",
+       "title": {
+        "en": "Arabic Hot Mezze",
+        "ar": "مقبلات عربية ساخنة"
+       },
+       "desc": {
+        "en": "Cheese sambousek, meat sambousek, vegetable spring rolls, meat kibbeh.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
+        "ar": "سمبوسك بالجبن، سمبوسك باللحم، سبرينغ رولز بالخضار، كبة باللحم.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
+       },
+       "price": 55,
+       "photo": "images/room-service/rsf028-arabic-hot-mezza.jpg",
+       "available": true
+      },
+      {
+       "id": "rsf011",
+       "group": "appetizers",
+       "title": {
+        "en": "Spring Rolls",
+        "ar": "لفائف السبرينغ رولز"
+       },
+       "desc": {
+        "en": "Served with sweet chilli sauce.\nAllergens: 🌾 Gluten · 🫘 Soya",
+        "ar": "تقدم مع صلصة الفلفل الحلو\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🫘‏ الصويا"
+       },
+       "price": 30,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf025",
+       "group": "sandwiches",
+       "title": {
+        "en": "Century Black Angus Burger",
+        "ar": "برجر سنشري بلاك أنجوس"
+       },
+       "desc": {
+        "en": "Beef patty, burger bun, cheddar cheese, lettuce, tomato, onion, pickles, burger sauce, mushroom.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
+        "ar": "شريحة لحم، خبز برجر، جبن شيدر، خس، طماطم، بصل، مخلل، صلصة البرجر، فطر.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+       },
+       "price": 65,
+       "photo": "images/room-service/rsf025-century-black-angus-burger.jpg",
+       "available": true
+      },
+      {
+       "id": "rsf013",
+       "group": "sandwiches",
+       "title": {
+        "en": "Zinger Burger Style",
+        "ar": "على طريقة برجر الزنجر"
+       },
+       "desc": {
+        "en": "One butterflied chicken breast, seasoned, coated with flour, egg and breadcrumbs, then deep-fried until golden and crispy.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "قطعة واحدة من صدر الدجاج مفتوحة بطريقة الفراشة، متبلة ومغطاة بالدقيق والبيض وفتات الخبز، ثم مقلية في زيت غزير حتى تصبح ذهبية ومقرمشة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 65,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf026",
+       "group": "sandwiches",
+       "title": {
+        "en": "Ciabatta Steak Sandwich",
+        "ar": "شطيرة ستيك بخبز تشياباتا"
+       },
+       "desc": {
+        "en": "Grilled beef steak sandwich with fresh rocket and caramelized onions.\nAllergens: 🌾 Gluten · 🥛 Milk",
+        "ar": "شطيرة شرائح لحم البقر المشوية مع أوراق الجرجير الطازجة والبصل المكرمل.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
+       },
+       "price": 65,
+       "photo": "images/room-service/rsf026-ciabatta-steak-sandwich.jpg",
+       "available": true
+      },
+      {
        "id": "rsf044",
        "group": "main-courses",
        "title": {
@@ -4988,7 +4881,7 @@
         "en": "Halloumi cheese, ciabatta bread, fresh tomato, rocket leaves, pesto sauce, olive oil.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts",
         "ar": "جبنة الحلوم، خبز التشياباتا، طماطم طازجة، أوراق الجرجير، صلصة البيستو، زيت الزيتون\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
-       "price": "",
+       "price": 65,
        "photo": "images/room-service/rsf044-grilled-halloumi-with-pesto.jpg",
        "available": true
       },
@@ -5215,6 +5108,141 @@
        },
        "price": 95,
        "photo": "images/room-service/rsf059-lamb-majbous.jpg",
+       "available": true
+      },
+      {
+       "id": "rsf019",
+       "group": "main-courses",
+       "title": {
+        "en": "Qatari Shrimp Hamsa",
+        "ar": "حمسة الروبيان القطرية"
+       },
+       "desc": {
+        "en": "Served with vegetables and white rice.\nAllergens: 🦐 Crustaceans",
+        "ar": "تقدم مع الخضروات والأرز الأبيض\nمسببات الحساسية:‏ ‏🦐‏ القشريات"
+       },
+       "price": 95,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf034",
+       "group": "side-dishes",
+       "title": {
+        "en": "French Fries",
+        "ar": "بطاطس مقلية"
+       },
+       "desc": {
+        "en": "",
+        "ar": ""
+       },
+       "price": 25,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf033",
+       "group": "side-dishes",
+       "title": {
+        "en": "Rice, White or Herbs",
+        "ar": "أرز أبيض أو بالأعشاب"
+       },
+       "desc": {
+        "en": "",
+        "ar": ""
+       },
+       "price": 25,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf018",
+       "group": "side-dishes",
+       "title": {
+        "en": "Assorted Vegetables",
+        "ar": "خضروات متنوعة"
+       },
+       "desc": {
+        "en": "Vegetables, steamed or grilled.",
+        "ar": "خضروات مطهوة على البخار أو مشوية"
+       },
+       "price": 30,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf014",
+       "group": "side-dishes",
+       "title": {
+        "en": "Sautéed Mushrooms",
+        "ar": "فطر مشوح"
+       },
+       "desc": {
+        "en": "Allergens: 🥛 Milk",
+        "ar": "مسببات الحساسية:‏ ‏🥛‏ الحليب"
+       },
+       "price": 25,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf032",
+       "group": "kids-menu",
+       "title": {
+        "en": "Mini Cheeseburger",
+        "ar": "شيزبرغر صغير"
+       },
+       "desc": {
+        "en": "Two small burgers served with French fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "قطعتان من البرغر الصغير، تقدمان مع البطاطس المقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 40,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf035",
+       "group": "kids-menu",
+       "title": {
+        "en": "Chicken Nuggets",
+        "ar": "قطع دجاج ناجتس"
+       },
+       "desc": {
+        "en": "8 pieces of chicken nuggets served with French fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "ar": "8 قطع دجاج ناجتس، تقدم مع البطاطس المقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+       },
+       "price": 40,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf017",
+       "group": "kids-menu",
+       "title": {
+        "en": "Turkey & Cheese Sandwich",
+        "ar": "شطيرة الديك الرومي والجبن"
+       },
+       "desc": {
+        "en": "Served with French fries.\nAllergens: 🌾 Gluten · 🥛 Milk · 🫘 Soya",
+        "ar": "تقدم مع البطاطس المقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🫘‏ الصويا"
+       },
+       "price": 40,
+       "photo": "",
+       "available": true
+      },
+      {
+       "id": "rsf016",
+       "group": "kids-menu",
+       "title": {
+        "en": "Penne Pasta Kids",
+        "ar": "معكرونة بيني للأطفال"
+       },
+       "desc": {
+        "en": "Served with rosé sauce and parmesan cheese.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "تقدم مع صلصة الروز وجبنة البارميزان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+       },
+       "price": 40,
+       "photo": "",
        "available": true
       },
       {
