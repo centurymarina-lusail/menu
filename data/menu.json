@@ -54,7 +54,7 @@
        "id": "sandwich",
        "name": {
         "en": "Sandwich",
-        "ar": "الساندويشات"
+        "ar": "الساندويتشات"
        }
       },
       {
@@ -75,7 +75,7 @@
        },
        "desc": {
         "en": "Iceberg lettuce | crunchy chicken | cherry tomato | glazed walnuts | chilli mayo sauce\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🌰 Tree nuts",
-        "ar": "خس ايسبرغ | دجاج مقرمش | طماطم كرزية | جوز | صوص مايونيز حار\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🌰‏ المكسرات"
+        "ar": "خس آيسبرغ | دجاج مقرمش | طماطم كرزية | جوز | صوص مايونيز حار\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 70,
        "photo": "",
@@ -89,8 +89,8 @@
         "ar": "سلطة القيصر"
        },
        "desc": {
-        "en": "Romaine lettuce | garlic croutons | parmesan cheese\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard",
-        "ar": "خس روماني | كروتون بالثوم | جبنة البارميزان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+        "en": "Romaine lettuce | garlic croutons | parmesan cheese | Caesar dressing\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard",
+        "ar": "خس روماني | كروتون بالثوم | جبنة البارميزان | صلصة القيصر\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 55,
        "photo": "",
@@ -116,7 +116,7 @@
        "group": "salad-appetizers",
        "title": {
         "en": "Add Shrimp",
-        "ar": "إضافة ربيان"
+        "ar": "إضافة روبيان"
        },
        "desc": {
         "en": "Allergens: 🦐 Crustaceans",
@@ -149,7 +149,7 @@
         "ar": "سبرينج رول"
        },
        "desc": {
-        "en": "Crispy fried vegetarian spring roll with sweet chili and soya sauce.\nAllergens: 🌾 Gluten · 🫘 Soya",
+        "en": "Crispy fried vegetarian spring roll with sweet chilli and soya sauce.\nAllergens: 🌾 Gluten · 🫘 Soya",
         "ar": "سبرينج رول مقرمش بالخضروات، يقدم مع الصلصة الحارة الحلوة وصلصة الصويا\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 45,
@@ -161,10 +161,10 @@
        "group": "salad-appetizers",
        "title": {
         "en": "Fried Shrimp Tempura",
-        "ar": "روبيان تمبورة"
+        "ar": "روبيان تمبورا"
        },
        "desc": {
-        "en": "Golden fried shrimp served with ginger sweet chili sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🦐 Crustaceans",
+        "en": "Golden fried shrimp served with ginger sweet chilli sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🦐 Crustaceans",
         "ar": "روبيان مقلي ذهبي، يقدم مع الصلصة الحلوة والحارة بالزنجبيل\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🦐‏ القشريات"
        },
        "price": 80,
@@ -180,7 +180,7 @@
        },
        "desc": {
         "en": "Fresh mushroom | butter | garlic | fresh milk | cream\nAllergens: 🌾 Gluten · 🥛 Milk",
-        "ar": "فطر | زبدة | ثوم | حليب | كريما\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
+        "ar": "فطر | زبدة | ثوم | حليب | كريمة\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 35,
        "photo": "",
@@ -195,7 +195,7 @@
        },
        "desc": {
         "en": "Fresh yellow pumpkin cooked with pumpkin green oil and fresh cream.\nAllergens: 🥛 Milk",
-        "ar": "قرع اصفر طازج مطهو بزيت القرع وكريما\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
+        "ar": "قرع أصفر طازج مطهو بزيت القرع وكريمة\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 50,
        "photo": "",
@@ -210,7 +210,7 @@
        },
        "desc": {
         "en": "American tenderloin steak | lettuce | tomato | Emmental cheese | sautéed mushroom and onion on panini | French fries\nAllergens: 🌾 Gluten · 🥛 Milk",
-        "ar": "شريحة لحم بقري التندرلوين الامريكي | خس | طماطم | جبنة ايمينتال | فطر بالزبدة والبصل مع خبز البانيني | بطاطا مقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
+        "ar": "شريحة لحم بقري التندرلوين الأمريكي | خس | طماطم | جبنة إيمنتال | فطر بالزبدة والبصل مع خبز البانيني | بطاطا مقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 85,
        "photo": "",
@@ -221,11 +221,11 @@
        "group": "sandwich",
        "title": {
         "en": "Century Club Sandwich",
-        "ar": "كلوب ساندويش سنشري"
+        "ar": "كلوب ساندويتش سنشري"
        },
        "desc": {
         "en": "Club sandwich with grilled chicken breast | beef bacon | turkey | fried egg | Swiss cheese | served with French fries\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🫘 Soya",
-        "ar": "كلوب ساندويش مع صدر دجاج مشوي على الجرل | لحم بقري مقدد | تيركي | بيض مقلي | جبنة سويسرية | بطاطا مقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا"
+        "ar": "كلوب ساندويتش مع صدر دجاج مشوي على الشواية | لحم بقري مقدد | تيركي | بيض مقلي | جبنة سويسرية | بطاطا مقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 65,
        "photo": "",
@@ -240,7 +240,7 @@
        },
        "desc": {
         "en": "Grilled marinated shawarma | crispy pickles | garlic mayonnaise | French fries\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
-        "ar": "شاورما متبلة مشوية على الجرل | مخلل مقرمش | مايونيز بالثوم | بطاطا مقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+        "ar": "شاورما متبلة مشوية على الشواية | مخلل مقرمش | مايونيز بالثوم | بطاطا مقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 75,
        "photo": "",
@@ -251,11 +251,11 @@
        "group": "sandwich",
        "title": {
         "en": "Ciabatta Sandwich",
-        "ar": "ساندويش تشيباتا"
+        "ar": "ساندويتش تشياباتا"
        },
        "desc": {
         "en": "Tomato | Italian buffalo mozzarella | lettuce | pesto | ciabatta bread\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts",
-        "ar": "طماطم | بفلو موزاريلا الايطالية | خس | بيستو | خبز التشيباتا\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
+        "ar": "طماطم | بفلو موزاريلا الإيطالية | خس | بيستو | خبز التشياباتا\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 75,
        "photo": "",
@@ -270,7 +270,7 @@
        },
        "desc": {
         "en": "200g freshly ground pure beef burger topped with beef bacon, Swiss Emmental cheese and fried eggs.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
-        "ar": "200 غم من اللحم البقري مغطاة باللحم البقري المقدد وجبنة الامينتال وبيض مقلي\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+        "ar": "200 غرام من اللحم البقري مغطاة باللحم البقري المقدد وجبنة الإيمنتال وبيض مقلي\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 90,
        "photo": "",
@@ -285,7 +285,7 @@
        },
        "desc": {
         "en": "New York style cheesecake with your choice of topping: fresh strawberry or almond tuile.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts",
-        "ar": "كعكة الجبن على طريقة نيويورك مع اختيارك من الفراولة او تويل اللوز\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
+        "ar": "كعكة الجبن على طريقة نيويورك مع اختيارك من الفراولة أو تويل اللوز\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 50,
        "photo": "",
@@ -300,7 +300,7 @@
        },
        "desc": {
         "en": "Pistachio cake filled with raspberry jelly, served with mixed berries sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts",
-        "ar": "كعكة الفستق الحلبي محشوة جيلي التوت البري، تقدم مع صلصة التوت البري\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
+        "ar": "كعكة الفستق الحلبي محشوة بجيلي توت العليق، تقدم مع صلصة التوت المشكل\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 50,
        "photo": "",
@@ -315,7 +315,7 @@
        },
        "desc": {
         "en": "Nutella chocolate brownies served with vanilla ice cream and chocolate sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
-        "ar": "شوكولاته البراوني بالنوتيلا، تقدم مع فانيلا ايس كريم وصلصة الشوكولاته\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
+        "ar": "شوكولاتة البراوني بالنوتيلا، تقدم مع فانيلا آيس كريم وصلصة الشوكولاتة\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 50,
        "photo": "",
@@ -356,7 +356,7 @@
        "group": "dessert",
        "title": {
         "en": "Baked Um Ali Fukharah",
-        "ar": "فخارة ام علي المخبوزة"
+        "ar": "فخارة أم علي المخبوزة"
        },
        "desc": {
         "en": "Traditional baked puff pastry served with sweet cream, pistachio and raisin.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🥜 Peanuts · 🧪 Sulphites",
@@ -371,11 +371,11 @@
        "group": "dessert",
        "title": {
         "en": "Warm Date Pudding",
-        "ar": "بودنغ التمر الدافئ"
+        "ar": "بودينغ التمر الدافئ"
        },
        "desc": {
         "en": "Served with caramel ice cream and chocolate crumble.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🫘 Soya",
-        "ar": "يقدم مع ايس كريم الكراميل وفتات الشوكولاته\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🫘‏ الصويا"
+        "ar": "يقدم مع آيس كريم الكراميل وفتات الشوكولاتة\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 50,
        "photo": "",
@@ -457,7 +457,7 @@
        "id": "special-coffee-cold-or-hot",
        "name": {
         "en": "Special Coffee (Cold or Hot)",
-        "ar": "قهوة خاصة (بارد او ساخن)"
+        "ar": "قهوة خاصة (بارد أو ساخن)"
        }
       },
       {
@@ -474,7 +474,7 @@
        "group": "century-mocktails",
        "title": {
         "en": "C.O Century Special",
-        "ar": "سي او سنشري المميز"
+        "ar": "سي أو سنشري المميز"
        },
        "desc": {
         "en": "Orange juice | carrot juice",
@@ -508,7 +508,7 @@
        },
        "desc": {
         "en": "Lemon juice | pineapple juice | ginger | mint",
-        "ar": "عصير الليمون | عصير الاناناس | زنجبيل | نعناع"
+        "ar": "عصير الليمون | عصير الأناناس | زنجبيل | نعناع"
        },
        "price": 35,
        "photo": "",
@@ -523,7 +523,7 @@
        },
        "desc": {
         "en": "Strawberry | chilli | Red Bull",
-        "ar": "فراولة | فلفل | ريد بول"
+        "ar": "فراولة | فلفل حار | ريد بول"
        },
        "price": 40,
        "photo": "",
@@ -538,7 +538,7 @@
        },
        "desc": {
         "en": "Passion fruit | lemon juice | lime | mint | Red Bull",
-        "ar": "باشن فروت | عصير ليمون | ليمون اخضر | نعنع | ريد بول"
+        "ar": "باشن فروت | عصير ليمون | ليمون أخضر | نعنع | ريد بول"
        },
        "price": 40,
        "photo": "",
@@ -553,7 +553,7 @@
        },
        "desc": {
         "en": "Lemon juice | mint | lime wedges | wild mint syrup | soda water",
-        "ar": "عصير الليمون | نعناع | الليمون الاخضر | شراب النعناع البري | مياه غازية"
+        "ar": "عصير الليمون | نعناع | الليمون الأخضر | شراب النعناع البري | مياه غازية"
        },
        "price": 35,
        "photo": "",
@@ -568,7 +568,7 @@
        },
        "desc": {
         "en": "Passion fruit | orange juice | pineapple juice | mint | lime wedges | passion fruit syrup",
-        "ar": "باشن فروت | عصير برتقال | عصير اناناس | نعناع | الليمون الاخضر | شراب الباشن فروت"
+        "ar": "باشن فروت | عصير برتقال | عصير أناناس | نعناع | الليمون الأخضر | شراب الباشن فروت"
        },
        "price": 35,
        "photo": "",
@@ -593,12 +593,12 @@
        "id": "nb009",
        "group": "century-mocktails",
        "title": {
-        "en": "Pina Colada",
+        "en": "Piña Colada",
         "ar": "بينا كولادا"
        },
        "desc": {
         "en": "Pineapple juice | coconut milk | coconut syrup",
-        "ar": "عصير اناناس | حليب جوز الهند | شراب جوز الهند"
+        "ar": "عصير أناناس | حليب جوز الهند | شراب جوز الهند"
        },
        "price": 35,
        "photo": "",
@@ -612,8 +612,8 @@
         "ar": "بلو لاجون"
        },
        "desc": {
-        "en": "Lemon juice | Seven Up | simple syrup | blue curacao",
-        "ar": "عصير ليمون | سفن اب | شراب السكر الازرق"
+        "en": "Lemon juice | Seven Up | simple syrup | blue curaçao syrup",
+        "ar": "عصير ليمون | سفن أب | شراب السكر | شراب كوراساو الأزرق"
        },
        "price": 35,
        "photo": "",
@@ -688,7 +688,7 @@
        },
        "desc": {
         "en": "Lotus purée | vanilla ice cream | milk | Lotus biscuit",
-        "ar": "اللوتس | ايس كريم الفانيلا | حليب | بسكويت اللوتس"
+        "ar": "اللوتس | آيس كريم الفانيلا | حليب | بسكويت اللوتس"
        },
        "price": 40,
        "photo": "",
@@ -699,11 +699,11 @@
        "group": "milkshake-and-smoothies",
        "title": {
         "en": "Oreo Milkshake",
-        "ar": "اوريو ميلك شيك"
+        "ar": "أوريو ميلك شيك"
        },
        "desc": {
         "en": "Oreo purée | vanilla ice cream | milk | Oreo biscuit",
-        "ar": "الاوريو | ايس كريم الفانيلا | حليب | بسكويت اوريو"
+        "ar": "الأوريو | آيس كريم الفانيلا | حليب | بسكويت أوريو"
        },
        "price": 40,
        "photo": "",
@@ -714,11 +714,11 @@
        "group": "milkshake-and-smoothies",
        "title": {
         "en": "Avocado Banana Smoothie",
-        "ar": "افوكادو موز سموذي"
+        "ar": "أفوكادو موز سموذي"
        },
        "desc": {
         "en": "Avocado | banana | ginger | lime",
-        "ar": "افوكادو | موز | زنجبيل | ليمون اخضر"
+        "ar": "أفوكادو | موز | زنجبيل | ليمون أخضر"
        },
        "price": 40,
        "photo": "",
@@ -804,7 +804,7 @@
        "group": "mineral-water",
        "title": {
         "en": "Evian Large",
-        "ar": "ايفيان كبير"
+        "ar": "إيفيان كبير"
        },
        "desc": {
         "en": "",
@@ -819,7 +819,7 @@
        "group": "mineral-water",
        "title": {
         "en": "Aqua Panna Large",
-        "ar": "اكوا بانا كبير"
+        "ar": "أكوا بانا كبير"
        },
        "desc": {
         "en": "",
@@ -834,7 +834,7 @@
        "group": "mineral-water",
        "title": {
         "en": "Evian Small",
-        "ar": "ايفيان صغير"
+        "ar": "إيفيان صغير"
        },
        "desc": {
         "en": "",
@@ -849,7 +849,7 @@
        "group": "mineral-water",
        "title": {
         "en": "Aqua Panna Small",
-        "ar": "اكوا بانا صغير"
+        "ar": "أكوا بانا صغير"
        },
        "desc": {
         "en": "",
@@ -939,7 +939,7 @@
        "group": "soft-drinks",
        "title": {
         "en": "Seven Up",
-        "ar": "سفن اب"
+        "ar": "سفن أب"
        },
        "desc": {
         "en": "",
@@ -954,7 +954,7 @@
        "group": "soft-drinks",
        "title": {
         "en": "Mirinda",
-        "ar": "ميراندا"
+        "ar": "ميرندا"
        },
        "desc": {
         "en": "",
@@ -984,7 +984,7 @@
        "group": "soft-drinks",
        "title": {
         "en": "Seven Up Diet",
-        "ar": "سفن اب دايت"
+        "ar": "سفن أب دايت"
        },
        "desc": {
         "en": "",
@@ -1014,7 +1014,7 @@
        "group": "soft-drinks",
        "title": {
         "en": "Tonic Water",
-        "ar": "تونك"
+        "ar": "تونيك"
        },
        "desc": {
         "en": "",
@@ -1074,7 +1074,7 @@
        "group": "coffee",
        "title": {
         "en": "Espresso",
-        "ar": "اسبرسو"
+        "ar": "إسبريسو"
        },
        "desc": {
         "en": "",
@@ -1089,7 +1089,7 @@
        "group": "coffee",
        "title": {
         "en": "Espresso Double",
-        "ar": "اسبرسو دبل"
+        "ar": "إسبريسو دبل"
        },
        "desc": {
         "en": "",
@@ -1104,7 +1104,7 @@
        "group": "coffee",
        "title": {
         "en": "Americano",
-        "ar": "امريكانو"
+        "ar": "أمريكانو"
        },
        "desc": {
         "en": "",
@@ -1164,7 +1164,7 @@
        "group": "coffee",
        "title": {
         "en": "Hot Chocolate",
-        "ar": "شوكولاته ساخنة"
+        "ar": "شوكولاتة ساخنة"
        },
        "desc": {
         "en": "",
@@ -1224,7 +1224,7 @@
        "group": "special-coffee-cold-or-hot",
        "title": {
         "en": "Spanish Latte",
-        "ar": "لاتيه اسبانية"
+        "ar": "لاتيه إسباني"
        },
        "desc": {
         "en": "",
@@ -1299,7 +1299,7 @@
        "group": "tea",
        "title": {
         "en": "English Breakfast",
-        "ar": "انجليزي"
+        "ar": "إنجليزي"
        },
        "desc": {
         "en": "",
@@ -1314,7 +1314,7 @@
        "group": "tea",
        "title": {
         "en": "Green Tea",
-        "ar": "اخضر"
+        "ar": "أخضر"
        },
        "desc": {
         "en": "",
@@ -1329,7 +1329,7 @@
        "group": "tea",
        "title": {
         "en": "Earl Grey",
-        "ar": "ايرل جراي"
+        "ar": "إيرل غراي"
        },
        "desc": {
         "en": "",
@@ -1508,28 +1508,28 @@
        "id": "sandwiches",
        "name": {
         "en": "Sandwiches",
-        "ar": "الساندويشات"
+        "ar": "الساندويتشات"
        }
       },
       {
        "id": "main-courses",
        "name": {
         "en": "Main Courses",
-        "ar": "الاطباق الرئيسية"
+        "ar": "الأطباق الرئيسية"
        }
       },
       {
        "id": "side-dishes",
        "name": {
         "en": "Side Dishes",
-        "ar": "اطباق جانبية"
+        "ar": "أطباق جانبية"
        }
       },
       {
        "id": "kids-menu",
        "name": {
         "en": "Kids Menu",
-        "ar": "قائمة طعام الاطفال"
+        "ar": "قائمة طعام الأطفال"
        }
       },
       {
@@ -1549,7 +1549,7 @@
         "ar": "شوربة عدس"
        },
        "desc": {
-        "en": "Golden lentil flavored with cumin, served with lemon and croutons.\nAllergens: 🌾 Gluten",
+        "en": "Golden lentil flavoured with cumin, served with lemon and croutons.\nAllergens: 🌾 Gluten",
         "ar": "طعم العدس الذهبي مع الكمون، يقدم مع الليمون وخبز التوست المقرمش\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين"
        },
        "price": 35,
@@ -1565,7 +1565,7 @@
        },
        "desc": {
         "en": "Diced meat | chickpeas | vermicelli | saffron | fresh ginger | black lentil | tomato | coriander\nAllergens: 🌾 Gluten",
-        "ar": "قطع اللحم الصغيرة | حمص حب | شعيرية | زعفران | زنجبيل طازج | عدس اسود | طماطم | كزبرة\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين"
+        "ar": "قطع اللحم الصغيرة | حمص حب | شعيرية | زعفران | زنجبيل طازج | عدس أسود | طماطم | كزبرة\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين"
        },
        "price": 35,
        "photo": "",
@@ -1595,7 +1595,7 @@
        },
        "desc": {
         "en": "Romaine lettuce | Caesar dressing | anchovies | crispy beef bacon | sun-dried tomato | parmesan cheese\nAllergens: 🌾 Gluten · 🥚 Eggs · 🐟 Fish · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
-        "ar": "خس روماني | صلصة القيصر | انشوجي | لحم بقري مقدد مقرمش | طماطم مجففة | جبنة البارميزان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+        "ar": "خس روماني | صلصة القيصر | أنشوجة | لحم بقري مقدد مقرمش | طماطم مجففة | جبنة البارميزان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 45,
        "photo": "",
@@ -1610,7 +1610,7 @@
        },
        "desc": {
         "en": "Fresh rocca leaves | fresh mushroom | cherry tomato | parmesan cheese | served with Italian balsamic dressing\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
-        "ar": "جرجير طازج | فطر طازج | طماطم كرزية | جبنة بارميزان | تقدم مع صلصة البلسمك الايطالية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+        "ar": "جرجير طازج | فطر طازج | طماطم كرزية | جبنة بارميزان | تقدم مع صلصة البلسميك الإيطالية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 45,
        "photo": "",
@@ -1621,11 +1621,11 @@
        "group": "salad-cold-appetizers",
        "title": {
         "en": "Smoked Salmon and Fennel Salad",
-        "ar": "سلطة السالمون المدخن والشومر"
+        "ar": "سلطة السلمون المدخن والشمر"
        },
        "desc": {
         "en": "Smoked salmon | fresh mushroom | fennel | mixed baby leaves | dried cranberry | roasted pumpkin seeds | balsamic dressing\nAllergens: 🌾 Gluten · 🐟 Fish · 🦐 Crustaceans · 🟡 Mustard · 🧪 Sulphites",
-        "ar": "سالمون مدخن | فطر طازج | شمر | اوراق الخس الصغيرة | توت بري مجفف | حبوب القرع المحمصة | صلصة البلسمك\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+        "ar": "سلمون مدخن | فطر طازج | شمر | أوراق الخس الصغيرة | توت بري مجفف | حبوب القرع المحمصة | صلصة البلسميك\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🐟‏ الأسماك ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 60,
        "photo": "",
@@ -1665,7 +1665,7 @@
        "id": "gf009",
        "group": "salad-cold-appetizers",
        "title": {
-        "en": "Oriental Mezzeh",
+        "en": "Oriental Mezze",
         "ar": "مقبلات شرقية"
        },
        "desc": {
@@ -1696,7 +1696,7 @@
        "group": "salad-cold-appetizers",
        "title": {
         "en": "Add Shrimp",
-        "ar": "إضافة الربيان"
+        "ar": "إضافة الروبيان"
        },
        "desc": {
         "en": "Allergens: 🦐 Crustaceans",
@@ -1714,7 +1714,7 @@
         "ar": "سبرينج رول"
        },
        "desc": {
-        "en": "Crispy vegetarian spring rolls served with sweet chili and soya sauce.\nAllergens: 🌾 Gluten · 🫘 Soya",
+        "en": "Crispy vegetarian spring rolls served with sweet chilli and soya sauce.\nAllergens: 🌾 Gluten · 🫘 Soya",
         "ar": "سبرينج رول بالخضار يقدم مع الصلصة الحارة الحلوة وصلصة الصويا\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 30,
@@ -1725,7 +1725,7 @@
        "id": "gf013",
        "group": "hot-appetizers",
        "title": {
-        "en": "Arabic Hot Mezza",
+        "en": "Arabic Hot Mezze",
         "ar": "مقبلات عربية ساخنة"
        },
        "desc": {
@@ -1744,7 +1744,7 @@
         "ar": "دجاج التندر الياباني بانكو"
        },
        "desc": {
-        "en": "Chicken tender | Japanese sweet potato | sweet chili slaw | hoisin mayo\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya",
+        "en": "Chicken tender | Japanese sweet potato | sweet chilli slaw | hoisin mayo\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya",
         "ar": "دجاج تندر | بطاطا يابانية حلوة | سلو الفلفل الحار الحلو | هويسن مايو\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 50,
@@ -1775,7 +1775,7 @@
        },
        "desc": {
         "en": "Lettuce | tomato | pickles | sautéed mushroom and onion | spicy mayo | Emmental cheese\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
-        "ar": "خس | طماطم | مخلل | فطر وبصل بالزبدة | جبنة أمينتال\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+        "ar": "خس | طماطم | مخلل | فطر وبصل بالزبدة | مايونيز حار | جبنة إيمنتال\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 65,
        "photo": "",
@@ -1790,7 +1790,7 @@
        },
        "desc": {
         "en": "180g breaded chicken | burger bun | special sauce | lettuce | tomato | onion | cheddar cheese | pickles | jalapeño | served with French fries\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🧪 Sulphites",
-        "ar": "180 غم الدجاج بالبقسماط | خبز البرغر | صلصة خاصة | خس | طماطم | بصل | جبنة التشدر | مخلل وهالبينو | يقدم مع البطاطا المقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
+        "ar": "180 غرام الدجاج بالبقسماط | خبز البرغر | صلصة خاصة | خس | طماطم | بصل | جبنة الشيدر | مخلل وهالبينو | يقدم مع البطاطا المقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 65,
        "photo": "",
@@ -1801,11 +1801,11 @@
        "group": "sandwiches",
        "title": {
         "en": "Club Sandwich",
-        "ar": "كلوب ساندويش"
+        "ar": "كلوب ساندويتش"
        },
        "desc": {
         "en": "Toast bread | grilled chicken breast | turkey | tomato | fried egg | cheddar cheese | lettuce | mayo | beef bacon | served with French fries\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · 🫘 Soya",
-        "ar": "خبز التوست | صدر دجاج مشوي | تيركي | طماطم | بيض مقلي | جبنة تشدر | خس | مايونيز | لحم بقري مقدد | تقدم مع البطاطا المقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا"
+        "ar": "خبز التوست | صدر دجاج مشوي | تيركي | طماطم | بيض مقلي | جبنة شيدر | خس | مايونيز | لحم بقري مقدد | تقدم مع البطاطا المقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 50,
        "photo": "",
@@ -1816,11 +1816,11 @@
        "group": "sandwiches",
        "title": {
         "en": "Ciabatta Steak Sandwich",
-        "ar": "سندويش شرائح لحم بقري سياباتا"
+        "ar": "ساندويتش شرائح لحم بقري تشياباتا"
        },
        "desc": {
         "en": "Beef steak tenderloin | rocca leaves | sautéed mushroom and onion | shredded mozzarella and cheddar cheese | French fries\nAllergens: 🌾 Gluten · 🥛 Milk",
-        "ar": "شرائح لحم بقري تندرلوين | اوراق الجرجير | فطر وبصل بالزبدة | جبنة موزاريلا وشيدر | بطاطا مقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
+        "ar": "شرائح لحم بقري تندرلوين | أوراق الجرجير | فطر وبصل بالزبدة | جبنة موزاريلا وشيدر | بطاطا مقلية\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 65,
        "photo": "",
@@ -1835,7 +1835,7 @@
        },
        "desc": {
         "en": "150g sliced halloumi cheese topped with pesto.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts",
-        "ar": "150 غم شرائح جبنة الحلوم مع صلصة الريحان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
+        "ar": "150 غرام شرائح جبنة الحلوم مع صلصة الريحان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 65,
        "photo": "",
@@ -1845,12 +1845,12 @@
        "id": "gf021",
        "group": "main-courses",
        "title": {
-        "en": "Fettuccini Con Pollo E Funghi",
+        "en": "Fettuccine con Pollo e Funghi",
         "ar": "فتوتشيني بالدجاج"
        },
        "desc": {
-        "en": "Fettuccini pasta | butter | olive oil | garlic | mushroom | fresh cream | Italian spices | grilled chicken breast | parmesan cheese\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "فتوتشيني باستا | زبدة | زيت زيتون | ثوم | فطر | كريمة طازجة | توابل ايطالية | صدر دجاج مشوي | جبنة بارميزان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+        "en": "Fettuccine pasta | butter | olive oil | garlic | mushroom | fresh cream | Italian spices | grilled chicken breast | parmesan cheese\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "فتوتشيني باستا | زبدة | زيت زيتون | ثوم | فطر | كريمة طازجة | توابل إيطالية | صدر دجاج مشوي | جبنة بارميزان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 80,
        "photo": "",
@@ -1861,11 +1861,11 @@
        "group": "main-courses",
        "title": {
         "en": "Penne Arrabbiata",
-        "ar": "بيني اربياتا"
+        "ar": "بيني أرابياتا"
        },
        "desc": {
-        "en": "Penne pasta | green chili | olive oil | garlic | tomato sauce | sliced black olive | parmesan cheese\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "بيني باستا | فلفل اخضر حار | زيت زيتون | ثوم | صلصة الطماطم | شرائح الزيتون الاسود | جبنة بارميزان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+        "en": "Penne pasta | green chilli | olive oil | garlic | tomato sauce | sliced black olive | parmesan cheese\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "بيني باستا | فلفل أخضر حار | زيت زيتون | ثوم | صلصة الطماطم | شرائح الزيتون الأسود | جبنة بارميزان\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 70,
        "photo": "",
@@ -1876,11 +1876,11 @@
        "group": "main-courses",
        "title": {
         "en": "Jordanian Lamb Mansaf",
-        "ar": "منسف اردني تقليدي"
+        "ar": "منسف أردني تقليدي"
        },
        "desc": {
         "en": "Lamb shank slowly cooked in our special jameed.\nAllergens: 🥛 Milk · 🌰 Tree nuts",
-        "ar": "ضلع لحم الضأن المطهو ببطء مع لبن الجميد\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
+        "ar": "موزة لحم الضأن المطهوة ببطء مع لبن الجميد\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 95,
        "photo": "",
@@ -1895,7 +1895,7 @@
        },
        "desc": {
         "en": "Cooked in Qatari spices and basmati rice.\nAllergens: 🥛 Milk · 🌰 Tree nuts",
-        "ar": "محضر بالتوابل القطرية والارز البسمتي\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
+        "ar": "محضر بالتوابل القطرية والأرز البسمتي\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 70,
        "photo": "",
@@ -1910,7 +1910,7 @@
        },
        "desc": {
         "en": "Slowly cooked lamb shank marinated with Qatari majbous spices.",
-        "ar": "ضلع لحم الضأن المطهو ببطء بتوابل المجبوس القطرية"
+        "ar": "موزة لحم الضأن المطهوة ببطء بتوابل المجبوس القطرية"
        },
        "price": 95,
        "photo": "",
@@ -1936,11 +1936,11 @@
        "group": "main-courses",
        "title": {
         "en": "Yellow Curry with Garden Vegetables",
-        "ar": "كاري اصفر مع حديقة الخضروات"
+        "ar": "كاري أصفر مع حديقة الخضروات"
        },
        "desc": {
         "en": "Vegetables and potato bound in authentic Thai curry sauce, served with white basmati rice.",
-        "ar": "خضروات وبطاطا منكهة بالتوابل التايلاندية وصلصة الكاري التقليدية، تقدم مع ارز ابيض بسمتي"
+        "ar": "خضروات وبطاطا منكهة بالتوابل التايلاندية وصلصة الكاري التقليدية، تقدم مع أرز أبيض بسمتي"
        },
        "price": 65,
        "photo": "",
@@ -1955,7 +1955,7 @@
        },
        "desc": {
         "en": "Served with white rice.\nAllergens: 🦐 Crustaceans",
-        "ar": "تقدم مع ارز ابيض\nمسببات الحساسية:‏ ‏🦐‏ القشريات"
+        "ar": "تقدم مع أرز أبيض\nمسببات الحساسية:‏ ‏🦐‏ القشريات"
        },
        "price": 95,
        "photo": "",
@@ -1970,7 +1970,7 @@
        },
        "desc": {
         "en": "Served with watercress lemon sauce and vegetable pearls.\nAllergens: 🐟 Fish · 🥛 Milk",
-        "ar": "يقدم مع صلصة اعشاب الليمون والخضروات\nمسببات الحساسية:‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب"
+        "ar": "يقدم مع صلصة الجرجير المائي بالليمون والخضروات\nمسببات الحساسية:‏ ‏🐟‏ الأسماك ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 110,
        "photo": "",
@@ -1981,11 +1981,11 @@
        "group": "main-courses",
        "title": {
         "en": "Black Angus Tenderloin 220g",
-        "ar": "شريحة لحم انجوس اسود التندرلوين 220 غم"
+        "ar": "شريحة لحم أنجوس أسود التندرلوين 220 غرام"
        },
        "desc": {
         "en": "Served with your choice of sauce: rosemary | mushroom | lemon butter | black pepper | herb-infused butter | garlic lemon. Seasonal vegetables, mashed or chunky potatoes.\nAllergens: 🥛 Milk · 🟡 Mustard",
-        "ar": "تقدم مع اختيارك من الصلصات: صلصة اكليل الجبل | صلصة الفطر | صلصة الليمون والزبدة | صلصة الفلفل الاسود | زبدة الاعشاب | صلصة الثوم والليمون. خضروات موسمية | بطاطا مهروسة او شنكي\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+        "ar": "تقدم مع اختيارك من الصلصات: صلصة إكليل الجبل | صلصة الفطر | صلصة الليمون والزبدة | صلصة الفلفل الأسود | زبدة الأعشاب | صلصة الثوم والليمون. خضروات موسمية | بطاطا مهروسة أو مقطعة\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 150,
        "photo": "",
@@ -1996,11 +1996,11 @@
        "group": "main-courses",
        "title": {
         "en": "Grilled Chicken Breast 250g",
-        "ar": "صدر دجاج مشوي 250 غم"
+        "ar": "صدر دجاج مشوي 250 غرام"
        },
        "desc": {
         "en": "Served with your choice of sauce: rosemary | mushroom | lemon butter | black pepper | herb-infused butter | garlic lemon. Seasonal vegetables, mashed or chunky potatoes.\nAllergens: 🥛 Milk · 🟡 Mustard",
-        "ar": "تقدم مع اختيارك من الصلصات: صلصة اكليل الجبل | صلصة الفطر | صلصة الليمون والزبدة | صلصة الفلفل الاسود | زبدة الاعشاب | صلصة الثوم والليمون. خضروات موسمية | بطاطا مهروسة او شنكي\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+        "ar": "تقدم مع اختيارك من الصلصات: صلصة إكليل الجبل | صلصة الفطر | صلصة الليمون والزبدة | صلصة الفلفل الأسود | زبدة الأعشاب | صلصة الثوم والليمون. خضروات موسمية | بطاطا مهروسة أو مقطعة\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 90,
        "photo": "",
@@ -2011,7 +2011,7 @@
        "group": "side-dishes",
        "title": {
         "en": "Rice, White or Herbs",
-        "ar": "أرز ابيض او بالاعشاب"
+        "ar": "أرز أبيض أو بالأعشاب"
        },
        "desc": {
         "en": "",
@@ -2026,7 +2026,7 @@
        "group": "side-dishes",
        "title": {
         "en": "Seasonal Vegetables, Steamed or Grilled",
-        "ar": "خضروات موسمية، مسلوقة او مشوية"
+        "ar": "خضروات موسمية، مسلوقة أو مشوية"
        },
        "desc": {
         "en": "",
@@ -2071,7 +2071,7 @@
        "group": "kids-menu",
        "title": {
         "en": "Turkey & Cheese Sandwich",
-        "ar": "ساندويش التيركي والجبن"
+        "ar": "ساندويتش التيركي والجبن"
        },
        "desc": {
         "en": "Served with French fries.\nAllergens: 🌾 Gluten · 🥛 Milk · 🫘 Soya",
@@ -2086,7 +2086,7 @@
        "group": "kids-menu",
        "title": {
         "en": "Penne Pasta",
-        "ar": "بينا باستا"
+        "ar": "بيني باستا"
        },
        "desc": {
         "en": "Served with rosé sauce and parmesan cheese.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
@@ -2116,7 +2116,7 @@
        "group": "kids-menu",
        "title": {
         "en": "Chicken Nuggets",
-        "ar": "نجتس الدجاج"
+        "ar": "ناجتس الدجاج"
        },
        "desc": {
         "en": "Served with French fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
@@ -2135,7 +2135,7 @@
        },
        "desc": {
         "en": "Classic cheesecake filling with blueberry.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "كعكة الجبن التقليدية محشية بالتوت البري\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+        "ar": "كعكة الجبن التقليدية محشوة بالتوت الأزرق\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 35,
        "photo": "",
@@ -2150,7 +2150,7 @@
        },
        "desc": {
         "en": "Warm chocolate fondant served with vanilla ice cream.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🫘 Soya",
-        "ar": "شوكولاته ذائبة دافئة تقدم مع ايس كريم الفانيلا\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
+        "ar": "شوكولاتة ذائبة دافئة تقدم مع آيس كريم الفانيلا\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🫘‏ الصويا"
        },
        "price": 35,
        "photo": "",
@@ -2165,7 +2165,7 @@
        },
        "desc": {
         "en": "Prepared with fresh vanilla beans, served with caramelized pecan in fruit sugar.\nAllergens: 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts",
-        "ar": "محضرة بحبوب الفانيلا، تقدم مع الجوز المكرمل بسكر الفواكه\nمسببات الحساسية:‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
+        "ar": "محضرة بحبوب الفانيلا، تقدم مع البيكان المكرمل بسكر الفواكه\nمسببات الحساسية:‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 35,
        "photo": "",
@@ -2176,11 +2176,11 @@
        "group": "dessert",
        "title": {
         "en": "German Apple Strudel",
-        "ar": "فطيرة التفاح الالمانية"
+        "ar": "فطيرة التفاح الألمانية"
        },
        "desc": {
         "en": "Traditional German dessert served with vanilla ice cream.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "حلوى المانية تقليدية تقدم مع ايس كريم الفانيلا\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+        "ar": "حلوى ألمانية تقليدية تقدم مع آيس كريم الفانيلا\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 35,
        "photo": "",
@@ -2191,7 +2191,7 @@
        "group": "dessert",
        "title": {
         "en": "Baked Um Ali",
-        "ar": "ام علي"
+        "ar": "أم علي"
        },
        "desc": {
         "en": "Traditional baked puff pastry served with sweet cream, pistachio and raisin, in Qatari style.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · 🥜 Peanuts · 🧪 Sulphites",
@@ -2205,12 +2205,12 @@
        "id": "gf045",
        "group": "dessert",
        "title": {
-        "en": "Qatari Dates Pudding",
+        "en": "Qatari Date Pudding",
         "ar": "بودينغ التمر القطري"
        },
        "desc": {
-        "en": "Freshly smudged date | butterscotch sauce | caramel ice cream\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "تمر ممزوج | صلصة الكراميل | ايس كريم الكراميل\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+        "en": "Freshly mashed dates | butterscotch sauce | caramel ice cream\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "ar": "تمر ممزوج | صلصة الكراميل | آيس كريم الكراميل\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 35,
        "photo": "",
@@ -2278,7 +2278,7 @@
        "id": "special-coffee-cold-or-hot",
        "name": {
         "en": "Special Coffee (Cold or Hot)",
-        "ar": "قهوة خاصة (بارد او ساخن)"
+        "ar": "قهوة خاصة (بارد أو ساخن)"
        }
       },
       {
@@ -2299,7 +2299,7 @@
        },
        "desc": {
         "en": "Lemon juice | mint | lime wedges | wild mint syrup | soda water",
-        "ar": "عصير الليمون | نعناع | الليمون الاخضر | شراب النعناع البري | مياه غازية"
+        "ar": "عصير الليمون | نعناع | الليمون الأخضر | شراب النعناع البري | مياه غازية"
        },
        "price": 30,
        "photo": "",
@@ -2325,11 +2325,11 @@
        "group": "century-mocktail",
        "title": {
         "en": "Avocado Banana Smoothie",
-        "ar": "افوكادو موز سموذي"
+        "ar": "أفوكادو موز سموذي"
        },
        "desc": {
         "en": "Avocado | parsley | banana | ginger | lime",
-        "ar": "افوكادو | بقدونس | موز | زنجبيل | ليمون اخضر"
+        "ar": "أفوكادو | بقدونس | موز | زنجبيل | ليمون أخضر"
        },
        "price": 35,
        "photo": "",
@@ -2490,7 +2490,7 @@
        "group": "soft-drinks",
        "title": {
         "en": "Seven Up",
-        "ar": "سفن اب"
+        "ar": "سفن أب"
        },
        "desc": {
         "en": "",
@@ -2505,7 +2505,7 @@
        "group": "soft-drinks",
        "title": {
         "en": "Mirinda",
-        "ar": "ميراندا"
+        "ar": "ميرندا"
        },
        "desc": {
         "en": "",
@@ -2535,7 +2535,7 @@
        "group": "soft-drinks",
        "title": {
         "en": "Seven Up Diet",
-        "ar": "سفن اب دايت"
+        "ar": "سفن أب دايت"
        },
        "desc": {
         "en": "",
@@ -2610,7 +2610,7 @@
        "group": "coffee",
        "title": {
         "en": "Espresso",
-        "ar": "اسبرسو"
+        "ar": "إسبريسو"
        },
        "desc": {
         "en": "",
@@ -2625,7 +2625,7 @@
        "group": "coffee",
        "title": {
         "en": "Espresso Double",
-        "ar": "اسبرسو دبل"
+        "ar": "إسبريسو دبل"
        },
        "desc": {
         "en": "",
@@ -2640,7 +2640,7 @@
        "group": "coffee",
        "title": {
         "en": "Americano",
-        "ar": "امريكانو"
+        "ar": "أمريكانو"
        },
        "desc": {
         "en": "",
@@ -2700,7 +2700,7 @@
        "group": "coffee",
        "title": {
         "en": "Hot Chocolate",
-        "ar": "شوكولاته ساخنة"
+        "ar": "شوكولاتة ساخنة"
        },
        "desc": {
         "en": "",
@@ -2745,7 +2745,7 @@
        "group": "special-coffee-cold-or-hot",
        "title": {
         "en": "Spanish Latte",
-        "ar": "لاتيه اسبانية"
+        "ar": "لاتيه إسباني"
        },
        "desc": {
         "en": "",
@@ -2775,7 +2775,7 @@
        "group": "tea",
        "title": {
         "en": "English Breakfast",
-        "ar": "انجليزي"
+        "ar": "إنجليزي"
        },
        "desc": {
         "en": "",
@@ -2790,7 +2790,7 @@
        "group": "tea",
        "title": {
         "en": "Green Tea",
-        "ar": "اخضر"
+        "ar": "أخضر"
        },
        "desc": {
         "en": "",
@@ -2805,7 +2805,7 @@
        "group": "tea",
        "title": {
         "en": "Earl Grey",
-        "ar": "ايرل جراي"
+        "ar": "إيرل غراي"
        },
        "desc": {
         "en": "",
@@ -2988,7 +2988,7 @@
       {
        "id": "vegetarian-meals",
        "name": {
-        "en": "Vegetarian meals",
+        "en": "Vegetarian Meals",
         "ar": "أطباق نباتية"
        }
       }
@@ -3048,7 +3048,7 @@
        },
        "desc": {
         "en": "Salmon, steamed quinoa, guacamole dip, avocado slices, feta cheese. Served with lemon dressing.\n\nAllergens: 🥛 Milk · 🐟 Fish",
-        "ar": "سلمون، كينوا مطهو على البخار، غواكامولي، شريحة أفوكادو، جبنة فيتا. تقدم مع صلصة الليمون.\n\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك"
+        "ar": "سلمون، كينوا مطهوة على البخار، غواكامولي، شريحة أفوكادو، جبنة فيتا. تقدم مع صلصة الليمون.\n\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🐟‏ الأسماك"
        },
        "price": 80,
        "photo": "images/knife/f004-quinoa-avocado-salmon-salad.jpg",
@@ -3108,7 +3108,7 @@
        },
        "desc": {
         "en": "Roasted brisket braised in BBQ sauce, served on a baguette, served with parmesan.\n\nAllergens: 🌾 Gluten · 🥛 Milk",
-        "ar": "بريسكيت محمص مذاب في صلصة باربيكيو، مغطى على خبز الباغيت، يقدم مع جبن بارميزان.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
+        "ar": "بريسكيت محمص مطهو ببطء في صلصة الباربيكيو، على خبز الباغيت، يقدم مع جبن بارميزان.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 90,
        "photo": "images/knife/f008-bruschetta.jpg",
@@ -3134,11 +3134,11 @@
        "group": "burgers",
        "title": {
         "en": "Knife Angus Beef Burger 185g",
-        "ar": "نايف أنجوس بيف برجر 185 جرام"
+        "ar": "نايف أنجوس بيف برجر 185 غرام"
        },
        "desc": {
         "en": "Angus beef burger, brioche bun, caramelized shallots and mushrooms, cheddar cheese, lollo rosso, tomato. Served with Knife sauce and choice of fries.\nAllergens: 🌾 Gluten · 🥛 Milk · 🟡 Mustard · 🥚 Eggs",
-        "ar": "برجر لحم أنجوس، خبز البريوش، بصل الشالوت و فطر  مكرمل، جبنة شيدر، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🥚‏ البيض"
+        "ar": "برجر لحم أنجوس، خبز البريوش، بصل الشالوت والفطر المكرمل، جبنة شيدر، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏🥚‏ البيض"
        },
        "price": 110,
        "photo": "images/knife/f010-mx0csdf4.jpg",
@@ -3153,7 +3153,7 @@
        },
        "desc": {
         "en": "Angus beef burger, brioche bun, Tex-Mex sauce, guacamole, jalapeño pickle, Monterey Jack cheese, lollo rosso, tomato. Served with Knife sauce and skinny fries.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
-        "ar": "بيف برجر أنجوس، خبز بريوش، صلصة تيكس ميكس، جواكامولي الأفوكادو، مخلل هالابينو، جبنة مونتيري جاك، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+        "ar": "بيف برجر أنجوس، خبز بريوش، صلصة تيكس ميكس، غواكامولي الأفوكادو، مخلل هالابينو، جبنة مونتيري جاك، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 110,
        "photo": "images/knife/f011-tix-mix-burger.jpg",
@@ -3167,7 +3167,7 @@
         "ar": "برجر دجاج لويزيانا"
        },
        "desc": {
-        "en": "Fried chicken breast, red sauerkraut, chili mayonnaise, lollo rosso, tomato. Served with Knife sauce and skinny fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
+        "en": "Fried chicken breast, red sauerkraut, chilli mayonnaise, lollo rosso, tomato. Served with Knife sauce and skinny fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
         "ar": "صدر دجاج مقلي، مخلل ملفوف أحمر، مايونيز مع الفلفل الحار، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 110,
@@ -3183,7 +3183,7 @@
        },
        "desc": {
         "en": "Angus beef burger, slow-cooked beef ribs with barbecue sauce, golden fried onion, brioche bun, lollo rosso, tomato. Served with Knife sauce and skinny fries.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard",
-        "ar": "برجر لحم البقر، أضلاع لحم البقر المطبوخة ببطء مع صلصة الباربكيو، بصل مقلي ذهبي، خبز بريوش، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+        "ar": "برجر لحم البقر، أضلاع لحم البقر المطبوخة ببطء مع صلصة الباربيكيو، بصل مقلي ذهبي، خبز بريوش، لولو روسو، طماطم. يقدم مع نايف صوص وبطاطا مقلية رفيعة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 110,
        "photo": "images/knife/f013-bbq-ribs-burger.jpg",
@@ -3213,7 +3213,7 @@
        },
        "desc": {
         "en": "Carefully roasted chicken breast to preserve its tenderness, seasoned with a blend of herbs and spices, served with a creamy mushroom sauce. A balanced and light dish that suits all tastes.\nAllergens: 🥛 Milk · 🟡 Mustard",
-        "ar": "صدر دجاج مشوي بعناية ليحافظ على طراوته، يتبل بتوليفة من الأعشاب والبهارات، ويقدم مع صوص كريمي ماشروم. طبق متوازن وخفيف يناسب جميع الأذواق.\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
+        "ar": "صدر دجاج مشوي بعناية ليحافظ على طراوته، يتبل بتوليفة من الأعشاب والبهارات، ويقدم مع صلصة الفطر الكريمية. طبق متوازن وخفيف يناسب جميع الأذواق.\nمسببات الحساسية:‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل"
        },
        "price": 90,
        "photo": "images/knife/f015-golden-chicken-breast.jpg",
@@ -3243,7 +3243,7 @@
        },
        "desc": {
         "en": "Creamy risotto with wild mushroom, black truffle and parmesan, finished with fresh herbs.\nAllergens: 🥛 Milk",
-        "ar": "ريزوتو كريمي بالفطر البري والكمأة السوداء وجبن البارميزان، مزين  بالأعشاب الطازجة\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
+        "ar": "ريزوتو كريمي بالفطر البري والكمأة السوداء وجبن البارميزان، مزين بالأعشاب الطازجة.\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 80,
        "photo": "images/knife/f017-truffle-mushroom-risotto.jpg",
@@ -3272,7 +3272,7 @@
         "ar": "ريجاتوني زعفران"
        },
        "desc": {
-        "en": "Rigatoni pasta cooked in a rich creamy sauce infused with pure saffron, adding a luxurious aromatic flavor and a distinctive golden color. Served with a touch of parmesan cheese and carefully selected seasonal vegetables.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "en": "Rigatoni pasta cooked in a rich creamy sauce infused with pure saffron, adding a luxurious aromatic flavour and a distinctive golden colour. Served with a touch of parmesan cheese and carefully selected seasonal vegetables.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
         "ar": "مكرونة ريجاتوني مطهوة في صلصة كريمية غنية مشبعة بالزعفران النقي، مما يضيف نكهة عطرية فاخرة ولونا ذهبيا مميزا. يقدم الطبق مع لمسة من جبن بارميزان وخضروات موسمية مختارة بعناية.\n\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 80,
@@ -3298,11 +3298,11 @@
        "id": "f021",
        "group": "main-courses",
        "title": {
-        "en": "Sea bass Delight",
+        "en": "Sea Bass Delight",
         "ar": "متعة السيباس"
        },
        "desc": {
-        "en": "Fresh sea bass fillet, cooked to perfection to maintain its tender texture and marine flavor, served with French ratatouille vegetables. A light, elegant, and rich dish.\nAllergens: 🐟 Fish",
+        "en": "Fresh sea bass fillet, cooked to perfection to maintain its tender texture and marine flavour, served with French ratatouille vegetables. A light, elegant, and rich dish.\nAllergens: 🐟 Fish",
         "ar": "فيليه سمك سيباس طازج، يطهى بطريقة مثالية ليحافظ على قوامه الطري ونكهته البحرية، ويقدم مع خضار الراتاتوي الفرنسية. طبق خفيف، راق، وغني.\nمسببات الحساسية:‏ ‏🐟‏ الأسماك"
        },
        "price": 120,
@@ -3317,7 +3317,7 @@
         "ar": "ريبس ريزوتو"
        },
        "desc": {
-        "en": "Creamy risotto cooked slowly with rich broth, served with tender, fall-apart beef short ribs cooked for 12 hours and seasoned with special spices that add a deep and distinctive flavor to every bite.\nAllergens: 🥛 Milk",
+        "en": "Creamy risotto cooked slowly with rich broth, served with tender, fall-apart beef short ribs cooked for 12 hours and seasoned with special spices that add a deep and distinctive flavour to every bite.\nAllergens: 🥛 Milk",
         "ar": "ريزوتو كريمي مطهو ببطء مع مرق غني، يقدم مع لحم أضلاع بقرية طرية ومتفككة مطهية لمدة 12 ساعة، تتبل بتوابل خاصة تضيف نكهة عميقة ومميزة لكل قضمة. مزيج مثالي بين الطراوة والنعومة.\n\nمسببات الحساسية:‏ ‏🥛‏ الحليب"
        },
        "price": 150,
@@ -3333,7 +3333,7 @@
        },
        "desc": {
         "en": "250g cut with a marbling score of 5+ (grain-fed). The most delicious and tender piece of meat available.\nAllergens: N.A",
-        "ar": "250 جرام بدرجة تداخل +5 أكثر قطعة لحم لذيذة وطرية متاحة، (تغذية بالحبوب).\nمسببات الحساسية:‏ لايوجد."
+        "ar": "250 غرام بدرجة تداخل +5 أكثر قطعة لحم لذيذة وطرية متاحة، (تغذية بالحبوب).\nمسببات الحساسية:‏ لايوجد."
        },
        "price": 190,
        "photo": "images/knife/f023-mx0d5h96.jpg",
@@ -3348,7 +3348,7 @@
        },
        "desc": {
         "en": "300g cut with a marbling score of 5+. Black Angus ribeye steak. (Grain-fed).\nAllergens:  N.A",
-        "ar": "بلاك أنجوس ريب آي، 300 جرام مع درجة تداخل دهنية +5 (تغذية بالحبوب).\nمسببات الحساسية:‏ لايوجد"
+        "ar": "بلاك أنجوس ريب آي، 300 غرام مع درجة تداخل دهنية +5 (تغذية بالحبوب).\nمسببات الحساسية:‏ لايوجد"
        },
        "price": 175,
        "photo": "images/knife/f024-mx0dam27.jpg",
@@ -3362,8 +3362,8 @@
         "ar": "ستيك لحم واغيو تندرلوين MB 7-8"
        },
        "desc": {
-        "en": "A piece of meat 250 grams tender and delicious, with a balanced intermingling of fat and muscle fibers that gives it a marbled appearance and rich flavor.\nAllergens: N.A",
-        "ar": "250  غرام أشهى قطعة لحم طرية تحتوي على تداخل متوازن من الدهون وأنسجة العضلات، مما يمنحها مظهرا رخاميا ونكهة غنية.\nمسببات الحساسية:‏ لايوجد"
+        "en": "A piece of meat 250 grams tender and delicious, with a balanced intermingling of fat and muscle fibres that gives it a marbled appearance and rich flavour.\nAllergens: N.A",
+        "ar": "250 غرام أشهى قطعة لحم طرية تحتوي على تداخل متوازن من الدهون وأنسجة العضلات، مما يمنحها مظهرا رخاميا ونكهة غنية.\nمسببات الحساسية:‏ لايوجد"
        },
        "price": 330,
        "photo": "images/knife/f025-mx0dfs7r.jpg",
@@ -3377,7 +3377,7 @@
         "ar": "ستيك ريب آي لحم واغيو MB 7-8"
        },
        "desc": {
-        "en": "A piece of meat 300 grams rich in juiciness and perfectly distributed fat, grilled over flames to enhance the flavor and served at the cooking level of your choice. Known for its tenderness and strong taste.\nAllergens:  N.A",
+        "en": "A piece of meat 300 grams rich in juiciness and perfectly distributed fat, grilled over flames to enhance the flavour and served at the cooking level of your choice. Known for its tenderness and strong taste.\nAllergens:  N.A",
         "ar": "قطعة لحم 300 غرام غنية بالعصارة والدهون المتوزعة بشكل مثالي، تشوى على اللهب لتعزيز النكهة وتقدم بدرجة الطهي التي تختارها. تتميز بطراوتها وطعمها القوي.\nمسببات الحساسية: لايوجد"
        },
        "price": 320,
@@ -3404,11 +3404,11 @@
        "group": "dessert",
        "title": {
         "en": "Tiramisu",
-        "ar": "تراميسو"
+        "ar": "تيراميسو"
        },
        "desc": {
         "en": "Elegant oval-shaped tiramisu with rich espresso and mascarpone, finished with chocolate and cocoa.\n\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "تراميسو فاخر بنكهة الإسبريسو والماسكاربوني، مغطى بالشوكولاتة والكاكاو، بتقديم أنيق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+        "ar": "تيراميسو فاخر بنكهة الإسبريسو والماسكاربوني، مغطى بالشوكولاتة والكاكاو، بتقديم أنيق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 60,
        "photo": "images/knife/f028-tiramisu.jpg",
@@ -3422,8 +3422,8 @@
         "ar": "لندن كيك"
        },
        "desc": {
-        "en": "Indulgent cake layered with rich chocolate, caramel, and nuts, creating a perfect harmony of smooth flavors. \nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts",
-        "ar": "كيك فاخر بطبقات غنية من الشوكولاتة والكراميل والمكسرات، بتوازن متناغم و متوازن المذاق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
+        "en": "Indulgent cake layered with rich chocolate, caramel, and nuts, creating a perfect harmony of smooth flavours. \nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts",
+        "ar": "كيك فاخر بطبقات غنية من الشوكولاتة والكراميل والمكسرات، بتوازن متناغم ومتوازن المذاق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 60,
        "photo": "images/knife/f029-london-cake.jpg",
@@ -3658,7 +3658,7 @@
        "group": "energy-drinks",
        "title": {
         "en": "Red Bull",
-        "ar": "رد بل"
+        "ar": "ريد بول"
        },
        "desc": {
         "en": "",
@@ -3672,8 +3672,8 @@
        "id": "b051",
        "group": "energy-drinks",
        "title": {
-        "en": "Red Bull Sugarfree",
-        "ar": "رد بل بدون سكر"
+        "en": "Red Bull Sugar Free",
+        "ar": "ريد بول بدون سكر"
        },
        "desc": {
         "en": "",
@@ -3882,7 +3882,7 @@
        "id": "b074",
        "group": "mocktails",
        "title": {
-        "en": "Pina Colada",
+        "en": "Piña Colada",
         "ar": "بينا كولادا"
        },
        "desc": {
@@ -3943,7 +3943,7 @@
        "group": "hot-drinks",
        "title": {
         "en": "Espresso",
-        "ar": "اسبرسو"
+        "ar": "إسبريسو"
        },
        "desc": {
         "en": "",
@@ -3958,7 +3958,7 @@
        "group": "hot-drinks",
        "title": {
         "en": "Espresso Double",
-        "ar": "دبل اسبرسو"
+        "ar": "دبل إسبريسو"
        },
        "desc": {
         "en": "",
@@ -3973,7 +3973,7 @@
        "group": "hot-drinks",
        "title": {
         "en": "Americano",
-        "ar": "اميريكانو"
+        "ar": "أمريكانو"
        },
        "desc": {
         "en": "",
@@ -4003,7 +4003,7 @@
        "group": "hot-drinks",
        "title": {
         "en": "Cappuccino",
-        "ar": "كبتشينو"
+        "ar": "كابتشينو"
        },
        "desc": {
         "en": "",
@@ -4048,7 +4048,7 @@
        "group": "hot-drinks",
        "title": {
         "en": "Turkish Coffee",
-        "ar": "قهوة تركي"
+        "ar": "قهوة تركية"
        },
        "desc": {
         "en": "",
@@ -4063,7 +4063,7 @@
        "group": "tea",
        "title": {
         "en": "English Breakfast",
-        "ar": "فطار انجليزي"
+        "ar": "شاي الإفطار الإنجليزي"
        },
        "desc": {
         "en": "",
@@ -4078,7 +4078,7 @@
        "group": "tea",
        "title": {
         "en": "Green",
-        "ar": "شاي اخضر"
+        "ar": "شاي أخضر"
        },
        "desc": {
         "en": "",
@@ -4093,7 +4093,7 @@
        "group": "tea",
        "title": {
         "en": "Earl Grey",
-        "ar": "ايرل جراي"
+        "ar": "إيرل غراي"
        },
        "desc": {
         "en": "",
@@ -4123,7 +4123,7 @@
        "group": "tea",
        "title": {
         "en": "Chamomile",
-        "ar": "كاموميل"
+        "ar": "بابونج"
        },
        "desc": {
         "en": "",
@@ -4187,7 +4187,7 @@
        },
        "desc": {
         "en": "Fresh mango juice blended with banana and lemon juice, with a splash of mint leaves.",
-        "ar": "عصير مانجا طازج ممزوج بالموز وعصير الليمون مع قطع أوراق النعناع"
+        "ar": "عصير مانجا طازج ممزوج بالموز وعصير الليمون مع قطع أوراق النعناع."
        },
        "price": 35,
        "photo": "",
@@ -4337,10 +4337,10 @@
        "group": "breakfast",
        "title": {
         "en": "Arabic Breakfast Served 6:30 – 11:30 am",
-        "ar": "إفطار عربي من الساعة 6:30 الى 11:30 صباحا"
+        "ar": "إفطار عربي من الساعة 6:30 إلى 11:30 صباحًا"
        },
        "desc": {
-        "en": "Selection of cold mezze: labneh or hummus, mixed pickles, tomato, cucumber, foul madams, Arabic bread. Two fresh eggs cooked to your style, served with turkey slices … and hash browns, stuffed tomatoes, mushrooms. Fresh juice: your choice of orange, carrot or mango. Hot beverage: your choice of tea, coffee or hot chocolate.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
+        "en": "Selection of cold mezze: labneh or hummus, mixed pickles, tomato, cucumber, foul medames, Arabic bread. Two fresh eggs cooked to your style, served with turkey slices, hash browns, stuffed tomatoes and mushrooms. Fresh juice: your choice of orange, carrot or mango. Hot beverage: your choice of tea, coffee or hot chocolate.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🌰 Tree nuts · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
         "ar": "تشكيلة من المقبلات الباردة: لبنة أو حمص، مخللات مشكلة، طماطم، خيار، فول مدمس، خبز عربي. بيضتان طازجتان معدتان حسب رغبتك، تقدمان مع شرائح الديك الرومي، طماطم محشوة، فطر وبطاطس هاش براون. عصير طازج: اختيارك من البرتقال أو الجزر أو المانجو. مشروب ساخن: اختيارك من الشاي أو القهوة أو الشوكولاتة الساخنة.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 130,
@@ -4546,7 +4546,7 @@
        "id": "rsf015",
        "group": "breakfast",
        "title": {
-        "en": "Oriental Cold Mezzeh",
+        "en": "Oriental Cold Mezze",
         "ar": "مقبلات شرقية باردة"
        },
        "desc": {
@@ -4607,7 +4607,7 @@
        "group": "breakfast",
        "title": {
         "en": "Qatari Shrimp Hamsa",
-        "ar": "همسة الروبيان القطرية"
+        "ar": "حمسة الروبيان القطرية"
        },
        "desc": {
         "en": "Served with vegetables and white rice.\nAllergens: 🦐 Crustaceans",
@@ -4741,7 +4741,7 @@
        "id": "rsf028",
        "group": "breakfast",
        "title": {
-        "en": "Arabic Hot Mezza",
+        "en": "Arabic Hot Mezze",
         "ar": "مقبلات عربية ساخنة"
        },
        "desc": {
@@ -4771,7 +4771,7 @@
        "id": "rsf030",
        "group": "breakfast",
        "title": {
-        "en": "Foul Medammes",
+        "en": "Foul Medames",
         "ar": "فول مدمس"
        },
        "desc": {
@@ -5045,7 +5045,7 @@
         "ar": "بيني أرابياتا"
        },
        "desc": {
-        "en": "Penne pasta, olive oil, tomato, green chili, garlic, sliced black olives, parmesan cheese, sun-dried tomato, garlic bread.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🧪 Sulphites",
+        "en": "Penne pasta, olive oil, tomato, green chilli, garlic, sliced black olives, parmesan cheese, sun-dried tomato, garlic bread.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🧪 Sulphites",
         "ar": "معكرونة بيني، زيت زيتون، طماطم، فلفل حار أخضر، ثوم، شرائح زيتون أسود، جبن بارميزان، طماطم مجففة، خبز بالثوم.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 70,
@@ -5056,11 +5056,11 @@
        "id": "rsf049",
        "group": "main-courses",
        "title": {
-        "en": "Shrimp Linguini",
+        "en": "Shrimp Linguine",
         "ar": "لينغويني بالروبيان"
        },
        "desc": {
-        "en": "Linguini pasta, sautéed shrimp, white sauce, pesto sauce, sun-dried tomato, parmesan cheese, garlic bread.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🦐 Crustaceans · 🥛 Milk · 🌰 Tree nuts · 🧪 Sulphites",
+        "en": "Linguine pasta, sautéed shrimp, white sauce, pesto sauce, sun-dried tomato, parmesan cheese, garlic bread.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🦐 Crustaceans · 🥛 Milk · 🌰 Tree nuts · 🧪 Sulphites",
         "ar": "معكرونة لينغويني، روبيان مشوح، صلصة بيضاء، صلصة بيستو، طماطم مجففة، جبن بارميزان، خبز بالثوم.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🦐‏ القشريات ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 90,
@@ -5071,11 +5071,11 @@
        "id": "rsf050",
        "group": "main-courses",
        "title": {
-        "en": "Fettuccini con Pollo e Funghi",
+        "en": "Fettuccine con Pollo e Funghi",
         "ar": "فيتوتشيني بالدجاج والفطر"
        },
        "desc": {
-        "en": "Fettuccini pasta, marinated chicken breast, white sauce, mushroom, butter, garlic, parmesan cheese, mint leaves.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
+        "en": "Fettuccine pasta, marinated chicken breast, white sauce, mushroom, butter, garlic, parmesan cheese, mint leaves.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
         "ar": "معكرونة فيتوتشيني مسلوقة، صدر دجاج متبل، صلصة بيضاء، فطر، زبدة، ثوم، جبن بارميزان، أوراق نعناع.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 75,
@@ -5101,11 +5101,11 @@
        "id": "rsf052",
        "group": "main-courses",
        "title": {
-        "en": "Kibbeh in Yogurt Sauce",
+        "en": "Kibbeh in Yoghurt Sauce",
         "ar": "كبة بصلصة اللبن"
        },
        "desc": {
-        "en": "Fried kibbeh balls in sour yogurt sauce, topped with mint, hot oil and nuts, served with vermicelli rice.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts",
+        "en": "Fried kibbeh balls in sour yoghurt sauce, topped with mint, hot oil and nuts, served with vermicelli rice.\nAllergens: 🌾 Gluten · 🥛 Milk · 🌰 Tree nuts",
         "ar": "كرات الكبة المقلية في صلصة اللبن الحامض، تعلوها تشكيلة من النعناع والزيت الحار والمكسرات، وتقدم مع أرز بالشعيرية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🌰‏ المكسرات"
        },
        "price": 85,
@@ -5210,7 +5210,7 @@
         "ar": "مجبوس لحم"
        },
        "desc": {
-        "en": "Lamb, basmati rice, onion, tomato, garlic, green chili, loomi, cinnamon, cardamom, cloves, bay leaves, majboos spices, turmeric, salt, black pepper.",
+        "en": "Lamb, basmati rice, onion, tomato, garlic, green chilli, loomi, cinnamon, cardamom, cloves, bay leaves, majbous spices, turmeric, salt, black pepper.",
         "ar": "لحم ضأن، أرز بسمتي، بصل، طماطم، ثوم، فلفل أخضر حار، لومي (ليمون مجفف)، قرفة، هيل، قرنفل، ورق غار، بهارات مجبوس، كركم، ملح، فلفل أسود."
        },
        "price": 95,
@@ -5226,7 +5226,7 @@
        },
        "desc": {
         "en": "Raspberry cheesecake served with raspberry sauce.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "تشيزكيك التوت البري يقدم مع صلصة التوت البري.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+        "ar": "تشيزكيك توت العليق يقدم مع صلصة توت العليق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 60,
        "photo": "images/room-service/rsf060-cheesecake.jpg",
@@ -5237,11 +5237,11 @@
        "group": "dessert",
        "title": {
         "en": "Tiramisu",
-        "ar": "تراميسو"
+        "ar": "تيراميسو"
        },
        "desc": {
         "en": "Elegant oval-shaped tiramisu with rich espresso and mascarpone, finished with chocolate and cocoa.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk",
-        "ar": "تراميسو فاخر بنكهة الإسبريسو والماسكاربوني، مغطى بالشوكولاتة والكاكاو، بتقديم أنيق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
+        "ar": "تيراميسو فاخر بنكهة الإسبريسو والماسكاربوني، مغطى بالشوكولاتة والكاكاو، بتقديم أنيق.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب"
        },
        "price": 60,
        "photo": "images/room-service/rsf061-tiramisu.jpg",
@@ -6251,7 +6251,7 @@
         "ar": "راب شيش طاووق"
        },
        "desc": {
-        "en": "Grilled shish taouk chicken marinated in yogurt, lemon and garlic, garlic sauce, pickles. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
+        "en": "Grilled shish taouk chicken marinated in yoghurt, lemon and garlic, garlic sauce, pickles. Served with fries.\nAllergens: 🌾 Gluten · 🥚 Eggs · 🥛 Milk · 🟡 Mustard · ⚪ Sesame · 🫘 Soya · 🧪 Sulphites",
         "ar": "دجاج شيش طاووق مشوي متبّل بالزبادي والليمون والثوم، صلصة الثوم، مخلل. يُقدَّم مع البطاطس المقلية.\nمسببات الحساسية:‏ ‏🌾‏ الغلوتين ‏·‏ ‏🥚‏ البيض ‏·‏ ‏🥛‏ الحليب ‏·‏ ‏🟡‏ الخردل ‏·‏ ‏⚪‏ السمسم ‏·‏ ‏🫘‏ الصويا ‏·‏ ‏🧪‏ الكبريتيت"
        },
        "price": 58,
@@ -6322,7 +6322,7 @@
        "photo": "images/coming-soon/food-umm-ali.jpg",
        "group": "sweet-finish",
        "title": {
-        "en": "Umm Ali",
+        "en": "Um Ali",
         "ar": "أم علي"
        },
        "desc": {
@@ -6735,13 +6735,13 @@
        "id": "mocktails",
        "name": {
         "en": "Mocktails",
-        "ar": ""
+        "ar": "موكتيلات"
        }
       },
       {
        "id": "ice-tea",
        "name": {
-        "en": "Ice Tea",
+        "en": "Iced Tea",
         "ar": "شاي مثلج"
        }
       },
@@ -6776,7 +6776,7 @@
       {
        "id": "soft-drinks",
        "name": {
-        "en": "Soft drinks",
+        "en": "Soft Drinks",
         "ar": "مشروبات غازية"
        }
       }
@@ -6788,7 +6788,7 @@
        "group": "mocktails",
        "title": {
         "en": "Tiki Coconut",
-        "ar": "تيكي كولادا"
+        "ar": "تيكي كوكونت"
        },
        "desc": {
         "en": "A creamy, blended tropical drink of pineapple, mango, coconut milk, and fresh cream over crushed ice, served in a coconut tiki glass with powdered sugar and an edible flower.\nAllergens: 🥛 Milk   |   🥥 Coconut",
@@ -6802,7 +6802,7 @@
        "photo": "images/coming-soon/drink-cucumber-mojito.jpg",
        "group": "mocktails",
        "title": {
-        "en": "Cucumber & Lemon grass Mojito",
+        "en": "Cucumber & Lemongrass Mojito",
         "ar": "موهيتو الخيار وعشبة الليمون"
        },
        "desc": {
@@ -6821,7 +6821,7 @@
         "ar": "سيلورز نيفي"
        },
        "desc": {
-        "en": "A fruity swizzle of blackberry, raspberries, passion fruit puree, pineapple juice, vanilla syrup, and mint over crushed ice, garnished with mint sprigs, dehydrated berries, and powdered sugar.\nAllergens: 🧪 Sulphites",
+        "en": "A fruity swizzle of blackberry, raspberries, passion fruit purée, pineapple juice, vanilla syrup, and mint over crushed ice, garnished with mint sprigs, dehydrated berries, and powdered sugar.\nAllergens: 🧪 Sulphites",
         "ar": "مشروب فواكه منعش من التوت الأسود والتوت الأحمر وهريس الباشن فروت وعصير الأناناس وشراب الفانيلا والنعناع فوق الثلج المجروش، يُزيَّن بأغصان النعناع والتوت المجفف والسكر البودرة.\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 40,
@@ -6833,7 +6833,7 @@
        "group": "mocktails",
        "title": {
         "en": "Basil Nojito",
-        "ar": "نوخيتو الريحان"
+        "ar": "نوجيتو الريحان"
        },
        "desc": {
         "en": "A crisp swizzle of cucumber, basil leaves, lime wedges, and simple syrup topped with soda water over crushed ice, garnished with cucumber and a basil leaf.\nAllergens: ✔ None declared",
@@ -6907,7 +6907,7 @@
        "photo": "images/coming-soon/drink-lemon-mint.jpg",
        "group": "fresh-juices",
        "title": {
-        "en": "Lemon with mint",
+        "en": "Lemon with Mint",
         "ar": "ليمون بالنعناع"
        },
        "desc": {
@@ -7027,7 +7027,7 @@
        "photo": "images/coming-soon/drink-cafe-latte-cup.jpg",
        "group": "coffees",
        "title": {
-        "en": "Cafe Latte",
+        "en": "Café Latte",
         "ar": "لاتيه"
        },
        "desc": {
@@ -7087,8 +7087,8 @@
        "photo": "images/coming-soon/tea-english-breakfast.jpg",
        "group": "tea",
        "title": {
-        "en": "English breakfast",
-        "ar": "شاي بريكفاست الإنجليزي"
+        "en": "English Breakfast",
+        "ar": "شاي الإفطار الإنجليزي"
        },
        "desc": {
         "en": "A classic, robust black tea blend with a bold, full flavour.\nAllergens: ✔ None declared",
@@ -7117,7 +7117,7 @@
        "photo": "images/coming-soon/tea-earl-grey.jpg",
        "group": "tea",
        "title": {
-        "en": "Earl Gray",
+        "en": "Earl Grey",
         "ar": "شاي إيرل غراي"
        },
        "desc": {
@@ -7162,7 +7162,7 @@
        "photo": "images/coming-soon/drink-voss-still-3.jpg",
        "group": "water",
        "title": {
-        "en": "Voss mineral water small",
+        "en": "Voss Mineral Water Small",
         "ar": "مياه فوس معدنية – صغيرة"
        },
        "desc": {
@@ -7177,7 +7177,7 @@
        "photo": "images/coming-soon/drink-voss-still-3.jpg",
        "group": "water",
        "title": {
-        "en": "Voss mineral water large",
+        "en": "Voss Mineral Water Large",
         "ar": "مياه فوس معدنية – كبيرة"
        },
        "desc": {
@@ -7192,7 +7192,7 @@
        "photo": "images/coming-soon/drink-voss-sparkling-2.jpg",
        "group": "water",
        "title": {
-        "en": "Voss sparkling water small",
+        "en": "Voss Sparkling Water Small",
         "ar": "مياه فوس الغازية – صغيرة"
        },
        "desc": {
@@ -7207,7 +7207,7 @@
        "photo": "images/coming-soon/drink-voss-sparkling-2.jpg",
        "group": "water",
        "title": {
-        "en": "Voss sparkling water large",
+        "en": "Voss Sparkling Water Large",
         "ar": "مياه فوس الغازية – كبيرة"
        },
        "desc": {
@@ -7226,7 +7226,7 @@
         "ar": "صودا"
        },
        "desc": {
-        "en": "Pepsi, Diet Pepsi, Miranda orange, Ginger ale, Tonic water, Soda water, 7up, 7Diet 7up.\nAllergens: 🧪 Sulphites",
+        "en": "Pepsi, Diet Pepsi, Mirinda orange, Ginger ale, Tonic water, Soda water, 7up, Diet 7up.\nAllergens: 🧪 Sulphites",
         "ar": "بيبسي، بيبسي دايت، ميرندا برتقال، جينجر أيل، ماء التونيك، مياه صودا، سفن أب، سفن أب دايت.\nمسببات الحساسية:‏ ‏🧪‏ الكبريتيت"
        },
        "price": 25,
@@ -7286,7 +7286,7 @@
        "group": "shisha",
        "title": {
         "en": "Lemon Mint",
-        "ar": "ليمون و نعنع"
+        "ar": "ليمون ونعنع"
        },
        "desc": {
         "en": "",
@@ -7346,7 +7346,7 @@
        "group": "shisha",
        "title": {
         "en": "Grape Mint",
-        "ar": "عنب و نعنع"
+        "ar": "عنب ونعنع"
        },
        "desc": {
         "en": "",
@@ -7376,7 +7376,7 @@
        "group": "shisha",
        "title": {
         "en": "Cinnamon & Gum",
-        "ar": "قرفة و علكة"
+        "ar": "قرفة وعلكة"
        },
        "desc": {
         "en": "",
@@ -7395,7 +7395,7 @@
        },
        "desc": {
         "en": "Raspberry, Lemon & Grapefruit",
-        "ar": "توت بري, ليمون و ليمون هندي"
+        "ar": "توت العليق، ليمون وجريب فروت"
        },
        "price": 109,
        "available": true
@@ -7424,7 +7424,7 @@
         "ar": "مانجو سورباي"
        },
        "desc": {
-        "en": "Sweet Creamy Mango blended with Passionfruit.",
+        "en": "Sweet Creamy Mango blended with Passion Fruit.",
         "ar": "مانجو كريمي حلو ممزوج مع الباشن فروت."
        },
        "price": 109,
@@ -7660,7 +7660,7 @@
        "photo": "images/coming-soon/shisha-your-choice.jpg",
        "group": "shisha",
        "title": {
-        "en": "Choose your favorite flavor",
+        "en": "Choose your favourite flavour",
         "ar": "مذاقك المفضل"
        },
        "desc": {
@@ -7675,11 +7675,11 @@
        "photo": "images/coming-soon/shisha-signature-2.jpg",
        "group": "shisha",
        "title": {
-        "en": "Signature flavor",
+        "en": "Signature flavour",
         "ar": "نكهتنا المميزة"
        },
        "desc": {
-        "en": "Beach Drink with Melon, Watermelon, Passionfruit and Mint.",
+        "en": "Beach Drink with Melon, Watermelon, Passion Fruit and Mint.",
         "ar": "مشروب شاطئي منعش بالشمام والبطيخ والباشن فروت والنعناع."
        },
        "price": 129,
